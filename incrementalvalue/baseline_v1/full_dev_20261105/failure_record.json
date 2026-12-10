@@ -1,0 +1,44 @@
+{
+  "failures_and_invalid_runs": [
+    {
+      "stage": "00_synthetic_checks initial execution",
+      "error": "NameError: SimpleNamespace missing after adapting notebook environment cell",
+      "fix": "explicit import added; attempt_001 and attempt_002 passed",
+      "actual_full_data_or_training_affected": false
+    },
+    {
+      "stage": "05_cost_review attempt_001",
+      "error": "Started before GRU fresh-process reload record existed; prerequisite FileNotFoundError",
+      "fix": "waited for GRU notebook completion, reran attempt_002 successfully",
+      "actual_full_data_or_training_affected": false
+    },
+    {
+      "stage": "06_observation_mlp attempt_001",
+      "status": "excluded despite completed numeric/reload checks",
+      "error": "Batch order could race because Keras starts enqueuer before on_epoch_begin shuffle",
+      "fix": "shuffle before worker start and after worker stop; regression notebook passed; official observation attempt_002 restarted from initialization",
+      "archive_path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\invalid\\mlp_prefetch_race_attempt001",
+      "performance_or_patience_use": false
+    },
+    {
+      "stage": "08 report authoring before notebook execution",
+      "error": "Nested newline quoting caused SyntaxError while preparing code cell",
+      "fix": "raw source strings; ast and nbformat validation before writing notebook",
+      "actual_full_data_or_training_affected": false
+    }
+  ],
+  "implementation_changes": [
+    "NumPy aggregation matches pinned baseline definitions: synthetic 40 cases and actual 38 customers, max abs error zero.",
+    "Whole sequence boolean-index training/validation copies replaced with batch loading; static data remains in RAM.",
+    "GRU observation uses per-batch independent mapping/copy/close to release resident mappings; batch values checked equal.",
+    "Completed original input generation had high mmap RSS; future 01b mapping-recycle source prepared and synthetic mapping tested, full input rebuild not rerun.",
+    "Batch ordering bug fixed before official observation; cost runs retained only as full-scale resource measurements, never performance selection."
+  ],
+  "warnings_preserved": [
+    "NumPy/pandas timedelta generic-unit deprecation",
+    "TensorFlow CPU oneDNN bool fallback",
+    "Keras reset_default_graph deprecation",
+    "Jupyter local TCP warning"
+  ],
+  "sensitive_output_handling": "Synthetic fixture table initially reused split client IDs; table outputs redacted from old local notebook copies and safe aggregate-only attempt_002 re-executed."
+}

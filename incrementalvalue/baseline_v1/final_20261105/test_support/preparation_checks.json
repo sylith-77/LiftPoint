@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "data_access": "synthetic bytes/numbers and existing metadata/code only; no test values or labels",
+  "hashing_reader": "passed",
+  "restored_scaler_transform": "same sklearn1.8 API; no fit; exactfloat32 operation order",
+  "synthetic_check_attempts": 2,
+  "initial_synthetic_expected_value_error": "expected NumPy path used float64 parameters; inspected installed StandardScaler.transform and corrected expected path to cast parameters to float32 as sklearn1.8 does",
+  "fit_calls": 0,
+  "test_rows_read": 0,
+  "bootstrap_duplicate_tie_synthetic_check": "passed",
+  "notebook_ast_nbformat": "passed",
+  "test_notebooks_executed": 0,
+  "test_data_or_label_access": 0,
+  "raw_customer_output_on_reference_or_id_assertions": "suppressed; aggregate messages only",
+  "freeze_code_hash_gate": "required remote source commit and every frozen relative code file SHA checked before test data access"
+}

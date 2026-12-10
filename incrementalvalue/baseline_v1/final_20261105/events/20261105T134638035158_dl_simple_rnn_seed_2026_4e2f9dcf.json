@@ -1,0 +1,18 @@
+{
+  "run_id": "dl/simple_rnn/seed_2026",
+  "attempt": "001",
+  "status": "running",
+  "at_utc": "2026-11-05T13:46:38.033162+00:00",
+  "at_kst": "2026-11-05T22:46:38.033162+09:00",
+  "fit_label": "fresh_DL_model.fit",
+  "budget": {
+    "checked_utc": "2026-11-05T13:46:38.033162+00:00",
+    "elapsed_seconds": 1294.033162,
+    "remaining_seconds": 20305.966838,
+    "deadline_utc": "2026-11-05T19:25:04+00:00",
+    "deadline_kst": "2026-11-06T04:25:04+09:00",
+    "allowed": true,
+    "monotonic_same_boot": true
+  },
+  "protocol_sha256": "e45a9b9a3951a712e2ef0d936ce91fe0905734aa0b0b630dcee579a9980032cc"
+}

@@ -1,0 +1,339 @@
+{
+  "status": "passed",
+  "task": "MLP 추가 시드 반복 확인",
+  "is_second_tuning": false,
+  "source_commit_read": "4d665c3384ffb41fdd917de233742433bb3702af",
+  "new_valid_completed": 4,
+  "new_training_attempts_recorded": 4,
+  "reused_exploratory_seed42_results": 2,
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "selected_customers": 12002,
+  "final_test_customers": 0,
+  "protocol_sha256": "ad18138dfdca26ae7275095b14c12afab2c37564dcb1f15d39f766af0607fcc5",
+  "input_sha256": {
+    "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+    "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+    "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+  },
+  "history_checks": [
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "epochs": 13,
+      "best_epoch": 8,
+      "first_patience5_stop": 13,
+      "max_epochs_reached": false,
+      "logged_bce_source": "history.json; no extra training evaluation",
+      "status": "passed"
+    },
+    {
+      "seed": 2026,
+      "variant": "B",
+      "epochs": 15,
+      "best_epoch": 10,
+      "first_patience5_stop": 15,
+      "max_epochs_reached": false,
+      "logged_bce_source": "history.json; no extra training evaluation",
+      "status": "passed"
+    },
+    {
+      "seed": 3407,
+      "variant": "baseline",
+      "epochs": 6,
+      "best_epoch": 1,
+      "first_patience5_stop": 6,
+      "max_epochs_reached": false,
+      "logged_bce_source": "history.json; no extra training evaluation",
+      "status": "passed"
+    },
+    {
+      "seed": 3407,
+      "variant": "B",
+      "epochs": 6,
+      "best_epoch": 1,
+      "first_patience5_stop": 6,
+      "max_epochs_reached": false,
+      "logged_bce_source": "history.json; no extra training evaluation",
+      "status": "passed"
+    }
+  ],
+  "source_execution_checks": [
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "actual_code_cells": 14,
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\10_train_mlp_baseline_2026.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\10_train_mlp_baseline_2026.attempt_001.ipynb",
+      "source_sha256": "fb51548c147f0f0b82a5b26ae6cbfedf7aaa5f424d77f1c0df5e02a66c9a2378",
+      "status": "passed"
+    },
+    {
+      "seed": 2026,
+      "variant": "B",
+      "actual_code_cells": 14,
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\11_train_mlp_B_2026.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\11_train_mlp_B_2026.attempt_001.ipynb",
+      "source_sha256": "9776e7a5a57a8018636e34a650eeff4e32cf0d1581f3c8cb3969492baf09b6e5",
+      "status": "passed"
+    },
+    {
+      "seed": 3407,
+      "variant": "baseline",
+      "actual_code_cells": 14,
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\12_train_mlp_baseline_3407.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\12_train_mlp_baseline_3407.attempt_001.ipynb",
+      "source_sha256": "51608a2655db6c14fa8d267a8ce8a0ee7047595af2e96ffc5916abdb6f197b1a",
+      "status": "passed"
+    },
+    {
+      "seed": 3407,
+      "variant": "B",
+      "actual_code_cells": 14,
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\13_train_mlp_B_3407.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\13_train_mlp_B_3407.attempt_001.ipynb",
+      "source_sha256": "c1a9b084defb0db19c411d4adb313eb9eaf8983ea9796ff5adb7877ef9b7f255",
+      "status": "passed"
+    }
+  ],
+  "attempt_records": [
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "attempt": "001",
+      "status": "passed",
+      "failure": null,
+      "wall_seconds": 309.30686089990195,
+      "log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\10_train_mlp_baseline_2026_attempt_001_execution.json",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\10_train_mlp_baseline_2026.attempt_001.ipynb"
+    },
+    {
+      "seed": 2026,
+      "variant": "B",
+      "attempt": "001",
+      "status": "passed",
+      "failure": null,
+      "wall_seconds": 326.242575100041,
+      "log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\11_train_mlp_B_2026_attempt_001_execution.json",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\11_train_mlp_B_2026.attempt_001.ipynb"
+    },
+    {
+      "seed": 3407,
+      "variant": "baseline",
+      "attempt": "001",
+      "status": "passed",
+      "failure": null,
+      "wall_seconds": 193.22250689996872,
+      "log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\12_train_mlp_baseline_3407_attempt_001_execution.json",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\12_train_mlp_baseline_3407.attempt_001.ipynb"
+    },
+    {
+      "seed": 3407,
+      "variant": "B",
+      "attempt": "001",
+      "status": "passed",
+      "failure": null,
+      "wall_seconds": 180.63403590000235,
+      "log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\13_train_mlp_B_3407_attempt_001_execution.json",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\13_train_mlp_B_3407.attempt_001.ipynb"
+    }
+  ],
+  "seed42_reuse_prerequisite_audit_attempts": [
+    {
+      "attempt": "00_seed42_reuse_check.attempt_001",
+      "status": "failed",
+      "failure": "CellExecutionError('An error occurred while executing the following cell:\\n------------------\\nbaseline=prior[\"models\"][\"mlp\"]\\nbase_dir=Path(baseline[\"source_folder\"])\\nbase_history=read(base_dir/\"history.json\"); base_summary=read(base_dir/\"summary.json\")\\nfor name,expected in baseline[\"source_files_sha256\"].items():\\n    p=base_dir/name if name!=\"06_observation_mlp_attempt_002_execution.json\" else FULL/\"logs\"/name\\n    assert sha(p)==expected,name\\nbest=-float(\"inf\"); best_epoch=None;wait=0;stop=None\\nfor row in base_history:\\n    score=row[\"uplift_at_30\"]\\n    if score>best:best=score;best_epoch=row[\"epoch\"];wait=0\\n    else:wait+=1\\n    if wait>=5:stop=row[\"epoch\"];break\\nassert (best_epoch,stop)==(3,8)==(baseline[\"best_epoch\"],baseline[\"stop_epoch\"])\\nassert base_history[:8]==read(BASE/\"reuse/mlp_p5_replayed_history.json\")\\nassert base_history[2]==baseline[\"best_validation\"] and base_history[7]==baseline[\"last_epoch_record\"]\\nassert base_summary[\"patience\"]==10 and base_summary[\"best_epoch\"]==3\\nassert base_summary[\"initial_optimizer_iterations\"]==0 and base_summary[\"warm_started\"] is False\\noriginal=read(BASE/\"reuse/reuse_summary.json\")[\"models\"][\"mlp\"]\\nassert original[\"status\"]==\"passed\" and all(original[\"checks\"].values())\\nassert read(BASE/\"reuse/mlp_fresh_reload_audit.json\")[\"status\"]==\"passed\"\\nprint({\"기준\":\"MLP 64/32/16×2\", \"최고epoch\":best_epoch,\"p5재생종료epoch\":stop,\"원본파일SHA\":\"PASS\",\"기록상p5시간초\":baseline[\"time_seconds\"],\"원래p10전체RSSbytes\":baseline[\"memory_bytes\"]})\\n------------------\\n\\n\\n\\x1b[31m---------------------------------------------------------------------------\\x1b[39m\\n\\x1b[31mKeyError\\x1b[39m                                  Traceback (most recent call last)\\n\\x1b[36mCell\\x1b[39m\\x1b[36m \\x1b[39m\\x1b[32mIn[3]\\x1b[39m\\x1b[32m, line 19\\x1b[39m\\n\\x1b[32m     15\\x1b[39m \\x1b[38;5;28;01massert\\x1b[39;00m base_history[\\x1b[32m2\\x1b[39m]==baseline[\\x1b[33m\"best_validation\"\\x1b[39m] \\x1b[38;5;28;01mand\\x1b[39;00m base_history[\\x1b[32m7\\x1b[39m]==baseline[\\x1b[33m\"last_epoch_record\"\\x1b[39m]\\n\\x1b[32m     16\\x1b[39m \\x1b[38;5;28;01massert\\x1b[39;00m base_summary[\\x1b[33m\"patience\"\\x1b[39m]==\\x1b[32m10\\x1b[39m \\x1b[38;5;28;01mand\\x1b[39;00m base_summary[\\x1b[33m\"best_epoch\"\\x1b[39m]==\\x1b[32m3\\x1b[39m\\n\\x1b[32m     17\\x1b[39m \\x1b[38;5;28;01massert\\x1b[39;00m base_summary[\\x1b[33m\"initial_optimizer_iterations\"\\x1b[39m]==\\x1b[32m0\\x1b[39m \\x1b[38;5;28;01mand\\x1b[39;00m base_summary[\\x1b[33m\"warm_started\"\\x1b[39m] \\x1b[38;5;28;01mis\\x1b[39;00m \\x1b[38;5;28;01mFalse\\x1b[39;00m\\n\\x1b[32m     18\\x1b[39m original=read(BASE/\\x1b[33m\"reuse/reuse_summary.json\"\\x1b[39m)[\\x1b[33m\"models\"\\x1b[39m][\\x1b[33m\"mlp\"\\x1b[39m]\\n\\x1b[32m---> \\x1b[39m\\x1b[32m19\\x1b[39m \\x1b[38;5;28;01massert\\x1b[39;00m original[\\x1b[33m\"status\"\\x1b[39m]==\\x1b[33m\"passed\"\\x1b[39m \\x1b[38;5;28;01mand\\x1b[39;00m all(original[\\x1b[33m\"checks\"\\x1b[39m].values())\\n\\x1b[32m     20\\x1b[39m \\x1b[38;5;28;01massert\\x1b[39;00m read(BASE/\\x1b[33m\"reuse/mlp_fresh_reload_audit.json\"\\x1b[39m)[\\x1b[33m\"status\"\\x1b[39m]==\\x1b[33m\"passed\"\\x1b[39m\\n\\x1b[32m     21\\x1b[39m print({\\x1b[33m\"기준\"\\x1b[39m:\\x1b[33m\"MLP 64/32/16×2\"\\x1b[39m, \\x1b[33m\"최고epoch\"\\x1b[39m:best_epoch,\\x1b[33m\"p5재생종료epoch\"\\x1b[39m:stop,\\x1b[33m\"원본파일SHA\"\\x1b[39m:\\x1b[33m\"PASS\"\\x1b[39m,\\x1b[33m\"기록상p5시간초\"\\x1b[39m:baseline[\\x1b[33m\"time_seconds\"\\x1b[39m],\\x1b[33m\"원래p10전체RSSbytes\"\\x1b[39m:baseline[\\x1b[33m\"memory_bytes\"\\x1b[39m]})\\n\\n\\x1b[31mKeyError\\x1b[39m: \\'status\\'\\n')",
+      "wall_seconds": 5.245115600060672,
+      "is_training_attempt": false
+    },
+    {
+      "attempt": "00_seed42_reuse_check.attempt_002",
+      "status": "passed",
+      "failure": null,
+      "wall_seconds": 4.385044800001197,
+      "is_training_attempt": false
+    }
+  ],
+  "completion_audit_previous_failures": [
+    {
+      "status": "failed",
+      "failure": "CellExecutionError(\"An error occurred while executing the following cell:\\n------------------\\nprivacy_checks=[]\\ncustomer_tokens=set(map(str,ids))\\ndef output_text(nb):\\n    texts=[]\\n    for cell in nb.cells:\\n        if cell.cell_type!='code':continue\\n        for out in cell.outputs:\\n            if out.output_type=='stream':texts.append(out.get('text',''))\\n            elif out.output_type in ['display_data','execute_result']:\\n                for mime,value in out.get('data',{}).items():\\n                    if mime in ['text/plain','text/html','application/json']:texts.append(value if isinstance(value,str) else json.dumps(value))\\n            elif out.output_type=='error':texts.extend(out.get('traceback',[]))\\n    return '\\\\n'.join(texts)\\nfor path in sorted((ROOT/'executed').glob('*.ipynb')):\\n    nb=nf.read(path,4);text=output_text(nb)\\n    possible=set(re.findall(r'(?<![A-Za-z0-9])[A-Za-z0-9]{10}(?![A-Za-z0-9])',text))\\n    assert not possible.intersection(customer_tokens),path.name+' contains a customer identifier'\\n    assert not re.search(r'array\\\\(\\\\[\\\\[|client_id\\\\s+p0\\\\s+p1',text),path.name+' may contain row/array output'\\n    privacy_checks.append({'executed_notebook':str(path),'exact_customer_identifier_matches':0,'raw_array_or_customer_row_pattern_matches':0,'status':'passed'})\\n    for cell in nb.cells:\\n        if cell.cell_type=='code':assert 'np.set_printoptions(threshold=np.inf)' not in cell.source\\nprint('PASS: 완료/실패 노트북의 텍스트 출력에서 실제 고객ID 및 원본행/대용량배열 패턴 없음')\\nprint('고객·입력·모델 바이너리·고객별 예측은 로컬 보존. 공유 후보는 노트북·코드·설정·SVG·집계·검사뿐입니다.')\\n\\n------------------\\n\\n\\n\\x1b[31m---------------------------------------------------------------------------\\x1b[39m\\n\\x1b[31mAssertionError\\x1b[39m                            Traceback (most recent call last)\\n\\x1b[36mCell\\x1b[39m\\x1b[36m \\x1b[39m\\x1b[32mIn[7]\\x1b[39m\\x1b[32m, line 21\\x1b[39m\\n\\x1b[32m     17\\x1b[39m     \\x1b[38;5;28;01massert\\x1b[39;00m \\x1b[38;5;28;01mnot\\x1b[39;00m possible.intersection(customer_tokens),path.name+\\x1b[33m' contains a customer identifier'\\x1b[39m\\n\\x1b[32m     18\\x1b[39m     \\x1b[38;5;28;01massert\\x1b[39;00m \\x1b[38;5;28;01mnot\\x1b[39;00m re.search(\\x1b[33mr'array\\\\(\\\\[\\\\[|client_id\\\\s+p0\\\\s+p1'\\x1b[39m,text),path.name+\\x1b[33m' may contain row/array output'\\x1b[39m\\n\\x1b[32m     19\\x1b[39m     privacy_checks.append({\\x1b[33m'executed_notebook'\\x1b[39m:str(path),\\x1b[33m'exact_customer_identifier_matches'\\x1b[39m:\\x1b[32m0\\x1b[39m,\\x1b[33m'raw_array_or_customer_row_pattern_matches'\\x1b[39m:\\x1b[32m0\\x1b[39m,\\x1b[33m'status'\\x1b[39m:\\x1b[33m'passed'\\x1b[39m})\\n\\x1b[32m     20\\x1b[39m     \\x1b[38;5;28;01mfor\\x1b[39;00m cell \\x1b[38;5;28;01min\\x1b[39;00m nb.cells:\\n\\x1b[32m---> \\x1b[39m\\x1b[32m21\\x1b[39m         \\x1b[38;5;28;01mif\\x1b[39;00m cell.cell_type==\\x1b[33m'code'\\x1b[39m:\\x1b[38;5;28;01massert\\x1b[39;00m \\x1b[33m'np.set_printoptions(threshold=np.inf)'\\x1b[39m \\x1b[38;5;28;01mnot\\x1b[39;00m \\x1b[38;5;28;01min\\x1b[39;00m cell.source\\n\\x1b[32m     22\\x1b[39m print(\\x1b[33m'PASS: 완료/실패 노트북의 텍스트 출력에서 실제 고객ID 및 원본행/대용량배열 패턴 없음'\\x1b[39m)\\n\\x1b[32m     23\\x1b[39m print(\\x1b[33m'고객·입력·모델 바이너리·고객별 예측은 로컬 보존. 공유 후보는 노트북·코드·설정·SVG·집계·검사뿐입니다.'\\x1b[39m)\\n\\n\\x1b[31mAssertionError\\x1b[39m: \\n\")",
+      "wall_seconds": 5.506026900024153,
+      "is_training_attempt": false
+    }
+  ],
+  "seed42_reuse_audit_failures_are_not_training_attempts": true,
+  "new_seed_initial_weight_hashes_and_exploratory42": {
+    "2026": "8f640aa952238c41a01cc2a8f9be083247797cbaae6b96866877b59744490ce3",
+    "3407": "2d8f968afff9e2ccd69e1d5a90ab4117d76929142963262e8601a201a9ab73ac",
+    "42": "1830664f25050c49ee001d6e6c05b4aa94d337bf015e26b576dc71fe1f84ffca"
+  },
+  "training_order_checks": [
+    {
+      "seed": 2026,
+      "common_epochs": 13,
+      "all_existing_epochs_match_original_seed_plus_epoch_shuffle": true,
+      "same_seed_pair_common_order_matches": true,
+      "same_seed_pair_initial_weights_match": true,
+      "loader_modified_to_force_match": false,
+      "status": "passed"
+    },
+    {
+      "seed": 3407,
+      "common_epochs": 6,
+      "all_existing_epochs_match_original_seed_plus_epoch_shuffle": true,
+      "same_seed_pair_common_order_matches": true,
+      "same_seed_pair_initial_weights_match": true,
+      "loader_modified_to_force_match": false,
+      "status": "passed"
+    }
+  ],
+  "structure_reload_and_evaluation_checks": [
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "first_dense_units": 64,
+      "shared_units": 32,
+      "branch_units": 16,
+      "shared_dropout": 0.0,
+      "checkpoint_optimizer_step": 15008,
+      "best_epoch": 8,
+      "fresh_process_reload_max_abs_error": 0.0,
+      "validation_customers": 40008,
+      "globally_selected": 12002,
+      "metric_recomputed_from_saved_validation_predictions": true,
+      "status": "passed"
+    },
+    {
+      "seed": 2026,
+      "variant": "B",
+      "first_dense_units": 64,
+      "shared_units": 32,
+      "branch_units": 16,
+      "shared_dropout": 0.2,
+      "checkpoint_optimizer_step": 18760,
+      "best_epoch": 10,
+      "fresh_process_reload_max_abs_error": 0.0,
+      "validation_customers": 40008,
+      "globally_selected": 12002,
+      "metric_recomputed_from_saved_validation_predictions": true,
+      "status": "passed"
+    },
+    {
+      "seed": 3407,
+      "variant": "baseline",
+      "first_dense_units": 64,
+      "shared_units": 32,
+      "branch_units": 16,
+      "shared_dropout": 0.0,
+      "checkpoint_optimizer_step": 1876,
+      "best_epoch": 1,
+      "fresh_process_reload_max_abs_error": 0.0,
+      "validation_customers": 40008,
+      "globally_selected": 12002,
+      "metric_recomputed_from_saved_validation_predictions": true,
+      "status": "passed"
+    },
+    {
+      "seed": 3407,
+      "variant": "B",
+      "first_dense_units": 64,
+      "shared_units": 32,
+      "branch_units": 16,
+      "shared_dropout": 0.2,
+      "checkpoint_optimizer_step": 1876,
+      "best_epoch": 1,
+      "fresh_process_reload_max_abs_error": 0.0,
+      "validation_customers": 40008,
+      "globally_selected": 12002,
+      "metric_recomputed_from_saved_validation_predictions": true,
+      "status": "passed"
+    }
+  ],
+  "output_privacy_checks": [
+    {
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\00_seed42_reuse_check.attempt_001.ipynb",
+      "exact_customer_identifier_matches": 0,
+      "raw_array_or_customer_row_pattern_matches": 0,
+      "status": "passed"
+    },
+    {
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\00_seed42_reuse_check.attempt_002.ipynb",
+      "exact_customer_identifier_matches": 0,
+      "raw_array_or_customer_row_pattern_matches": 0,
+      "status": "passed"
+    },
+    {
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\10_train_mlp_baseline_2026.attempt_001.ipynb",
+      "exact_customer_identifier_matches": 0,
+      "raw_array_or_customer_row_pattern_matches": 0,
+      "status": "passed"
+    },
+    {
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\11_train_mlp_B_2026.attempt_001.ipynb",
+      "exact_customer_identifier_matches": 0,
+      "raw_array_or_customer_row_pattern_matches": 0,
+      "status": "passed"
+    },
+    {
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\12_train_mlp_baseline_3407.attempt_001.ipynb",
+      "exact_customer_identifier_matches": 0,
+      "raw_array_or_customer_row_pattern_matches": 0,
+      "status": "passed"
+    },
+    {
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\13_train_mlp_B_3407.attempt_001.ipynb",
+      "exact_customer_identifier_matches": 0,
+      "raw_array_or_customer_row_pattern_matches": 0,
+      "status": "passed"
+    },
+    {
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\90_results.attempt_001.ipynb",
+      "exact_customer_identifier_matches": 0,
+      "raw_array_or_customer_row_pattern_matches": 0,
+      "status": "passed"
+    },
+    {
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\95_completion_checks.attempt_001.ipynb",
+      "exact_customer_identifier_matches": 0,
+      "raw_array_or_customer_row_pattern_matches": 0,
+      "status": "passed"
+    },
+    {
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\95_completion_checks.attempt_002.ipynb",
+      "exact_customer_identifier_matches": 0,
+      "raw_array_or_customer_row_pattern_matches": 0,
+      "status": "passed"
+    }
+  ],
+  "no_tensorflow_imported": true,
+  "no_training_or_prediction_in_this_notebook": true,
+  "no_mlp_sequence_padding_or_raw_source_audit_added": true,
+  "no_extra_training_for_bce": true,
+  "logged_bce_read_from_history": true,
+  "B_training_bce_has_dropout_active": true,
+  "validation_and_reload_training": false,
+  "primary_new_seeds": [
+    2026,
+    3407
+  ],
+  "secondary_seeds_include_exploratory42": [
+    42,
+    2026,
+    3407
+  ],
+  "standard_deviation_ddof": 1,
+  "same_validation_customers_not_new_customer_generalization": true,
+  "additional_seed_or_gru_tuning_ml_ensemble_test_started": false,
+  "result_files_sha256": {
+    "RESULTS.md": "efac3bc03c3bd5ce528e519b2da197c1a71fe7edd1946bce73bc00f652eb7fca",
+    "seed_repeat_results.json": "6f657e6031dd2c41ee9c414501047ae5074cdecfe1fe312dc593f7cdf18a29d4",
+    "all_runs_scorecard.csv": "e578ce0aae83af26d7f11444ef2536dc2a446a9b06a4721ed9ce278298eb33f9",
+    "paired_results.csv": "c1044997c29e778bdd6269c665c37a35153b6ee4c6e43cc32d5aad25cc9dd12e",
+    "seed_summary.csv": "6e380ec31ebf22ab9ebc6fcc9a06c524af0f6d92cc80fec687ff005dbaafa79f",
+    "epoch_history.csv": "25dd2305eaa0bf58d1382b601b1d2f4db1a01deed27519f5b95a7c2effe443a3",
+    "order_pair_checks.json": "7c1549021f48941e46a42820c61817ee5d798074dc14f56a5082e679c75bdf17",
+    "seed_repeat_learning_curves.svg": "b0c32233fbebb01fc7eb78a50883d62ea270c8315f3913f60a5d40ff69d7e933",
+    "paired_seed_differences.svg": "37e7be68237a92ca1cfbffad6604bafd2023c71c3f93a435d7fe1cfb1720ab15"
+  }
+}

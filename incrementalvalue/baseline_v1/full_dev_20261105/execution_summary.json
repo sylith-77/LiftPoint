@@ -1,0 +1,586 @@
+{
+  "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6",
+  "scope": "full-development GRU/MLP single-seed observation only; no ranking",
+  "input_verification": {
+    "status": "passed",
+    "train_customers": 120023,
+    "validation_customers": 40008,
+    "final_test_customers": 0,
+    "static_shape": [
+      160031,
+      91
+    ],
+    "sequence_shape": [
+      160031,
+      60,
+      65
+    ],
+    "train_real_steps": 2325029,
+    "valid_steps": 3101146,
+    "age_median": 45.0,
+    "static_train_mean_max_abs": 1.2420190368282953e-07,
+    "sequence_train_mean_max_abs": 2.775210767531738e-05,
+    "checks": [
+      "fixed split hash/IDs",
+      "no final test",
+      "label equality",
+      "train-only age/vocabulary/scalers",
+      "forbidden features absent",
+      "finite values",
+      "flags/shares in range",
+      "category sum one",
+      "right-zero padding",
+      "length masks",
+      "training standardized means",
+      "receipt totals agree with independent audit",
+      "source parity on synthetic and actual sample"
+    ],
+    "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6"
+  },
+  "cost": {
+    "feasible_for_observation": true,
+    "rows": [
+      {
+        "model": "mlp",
+        "epoch1_seconds": 8.107765299966559,
+        "epoch2_seconds": 5.794658900005743,
+        "fit_seconds": 13.984518300043419,
+        "sampled_rss_gib": 0.4966926574707031,
+        "min_system_available_gib": 5.042682647705078,
+        "estimated_50_epoch_seconds": 292.04605140024796
+      },
+      {
+        "model": "gru",
+        "epoch1_seconds": 106.03134300000966,
+        "epoch2_seconds": 116.38250010006595,
+        "fit_seconds": 222.53290210000705,
+        "sampled_rss_gib": 2.877735137939453,
+        "min_system_available_gib": 1.71148681640625,
+        "estimated_50_epoch_seconds": 5808.773847903241
+      }
+    ],
+    "decision_rule": "sum of measured full-scale 50-epoch projections <= 2 hours; measured available memory > 384 MiB",
+    "scope": "resource feasibility only, not performance/model selection",
+    "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6"
+  },
+  "run_validity": {
+    "decision_time_kst": "2026-11-05T17:55:19.028810+09:00",
+    "excluded_observation_attempt": {
+      "notebook": "06_observation_mlp.ipynb",
+      "attempt": "001",
+      "original_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp",
+      "archive_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\invalid\\mlp_prefetch_race_attempt001",
+      "reason": "PyDatasetAdapter starts enqueuer before dataset.on_epoch_begin; mutating order in that hook races with batch prefetch. Exclude regardless of observed scores.",
+      "use_for_model_selection": false,
+      "use_for_patience_comparison": false
+    },
+    "cost_runs": {
+      "scope": "resource measurements only; not performance comparisons",
+      "batch_order_v1": true,
+      "note": "Cost model architecture, batch size and input semantics unchanged. Resource results retained for feasibility; observation uses corrected deterministic order."
+    },
+    "fix": "initialize shuffled order before enqueuer start; update it only in on_epoch_end after enqueuer stop; on_epoch_begin does not mutate it",
+    "checks": "00_batch_loading_checks.ipynb passed; reset, before/after epoch begin, same seed, next epoch and validation order",
+    "official_observation_attempts": {
+      "mlp": "002",
+      "gru": "001"
+    }
+  },
+  "failures_and_fixes": {
+    "failures_and_invalid_runs": [
+      {
+        "stage": "00_synthetic_checks initial execution",
+        "error": "NameError: SimpleNamespace missing after adapting notebook environment cell",
+        "fix": "explicit import added; attempt_001 and attempt_002 passed",
+        "actual_full_data_or_training_affected": false
+      },
+      {
+        "stage": "05_cost_review attempt_001",
+        "error": "Started before GRU fresh-process reload record existed; prerequisite FileNotFoundError",
+        "fix": "waited for GRU notebook completion, reran attempt_002 successfully",
+        "actual_full_data_or_training_affected": false
+      },
+      {
+        "stage": "06_observation_mlp attempt_001",
+        "status": "excluded despite completed numeric/reload checks",
+        "error": "Batch order could race because Keras starts enqueuer before on_epoch_begin shuffle",
+        "fix": "shuffle before worker start and after worker stop; regression notebook passed; official observation attempt_002 restarted from initialization",
+        "archive_path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\invalid\\mlp_prefetch_race_attempt001",
+        "performance_or_patience_use": false
+      },
+      {
+        "stage": "08 report authoring before notebook execution",
+        "error": "Nested newline quoting caused SyntaxError while preparing code cell",
+        "fix": "raw source strings; ast and nbformat validation before writing notebook",
+        "actual_full_data_or_training_affected": false
+      }
+    ],
+    "implementation_changes": [
+      "NumPy aggregation matches pinned baseline definitions: synthetic 40 cases and actual 38 customers, max abs error zero.",
+      "Whole sequence boolean-index training/validation copies replaced with batch loading; static data remains in RAM.",
+      "GRU observation uses per-batch independent mapping/copy/close to release resident mappings; batch values checked equal.",
+      "Completed original input generation had high mmap RSS; future 01b mapping-recycle source prepared and synthetic mapping tested, full input rebuild not rerun.",
+      "Batch ordering bug fixed before official observation; cost runs retained only as full-scale resource measurements, never performance selection."
+    ],
+    "warnings_preserved": [
+      "NumPy/pandas timedelta generic-unit deprecation",
+      "TensorFlow CPU oneDNN bool fallback",
+      "Keras reset_default_graph deprecation",
+      "Jupyter local TCP warning"
+    ],
+    "sensitive_output_handling": "Synthetic fixture table initially reused split client IDs; table outputs redacted from old local notebook copies and safe aggregate-only attempt_002 re-executed."
+  },
+  "trends": [
+    {
+      "model": "mlp",
+      "epochs_run": 13,
+      "best_epoch": 3,
+      "stop_reason": "patience",
+      "train_bce_first": 0.5481793284416199,
+      "train_bce_last": 0.5328890085220337,
+      "val_bce_first": 0.546904981136322,
+      "val_bce_last": 0.5475741028785706,
+      "effect_first_pp": 5.7687073945999146,
+      "effect_best_pp": 6.355464458465576,
+      "effect_last_pp": 5.098098516464233,
+      "whole_effect_pp": 3.3239245414733887,
+      "gain_best_pp": 3.0315399169921875,
+      "fit_seconds": 85.53509469993878,
+      "sampled_rss_gib": 0.49845123291015625
+    },
+    {
+      "model": "gru",
+      "epochs_run": 15,
+      "best_epoch": 5,
+      "stop_reason": "patience",
+      "train_bce_first": 0.5494292378425598,
+      "train_bce_last": 0.5237621068954468,
+      "val_bce_first": 0.5462899208068848,
+      "val_bce_last": 0.5511013269424438,
+      "effect_first_pp": 4.509413242340088,
+      "effect_best_pp": 6.4695000648498535,
+      "effect_last_pp": 5.100131034851074,
+      "whole_effect_pp": 3.3239245414733887,
+      "gain_best_pp": 3.145575523376465,
+      "fit_seconds": 1588.4516648000572,
+      "sampled_rss_gib": 0.562713623046875
+    }
+  ],
+  "patience": [
+    {
+      "patience": 3,
+      "stop_epoch": 6,
+      "stopping_trigger_observed": true,
+      "selected_epoch": 3,
+      "uplift_at_30": 0.06355464458465576,
+      "consumed_seconds": 41.98311379994266,
+      "saved_seconds_vs_observed": 43.29474410007242,
+      "missed_observed_uplift": 0.0,
+      "model": "mlp",
+      "effect_pp": 6.355464458465576,
+      "missed_improvement_pp": 0.0
+    },
+    {
+      "patience": 5,
+      "stop_epoch": 8,
+      "stopping_trigger_observed": true,
+      "selected_epoch": 3,
+      "uplift_at_30": 0.06355464458465576,
+      "consumed_seconds": 55.30578559997957,
+      "saved_seconds_vs_observed": 29.972072300035506,
+      "missed_observed_uplift": 0.0,
+      "model": "mlp",
+      "effect_pp": 6.355464458465576,
+      "missed_improvement_pp": 0.0
+    },
+    {
+      "patience": 10,
+      "stop_epoch": 13,
+      "stopping_trigger_observed": true,
+      "selected_epoch": 3,
+      "uplift_at_30": 0.06355464458465576,
+      "consumed_seconds": 85.27785790001508,
+      "saved_seconds_vs_observed": 0.0,
+      "missed_observed_uplift": 0.0,
+      "model": "mlp",
+      "effect_pp": 6.355464458465576,
+      "missed_improvement_pp": 0.0
+    },
+    {
+      "patience": 3,
+      "stop_epoch": 8,
+      "stopping_trigger_observed": true,
+      "selected_epoch": 5,
+      "uplift_at_30": 0.06469500064849854,
+      "consumed_seconds": 683.2289415001869,
+      "saved_seconds_vs_observed": 904.8788003997179,
+      "missed_observed_uplift": 0.0,
+      "model": "gru",
+      "effect_pp": 6.4695000648498535,
+      "missed_improvement_pp": 0.0
+    },
+    {
+      "patience": 5,
+      "stop_epoch": 10,
+      "stopping_trigger_observed": true,
+      "selected_epoch": 5,
+      "uplift_at_30": 0.06469500064849854,
+      "consumed_seconds": 911.7504746001214,
+      "saved_seconds_vs_observed": 676.3572672997834,
+      "missed_observed_uplift": 0.0,
+      "model": "gru",
+      "effect_pp": 6.4695000648498535,
+      "missed_improvement_pp": 0.0
+    },
+    {
+      "patience": 10,
+      "stop_epoch": 15,
+      "stopping_trigger_observed": true,
+      "selected_epoch": 5,
+      "uplift_at_30": 0.06469500064849854,
+      "consumed_seconds": 1588.1077418999048,
+      "saved_seconds_vs_observed": 0.0,
+      "missed_observed_uplift": 0.0,
+      "model": "gru",
+      "effect_pp": 6.4695000648498535,
+      "missed_improvement_pp": 0.0
+    }
+  ],
+  "fresh_reload": {
+    "mlp": {
+      "status": "passed",
+      "model": "mlp",
+      "max_abs_prediction_error": 0.0,
+      "manual_metric_check": "passed",
+      "padding_error": null,
+      "selected_treated_buyers": 3317,
+      "selected_control_buyers": 3059,
+      "selected": 12002,
+      "selected_treated": 5885,
+      "selected_control": 6117,
+      "uplift_at_30": 0.06355464458465576,
+      "whole_population_uplift": 0.03323924541473389,
+      "selection_gain": 0.030315399169921875,
+      "estimated_additional_buyers": 762.7828443050385
+    },
+    "gru": {
+      "status": "passed",
+      "model": "gru",
+      "max_abs_prediction_error": 0.0,
+      "manual_metric_check": "passed",
+      "padding_error": 0.0,
+      "selected_treated_buyers": 3398,
+      "selected_control_buyers": 3124,
+      "selected": 12002,
+      "selected_treated": 5896,
+      "selected_control": 6106,
+      "uplift_at_30": 0.06469500064849854,
+      "whole_population_uplift": 0.03323924541473389,
+      "selection_gain": 0.03145575523376465,
+      "estimated_additional_buyers": 776.4693977832794
+    }
+  },
+  "observations": {
+    "mlp": {
+      "purpose": "full development cost/learning observation only; no winner or final test",
+      "model": "mlp",
+      "mode": "observation",
+      "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6",
+      "seed": 42,
+      "batch_size": 64,
+      "max_epochs": 50,
+      "patience": 10,
+      "min_delta": 0.0,
+      "learning_rate": 0.001,
+      "train_customers": 120023,
+      "validation_customers": 40008,
+      "final_test_customers": 0,
+      "initial_weights_sha256": "1830664f25050c49ee001d6e6c05b4aa94d337bf015e26b576dc71fe1f84ffca",
+      "initial_optimizer_iterations": 0,
+      "warm_started": false,
+      "epochs_run": 13,
+      "best_epoch": 3,
+      "stop_epoch": 13,
+      "stop_reason": "patience",
+      "fit_seconds": 85.53509469993878,
+      "memory": {
+        "sample_interval_seconds": 0.2,
+        "samples": 395,
+        "sampled_max_kernel_rss_bytes": 535207936,
+        "minimum_available_system_memory_bytes": 2539827200,
+        "note": "Sampled RSS includes mmap resident pages, data/framework/kernel. Not guaranteed instantaneous peak. GPU memory not measured."
+      },
+      "parameters": 9058,
+      "versions": {
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbformat": "5.11.1",
+        "nbclient": "0.11.0",
+        "ipykernel": "7.4.0"
+      },
+      "python": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "devices": [
+        "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+      ],
+      "cpu_threads": {
+        "intra": 2,
+        "inter": 1
+      },
+      "padding_error_before": null,
+      "padding_error_after": null,
+      "padding_error_reloaded": null,
+      "factual_branch_checks": [
+        {
+          "condition": 0,
+          "observed_gradient_nonzero": true,
+          "opposite_direct_gradient_zero": true
+        },
+        {
+          "condition": 1,
+          "observed_gradient_nonzero": true,
+          "opposite_direct_gradient_zero": true
+        }
+      ],
+      "reload_max_abs_error": 0.0,
+      "best_validation": {
+        "epoch": 3,
+        "loss": 0.5403422117233276,
+        "val_loss": 0.5461313724517822,
+        "manual_val_bce": 0.5461313619064272,
+        "selected": 12002,
+        "selected_treated": 5885,
+        "selected_control": 6117,
+        "uplift_at_30": 0.06355464458465576,
+        "whole_population_uplift": 0.03323924541473389,
+        "selection_gain": 0.030315399169921875,
+        "estimated_additional_buyers": 762.7828443050385,
+        "epoch_wall_seconds": 6.125686799990945,
+        "kernel_rss_bytes": 532205568,
+        "system_available_bytes": 4313862144
+      },
+      "batch_loading": "mmap + PyDataset: workers=2, queue=2, fixed-order validation, shuffled training indices per seed+epoch",
+      "measurement_notes": [
+        "Each notebook uses a fresh kernel; model cost and observation separately initialized.",
+        "Epoch wall includes training, built-in validation, full custom prediction, checkpoint and early-stop callbacks; history JSON writing adds small uncounted overhead.",
+        "fit seconds includes fit initialization and callbacks. RSS sampling includes mmap pages and framework. Not true peak or GPU memory. No tracemalloc."
+      ],
+      "artifacts": {
+        "best.keras": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp\\best.keras",
+        "history.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp\\history.json",
+        "learning_curves.png": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp\\learning_curves.png",
+        "validation_predictions.npz": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp\\validation_predictions.npz",
+        "fit_measurements.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp\\fit_measurements.json"
+      }
+    },
+    "gru": {
+      "purpose": "full development cost/learning observation only; no winner or final test",
+      "model": "gru",
+      "mode": "observation",
+      "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6",
+      "seed": 42,
+      "batch_size": 64,
+      "max_epochs": 50,
+      "patience": 10,
+      "min_delta": 0.0,
+      "learning_rate": 0.001,
+      "train_customers": 120023,
+      "validation_customers": 40008,
+      "final_test_customers": 0,
+      "initial_weights_sha256": "b874ebdc8a7ad6d6e1e39e25585787b77447a21732e631fadaa86bfa9ead0395",
+      "initial_optimizer_iterations": 0,
+      "warm_started": false,
+      "epochs_run": 15,
+      "best_epoch": 5,
+      "stop_epoch": 15,
+      "stop_reason": "patience",
+      "fit_seconds": 1588.4516648000572,
+      "memory": {
+        "sample_interval_seconds": 0.2,
+        "samples": 7170,
+        "sampled_max_kernel_rss_bytes": 604209152,
+        "minimum_available_system_memory_bytes": 1489903616,
+        "note": "Sampled RSS includes mmap resident pages, data/framework/kernel. Not guaranteed instantaneous peak. GPU memory not measured."
+      },
+      "parameters": 13634,
+      "versions": {
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbformat": "5.11.1",
+        "nbclient": "0.11.0",
+        "ipykernel": "7.4.0"
+      },
+      "python": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "devices": [
+        "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+      ],
+      "cpu_threads": {
+        "intra": 2,
+        "inter": 1
+      },
+      "padding_error_before": 0.0,
+      "padding_error_after": 0.0,
+      "padding_error_reloaded": 0.0,
+      "factual_branch_checks": [
+        {
+          "condition": 0,
+          "observed_gradient_nonzero": true,
+          "opposite_direct_gradient_zero": true
+        },
+        {
+          "condition": 1,
+          "observed_gradient_nonzero": true,
+          "opposite_direct_gradient_zero": true
+        }
+      ],
+      "reload_max_abs_error": 0.0,
+      "best_validation": {
+        "epoch": 5,
+        "loss": 0.5370975732803345,
+        "val_loss": 0.5432663559913635,
+        "manual_val_bce": 0.5432666020989,
+        "selected": 12002,
+        "selected_treated": 5896,
+        "selected_control": 6106,
+        "uplift_at_30": 0.06469500064849854,
+        "whole_population_uplift": 0.03323924541473389,
+        "selection_gain": 0.03145575523376465,
+        "estimated_additional_buyers": 776.4693977832794,
+        "epoch_wall_seconds": 83.58831409993581,
+        "kernel_rss_bytes": 601645056,
+        "system_available_bytes": 3971067904
+      },
+      "batch_loading": "mmap + PyDataset: workers=2, queue=2, fixed-order validation, shuffled training indices per seed+epoch",
+      "measurement_notes": [
+        "Each notebook uses a fresh kernel; model cost and observation separately initialized.",
+        "Epoch wall includes training, built-in validation, full custom prediction, checkpoint and early-stop callbacks; history JSON writing adds small uncounted overhead.",
+        "fit seconds includes fit initialization and callbacks. RSS sampling includes mmap pages and framework. Not true peak or GPU memory. No tracemalloc."
+      ],
+      "artifacts": {
+        "best.keras": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\gru\\best.keras",
+        "history.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\gru\\history.json",
+        "learning_curves.png": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\gru\\learning_curves.png",
+        "validation_predictions.npz": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\gru\\validation_predictions.npz",
+        "fit_measurements.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\gru\\fit_measurements.json"
+      }
+    }
+  },
+  "execution_logs_before_analysis": [
+    {
+      "notebook": "00_batch_loading_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 19.77656970010139,
+      "sampled_runner_tree_rss_gib": 0.3842010498046875
+    },
+    {
+      "notebook": "00_batch_loading_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 8.792382999905385,
+      "sampled_runner_tree_rss_gib": 0.3840446472167969
+    },
+    {
+      "notebook": "00_memory_mapping_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 3.032298899954185,
+      "sampled_runner_tree_rss_gib": 0.13932037353515625
+    },
+    {
+      "notebook": "00_synthetic_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 15.178680400014855,
+      "sampled_runner_tree_rss_gib": 0.3994255065917969
+    },
+    {
+      "notebook": "00_synthetic_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 20.539393699960783,
+      "sampled_runner_tree_rss_gib": 0.3999671936035156
+    },
+    {
+      "notebook": "00_synthetic_checks.ipynb",
+      "status": "failed",
+      "wall_seconds": 5.817429500049911,
+      "sampled_runner_tree_rss_gib": 0.19613265991210938
+    },
+    {
+      "notebook": "01_build_full_inputs.ipynb",
+      "status": "passed",
+      "wall_seconds": 474.32882129994687,
+      "sampled_runner_tree_rss_gib": 5.182140350341797
+    },
+    {
+      "notebook": "02_inspect_full_inputs.ipynb",
+      "status": "passed",
+      "wall_seconds": 10.864168500062078,
+      "sampled_runner_tree_rss_gib": 2.6122207641601562
+    },
+    {
+      "notebook": "03_cost_mlp.ipynb",
+      "status": "passed",
+      "wall_seconds": 137.25008450006135,
+      "sampled_runner_tree_rss_gib": 0.9794960021972656
+    },
+    {
+      "notebook": "04_cost_gru.ipynb",
+      "status": "passed",
+      "wall_seconds": 379.34458219993394,
+      "sampled_runner_tree_rss_gib": 4.061920166015625
+    },
+    {
+      "notebook": "05_cost_review.ipynb",
+      "status": "failed",
+      "wall_seconds": 4.180229499936104,
+      "sampled_runner_tree_rss_gib": 0.14558029174804688
+    },
+    {
+      "notebook": "05_cost_review.ipynb",
+      "status": "passed",
+      "wall_seconds": 2.544475599890575,
+      "sampled_runner_tree_rss_gib": 0.13917922973632812
+    },
+    {
+      "notebook": "06_observation_mlp.ipynb",
+      "status": "excluded",
+      "wall_seconds": 231.93645899998955,
+      "sampled_runner_tree_rss_gib": 0.9765853881835938
+    },
+    {
+      "notebook": "06_observation_mlp.ipynb",
+      "status": "passed",
+      "wall_seconds": 187.14347290003207,
+      "sampled_runner_tree_rss_gib": 0.9781341552734375
+    },
+    {
+      "notebook": "07_observation_gru.ipynb",
+      "status": "passed",
+      "wall_seconds": 1756.886430799961,
+      "sampled_runner_tree_rss_gib": 1.0527496337890625
+    }
+  ],
+  "not_executed": [
+    "7 models x 3 seeds",
+    "tuning",
+    "final test",
+    "bootstrap",
+    "winner selection"
+  ],
+  "remaining_decisions": [
+    "본 반복 비교 공통 patience",
+    "반복 시드와 총 비교·튜닝 예산",
+    "나머지 후보 구조·마스킹 구현 검증",
+    "최종 테스트 모델·재학습 정책"
+  ],
+  "local_paths": {
+    "run_root": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105",
+    "inputs": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\inputs",
+    "cost_runs": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\cost",
+    "observations": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation"
+  }
+}

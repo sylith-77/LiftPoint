@@ -1,0 +1,17 @@
+{
+  "training": false,
+  "status": "passed",
+  "model": "simplernn",
+  "max_abs_prediction_error": 0.0,
+  "manual_metric_check": "passed",
+  "padding_error": 0.0,
+  "selected_treated_buyers": 3638,
+  "selected_control_buyers": 3395,
+  "selected": 12002,
+  "selected_treated": 5912,
+  "selected_control": 6090,
+  "uplift_at_30": 0.05788731575012207,
+  "whole_population_uplift": 0.03323924541473389,
+  "selection_gain": 0.024648070335388184,
+  "estimated_additional_buyers": 694.7635636329651
+}

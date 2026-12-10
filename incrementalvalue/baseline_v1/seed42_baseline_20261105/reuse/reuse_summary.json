@@ -1,0 +1,213 @@
+{
+  "status": "passed",
+  "method": "strict first-stop p5 replay with identical recoverable saved best; no fitting",
+  "models": {
+    "mlp": {
+      "model": "mlp",
+      "reuse_method": "record replay of official p10 run, restoring identical saved best before first p5 stop; no new fit",
+      "p5_stop_epoch": 8,
+      "best_epoch": 3,
+      "best_validation": {
+        "epoch": 3,
+        "loss": 0.5403422117233276,
+        "val_loss": 0.5461313724517822,
+        "manual_val_bce": 0.5461313619064272,
+        "selected": 12002,
+        "selected_treated": 5885,
+        "selected_control": 6117,
+        "uplift_at_30": 0.06355464458465576,
+        "whole_population_uplift": 0.03323924541473389,
+        "selection_gain": 0.030315399169921875,
+        "estimated_additional_buyers": 762.7828443050385,
+        "epoch_wall_seconds": 6.125686799990945,
+        "kernel_rss_bytes": 532205568,
+        "system_available_bytes": 4313862144
+      },
+      "epochs_replayed": 8,
+      "actual_original_epochs": 13,
+      "actual_original_patience": 10,
+      "effective_patience": 5,
+      "replayed_epoch_seconds": 55.30578559997957,
+      "epoch_seconds": [
+        9.373413400026038,
+        6.075939700007439,
+        6.125686799990945,
+        7.324364500003867,
+        5.852397299953736,
+        7.231312099960633,
+        7.655232200049795,
+        5.667439599987119
+      ],
+      "original_fit_seconds": 85.53509469993878,
+      "original_sampled_rss_bytes": 535207936,
+      "parameters": 9058,
+      "initial_weights_sha256": "1830664f25050c49ee001d6e6c05b4aa94d337bf015e26b576dc71fe1f84ffca",
+      "source_best_model": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp\\best.keras",
+      "source_history": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp\\history.json",
+      "source_summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp\\summary.json",
+      "source_execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\logs\\06_observation_mlp_attempt_002_execution.json",
+      "official_attempt": "002",
+      "source_files_sha256": {
+        "best.keras": "3d9fe08170410fa6588962738a351c0cc472e71d61880d53a67e391ea8f8d22e",
+        "history.json": "aeb99542671a709020f2f1be209c282873442f1c2e9b62956c9207d9eac130cf",
+        "summary.json": "a10ac87e72159465f02d7d643d1cbf974a6aa86bd7b06720b93f0a7d8e33f282",
+        "validation_predictions.npz": "02560a595168446e727a3d22944e525d8f7f06d8dda23e6e70c85d37edfa6d6a",
+        "06_observation_mlp_attempt_002_execution.json": "f999163ca9a670f8dc615b4f7adef3cb1ec75187f30fb6fc6abcef3e6d453769"
+      },
+      "model_definition_sha256": "6adb6728e088cfe3ee32e6f27d5fd48ffe2da01b163d294ec2fcf20e855df222",
+      "input_sha256": {
+        "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+        "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+        "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+      },
+      "loader_note": "Current mmap loader matches official GRU loader. Original MLP runtime predated the sequence-only mmap change; its static-only branch and order policy are unchanged. This implementation-only difference does not change MLP input or ordering.",
+      "original_loader_sha256": "ccf20337c3fc08f8d3d846601767cf2416f68962c71764a02659929ee0f23f67",
+      "current_loader_sha256": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335",
+      "checks": {
+        "fixed_inputs": true,
+        "common_training_settings_except_replayed_patience": true,
+        "versions_equal": true,
+        "official_valid_attempt": true,
+        "current_best_is_same_epoch_and_score": true,
+        "definition_matches_prepared": true,
+        "same_metric_code": true
+      },
+      "fresh_audit": {
+        "status": "passed",
+        "model": "mlp",
+        "max_abs_reload_prediction_error": 0.0,
+        "new_definition_max_abs_prediction_error": 0.0,
+        "new_definition_observed_loss_error": 0.0,
+        "new_definition_gradient_error": 0.0,
+        "padding_error": null,
+        "initial_hash_matches": true,
+        "parameters_match": true,
+        "score": {
+          "selected": 12002,
+          "selected_treated": 5885,
+          "selected_control": 6117,
+          "uplift_at_30": 0.06355464458465576,
+          "whole_population_uplift": 0.03323924541473389,
+          "selection_gain": 0.030315399169921875,
+          "estimated_additional_buyers": 762.7828443050385
+        },
+        "audit_seconds": 167.17724160000216
+      },
+      "reused_valid": true
+    },
+    "gru": {
+      "model": "gru",
+      "reuse_method": "record replay of official p10 run, restoring identical saved best before first p5 stop; no new fit",
+      "p5_stop_epoch": 10,
+      "best_epoch": 5,
+      "best_validation": {
+        "epoch": 5,
+        "loss": 0.5370975732803345,
+        "val_loss": 0.5432663559913635,
+        "manual_val_bce": 0.5432666020989,
+        "selected": 12002,
+        "selected_treated": 5896,
+        "selected_control": 6106,
+        "uplift_at_30": 0.06469500064849854,
+        "whole_population_uplift": 0.03323924541473389,
+        "selection_gain": 0.03145575523376465,
+        "estimated_additional_buyers": 776.4693977832794,
+        "epoch_wall_seconds": 83.58831409993581,
+        "kernel_rss_bytes": 601645056,
+        "system_available_bytes": 3971067904
+      },
+      "epochs_replayed": 10,
+      "actual_original_epochs": 15,
+      "actual_original_patience": 10,
+      "effective_patience": 5,
+      "replayed_epoch_seconds": 911.7504746001214,
+      "epoch_seconds": [
+        79.3864083000226,
+        71.89418079995085,
+        74.9233764000237,
+        77.41097090009134,
+        83.58831409993581,
+        87.47800850006752,
+        98.76912990002893,
+        109.77855260006618,
+        112.8859743999783,
+        115.63555869995616
+      ],
+      "original_fit_seconds": 1588.4516648000572,
+      "original_sampled_rss_bytes": 604209152,
+      "parameters": 13634,
+      "initial_weights_sha256": "b874ebdc8a7ad6d6e1e39e25585787b77447a21732e631fadaa86bfa9ead0395",
+      "source_best_model": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\gru\\best.keras",
+      "source_history": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\gru\\history.json",
+      "source_summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\gru\\summary.json",
+      "source_execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\logs\\07_observation_gru_attempt_001_execution.json",
+      "official_attempt": "001",
+      "source_files_sha256": {
+        "best.keras": "df7ede6f26b4512f604308a275df0dfc593d6bffa9fbb49386b5e357cbc2afbf",
+        "history.json": "f9a7ba1dc1f5691ba068c7a2cc849da639f733d2151f45f5c22bfc2f5cbd0266",
+        "summary.json": "f32113307d9a1dca2db4834ace3bccc86a79ab1bca447e2545be69b8133b2d6e",
+        "validation_predictions.npz": "1edba0de2b29bacc5089b1afbda19f00be57b1959737f7b87dcac5b378ff777a",
+        "07_observation_gru_attempt_001_execution.json": "ba1e705d4a5041c6d972b9aaf6e66172b577a71a332f632390392d560fc15df5"
+      },
+      "model_definition_sha256": "b2d0af5e6d8511b9b55768a979f97b29efb008ad7ef0260f88b26124918e9e0a",
+      "input_sha256": {
+        "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+        "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+        "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+      },
+      "loader_note": "Current mmap loader matches official GRU loader. Original MLP runtime predated the sequence-only mmap change; its static-only branch and order policy are unchanged. This implementation-only difference does not change MLP input or ordering.",
+      "original_loader_sha256": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335",
+      "current_loader_sha256": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335",
+      "checks": {
+        "fixed_inputs": true,
+        "common_training_settings_except_replayed_patience": true,
+        "versions_equal": true,
+        "official_valid_attempt": true,
+        "current_best_is_same_epoch_and_score": true,
+        "definition_matches_prepared": true,
+        "same_metric_code": true
+      },
+      "fresh_audit": {
+        "status": "passed",
+        "model": "gru",
+        "max_abs_reload_prediction_error": 0.0,
+        "new_definition_max_abs_prediction_error": 0.0,
+        "new_definition_observed_loss_error": 0.0,
+        "new_definition_gradient_error": 0.0,
+        "padding_error": 0.0,
+        "initial_hash_matches": true,
+        "parameters_match": true,
+        "score": {
+          "selected": 12002,
+          "selected_treated": 5896,
+          "selected_control": 6106,
+          "uplift_at_30": 0.06469500064849854,
+          "whole_population_uplift": 0.03323924541473389,
+          "selection_gain": 0.03145575523376465,
+          "estimated_additional_buyers": 776.4693977832794
+        },
+        "audit_seconds": 189.46374059992377
+      },
+      "reused_valid": true
+    }
+  },
+  "source_commit": "ffce1f3f650f4384f785c8b89570408c34a9e802",
+  "new_training_runs": 0,
+  "final_test_evaluations": 0,
+  "versions": {
+    "tensorflow": "2.20.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "psutil": "7.1.3",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "notes": [
+    "Stored p10 best is identical to p5 prefix best for both models. No later checkpoint is borrowed.",
+    "The unused later epochs remain preserved in the original run and are excluded from p5 replay curves.",
+    "This does not prove a fresh p5 run would have bitwise identical wall time. Prefix epoch costs are recorded observations."
+  ]
+}

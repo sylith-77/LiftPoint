@@ -1,0 +1,24 @@
+{
+  "read_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+  "repository": "sylith-77/MD_files",
+  "read_paths": [
+    {
+      "path": "AGENTS.md",
+      "blob": "3a3dd2778c9cca228a73cef5102c14f53c173d7b"
+    },
+    {
+      "path": "docs/IncrementalValue_report.md",
+      "blob": "8b924410494ecbd99c2a058ea50bcb8a5d3bdc88",
+      "sections_required": [
+        35,
+        36
+      ]
+    }
+  ],
+  "purpose": "MLP 추가 시드 반복 확인",
+  "is_second_tuning": false,
+  "seed42_reuse": "seed42_reuse_check.json",
+  "input_regenerated": false,
+  "preprocessing_refit": false,
+  "final_test_included": false
+}

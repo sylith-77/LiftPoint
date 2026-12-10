@@ -1,0 +1,103 @@
+{
+  "purpose": "MLP additional seed repeat check; not second tuning",
+  "attempt": "001",
+  "is_second_tuning": false,
+  "model": "mlp",
+  "variant": "baseline",
+  "encoder_units": 64,
+  "shared_dropout": 0.0,
+  "mode": "seed_repeat",
+  "protocol_sha256": "ad18138dfdca26ae7275095b14c12afab2c37564dcb1f15d39f766af0607fcc5",
+  "experiment_id": "mlp_seed_repeat",
+  "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+  "seed": 2026,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "patience": 5,
+  "min_delta": 0.0,
+  "learning_rate": 0.001,
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "final_test_customers": 0,
+  "initial_weights_sha256": "8f640aa952238c41a01cc2a8f9be083247797cbaae6b96866877b59744490ce3",
+  "initial_optimizer_iterations": 0,
+  "warm_started": false,
+  "epochs_run": 13,
+  "best_epoch": 8,
+  "stop_epoch": 13,
+  "stop_reason": "patience",
+  "fit_seconds": 123.54841069993563,
+  "memory": {
+    "sample_interval_seconds": 0.2,
+    "samples": 552,
+    "sampled_max_kernel_rss_bytes": 549875712,
+    "minimum_available_system_memory_bytes": 1992192000,
+    "note": "Sampled RSS includes mmap resident pages, data/framework/kernel. Not guaranteed instantaneous peak. GPU memory not measured."
+  },
+  "parameters": 9058,
+  "versions": {
+    "tensorflow": "2.20.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "psutil": "7.1.3",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "python": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+  "devices": [
+    "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+  ],
+  "cpu_threads": {
+    "intra": 2,
+    "inter": 1
+  },
+  "factual_branch_checks": [
+    {
+      "condition": 0,
+      "observed_gradient_nonzero": true,
+      "opposite_direct_gradient_zero": true
+    },
+    {
+      "condition": 1,
+      "observed_gradient_nonzero": true,
+      "opposite_direct_gradient_zero": true
+    }
+  ],
+  "reload_max_abs_error": 0.0,
+  "best_validation": {
+    "epoch": 8,
+    "loss": 0.5363123416900635,
+    "val_loss": 0.5451290011405945,
+    "manual_val_bce": 0.545128983761791,
+    "train_order_epoch_index": 7,
+    "train_order_sha256": "da17d66ed43f9356158d5135491dbf23fff8d397d37fe1069082826816746507",
+    "train_customer_order_sha256": "1a5f3745478efc9f9550ba6316fee6be9890a70bc4208310f7ace049ffb5ef83",
+    "train_order_matches_original_rule": true,
+    "selected": 12002,
+    "selected_treated": 6000,
+    "selected_control": 6002,
+    "uplift_at_30": 0.06682431697845459,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.0335850715637207,
+    "estimated_additional_buyers": 802.025452375412,
+    "epoch_wall_seconds": 8.38436270004604,
+    "kernel_rss_bytes": 545067008,
+    "system_available_bytes": 3221086208
+  },
+  "batch_loading": "mmap + PyDataset: workers=2, queue=2, fixed-order validation, shuffled training indices per seed+epoch",
+  "measurement_notes": [
+    "Each notebook uses a fresh kernel; each prescribed seed/configuration starts from scratch; no warm start.",
+    "Epoch wall includes training, built-in validation, full custom prediction, checkpoint and early-stop callbacks; history JSON writing adds small uncounted overhead.",
+    "fit seconds includes fit initialization and callbacks. RSS sampling includes mmap pages and framework. Not true peak or GPU memory. No tracemalloc."
+  ],
+  "artifacts": {
+    "best.keras": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001\\best.keras",
+    "history.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001\\history.json",
+    "learning_curves.png": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001\\learning_curves.png",
+    "validation_predictions.npz": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001\\validation_predictions.npz",
+    "fit_measurements.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001\\fit_measurements.json"
+  }
+}

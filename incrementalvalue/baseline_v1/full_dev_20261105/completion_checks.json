@@ -1,0 +1,127 @@
+{
+  "status": "passed",
+  "actual_kernel_execution": true,
+  "source_notebooks": 12,
+  "executions": [
+    {
+      "notebook": "00_batch_loading_checks.attempt_001.ipynb",
+      "code_cells": 2,
+      "executed_code_cells": 2,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "00_batch_loading_checks.attempt_002.ipynb",
+      "code_cells": 2,
+      "executed_code_cells": 2,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "00_memory_mapping_checks.attempt_001.ipynb",
+      "code_cells": 2,
+      "executed_code_cells": 2,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "00_synthetic_checks.attempt_001.ipynb",
+      "code_cells": 9,
+      "executed_code_cells": 9,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "00_synthetic_checks.attempt_002.ipynb",
+      "code_cells": 9,
+      "executed_code_cells": 9,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "00_synthetic_checks.ipynb",
+      "code_cells": 9,
+      "executed_code_cells": 2,
+      "error_outputs": 1,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "01_build_full_inputs.attempt_001.ipynb",
+      "code_cells": 9,
+      "executed_code_cells": 9,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "02_inspect_full_inputs.attempt_001.ipynb",
+      "code_cells": 5,
+      "executed_code_cells": 5,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "03_cost_mlp.attempt_001.ipynb",
+      "code_cells": 14,
+      "executed_code_cells": 14,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "04_cost_gru.attempt_001.ipynb",
+      "code_cells": 14,
+      "executed_code_cells": 14,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "05_cost_review.attempt_001.ipynb",
+      "code_cells": 2,
+      "executed_code_cells": 2,
+      "error_outputs": 1,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "05_cost_review.attempt_002.ipynb",
+      "code_cells": 2,
+      "executed_code_cells": 2,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "06_observation_mlp.attempt_001.ipynb",
+      "code_cells": 14,
+      "executed_code_cells": 14,
+      "error_outputs": 0,
+      "validity": "excluded"
+    },
+    {
+      "notebook": "06_observation_mlp.attempt_002.ipynb",
+      "code_cells": 14,
+      "executed_code_cells": 14,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "07_observation_gru.attempt_001.ipynb",
+      "code_cells": 14,
+      "executed_code_cells": 14,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    },
+    {
+      "notebook": "08_patience_and_results.attempt_001.ipynb",
+      "code_cells": 6,
+      "executed_code_cells": 6,
+      "error_outputs": 0,
+      "validity": "see execution log"
+    }
+  ],
+  "official_observations": {
+    "mlp": "06_observation_mlp.attempt_002.ipynb",
+    "gru": "07_observation_gru.attempt_001.ipynb"
+  },
+  "unexecuted_full_scale_template": "01b_build_full_inputs_bounded_mmap.ipynb",
+  "final_test_executed": false,
+  "repeat_comparison_executed": false,
+  "tuning_executed": false
+}

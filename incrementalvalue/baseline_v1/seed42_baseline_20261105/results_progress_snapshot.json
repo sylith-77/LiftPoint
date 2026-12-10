@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "completed_models": [
+    "mlp",
+    "simplernn",
+    "lstm",
+    "gru",
+    "bilstm",
+    "cnn1d",
+    "tcn"
+  ],
+  "missing": [],
+  "seed": 42,
+  "patience": 5,
+  "final_test_used": false
+}

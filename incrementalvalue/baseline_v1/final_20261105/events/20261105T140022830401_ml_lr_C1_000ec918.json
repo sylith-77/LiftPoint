@@ -1,0 +1,12 @@
+{
+  "run_id": "ml_lr_C1",
+  "attempt": "001",
+  "status": "failed",
+  "at_utc": "2026-11-05T14:00:22.827402+00:00",
+  "at_kst": "2026-11-05T23:00:22.827402+09:00",
+  "phase": "input guard before any fit",
+  "error_type": "HashEncodingMismatch",
+  "fit_started": false,
+  "reason": "Canonical UTF-8/LF customer-order digest was incorrectly compared with NumPy U10 raw bytes. Original failed source/output/log preserved.",
+  "repair_record": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\ml\\input_guard_repair.json"
+}

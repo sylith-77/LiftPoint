@@ -1,0 +1,90 @@
+{
+  "config": {
+    "status": "authorized_DL_finalist_four_new_fits",
+    "experiment_id": "dl_finalist",
+    "source_commit": "885ab6a380023289076f2012346f93e6b52658e1",
+    "inputs": "../restart_v1_full_20261105/inputs",
+    "previous_run": "../restart_v1_full_20261105",
+    "seeds": [
+      2026,
+      3407
+    ],
+    "models": [
+      "gru",
+      "simplernn"
+    ],
+    "patience": 5,
+    "max_epochs": 50,
+    "batch_size": 64,
+    "min_delta": 0.0,
+    "learning_rate": 0.001,
+    "intra_threads": 2,
+    "inter_threads": 1,
+    "recurrent_units": 32,
+    "mlp_units": 64,
+    "static_units": 16,
+    "shared_units": 32,
+    "branch_units": 16,
+    "conv_filters": 32,
+    "conv_kernel": 3,
+    "cnn_layers": 2,
+    "tcn_dilations": [
+      1,
+      2,
+      4
+    ],
+    "tcn_convs_per_block": 2,
+    "normalization": "none",
+    "checkpoint_metric": "overall_uplift_at_30",
+    "selected_validation_customers": 12002,
+    "baseline_run": "../restart_v1_seed42_20261105",
+    "variants": {
+      "A": {
+        "reduce_encoder": true,
+        "shared_dropout": 0.0
+      },
+      "B": {
+        "reduce_encoder": false,
+        "shared_dropout": 0.2
+      },
+      "AB": {
+        "reduce_encoder": true,
+        "shared_dropout": 0.2
+      }
+    },
+    "reduced_gru_units": 16,
+    "reduced_mlp_units": 32,
+    "task_start_utc": "2026-11-05T13:25:04+00:00",
+    "logical_configurations": {
+      "gru_A": {
+        "runtime_model": "gru",
+        "encoder_units": 16,
+        "shared_dropout": 0
+      },
+      "simple_rnn": {
+        "runtime_model": "simplernn",
+        "encoder_units": 32,
+        "shared_dropout": 0
+      }
+    }
+  },
+  "support_sha256": {
+    "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+    "model_objects.py": "4bfbda32559bb0b2287fe67810e3735d965305e73dfeb32e65230051d44a5001",
+    "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+    "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335",
+    "training_budget.py": "054d8e774431076fac262e29d204bcd5f0b9846eadd9cbf888f9bff0e4274ecc"
+  },
+  "notebook_code_sha256": {
+    "10_train_gru_A_2026.ipynb": "5b852959bd06a72aac596e156cafd38d40442a89f8c66486e4ca9df0e366d23f",
+    "11_train_gru_A_3407.ipynb": "5b852959bd06a72aac596e156cafd38d40442a89f8c66486e4ca9df0e366d23f",
+    "12_train_simplernn_2026.ipynb": "f6470e3b24271c106e69164a8cad69c1eda3c1a555ef1d611f5f5c83f3ccf865",
+    "13_train_simplernn_3407.ipynb": "f6470e3b24271c106e69164a8cad69c1eda3c1a555ef1d611f5f5c83f3ccf865"
+  },
+  "input_sha256": {
+    "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+    "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+    "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+  },
+  "sha256": "834b56e0f96fea60e164db257aaf2dab5906ab5403e2d61c1522c24f2e765e51"
+}

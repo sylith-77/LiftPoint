@@ -1,0 +1,26 @@
+{
+  "feasible_for_observation": true,
+  "rows": [
+    {
+      "model": "mlp",
+      "epoch1_seconds": 8.107765299966559,
+      "epoch2_seconds": 5.794658900005743,
+      "fit_seconds": 13.984518300043419,
+      "sampled_rss_gib": 0.4966926574707031,
+      "min_system_available_gib": 5.042682647705078,
+      "estimated_50_epoch_seconds": 292.04605140024796
+    },
+    {
+      "model": "gru",
+      "epoch1_seconds": 106.03134300000966,
+      "epoch2_seconds": 116.38250010006595,
+      "fit_seconds": 222.53290210000705,
+      "sampled_rss_gib": 2.877735137939453,
+      "min_system_available_gib": 1.71148681640625,
+      "estimated_50_epoch_seconds": 5808.773847903241
+    }
+  ],
+  "decision_rule": "sum of measured full-scale 50-epoch projections <= 2 hours; measured available memory > 384 MiB",
+  "scope": "resource feasibility only, not performance/model selection",
+  "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6"
+}

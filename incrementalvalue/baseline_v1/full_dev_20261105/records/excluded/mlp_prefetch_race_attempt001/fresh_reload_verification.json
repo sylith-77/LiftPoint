@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "model": "mlp",
+  "max_abs_prediction_error": 0.0,
+  "manual_metric_check": "passed",
+  "padding_error": null,
+  "selected_treated_buyers": 3313,
+  "selected_control_buyers": 3018,
+  "selected": 12002,
+  "selected_treated": 5891,
+  "selected_control": 6111,
+  "uplift_at_30": 0.06851977109909058,
+  "whole_population_uplift": 0.03323924541473389,
+  "selection_gain": 0.03528052568435669,
+  "estimated_additional_buyers": 822.3742927312851
+}

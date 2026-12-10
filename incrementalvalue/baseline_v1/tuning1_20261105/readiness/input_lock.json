@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "files": {
+    "manifest.json": {
+      "sha256": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+      "bytes": 10277,
+      "mtime_ns": 1793867919769251300
+    },
+    "customers.npz": {
+      "sha256": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+      "bytes": 66414369,
+      "mtime_ns": 1793867919706774400
+    },
+    "sequence.npy": {
+      "sha256": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015",
+      "bytes": 2496483728,
+      "mtime_ns": 1793867868782655300
+    }
+  },
+  "valid_steps": 3101146,
+  "previous_input_check": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\input_verification.json",
+  "split_sha256": "e2a813ca3d73902f656aca44c9e6a548d7f783c2758ea0e6f0d12e972963d26e"
+}

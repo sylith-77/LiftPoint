@@ -1,0 +1,10 @@
+{
+  "run_id": "final_comparison",
+  "attempt": "001",
+  "status": "completed",
+  "at_utc": "2026-11-05T14:17:57.927376+00:00",
+  "at_kst": "2026-11-05T23:17:57.927376+09:00",
+  "test_pointer": ".local\\restart_v1_final_20261105\\final_test_pointer.json",
+  "bootstrap_pointer": ".local\\restart_v1_final_20261105\\bootstrap_pointer.json",
+  "new_fits": 0
+}

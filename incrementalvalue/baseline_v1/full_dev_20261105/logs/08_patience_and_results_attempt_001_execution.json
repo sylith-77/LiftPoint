@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "failure": null,
+  "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\notebooks\\08_patience_and_results.ipynb",
+  "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\executed\\08_patience_and_results.attempt_001.ipynb",
+  "source_sha256": "210ce3db10442832eb2b7c39bffd0718406a92a2cec0523134a5f990dd6c187f",
+  "source_sha256_at_end": "210ce3db10442832eb2b7c39bffd0718406a92a2cec0523134a5f990dd6c187f",
+  "support_sha256_at_start": {
+    "execute_notebook.py": "52ba53ef5533e35b2ceb383e09c4dd0702cb1fb235ba663f6a26f84239391cf0",
+    "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+    "model_objects.py": "1d5ad5a166b7b416e22f49cab55f499f6449910fedf779ee6c9331c5ebb43057",
+    "preprocessing.py": "e401f1518c572482dde3b646a61e8a5a31a4f32e72c619777e9fe27d315a4b72",
+    "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+  },
+  "command": [
+    "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+    "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\support\\execute_notebook.py",
+    "08_patience_and_results.ipynb",
+    "--attempt",
+    "001"
+  ],
+  "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\support\\execute_notebook.py 08_patience_and_results.ipynb --attempt 001",
+  "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "wall_seconds": 21.011954699992202,
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "tensorflow": "2.20.0",
+    "keras": "3.15.1",
+    "scikit-learn": "1.8.0",
+    "psutil": "7.1.3",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.1",
+    "ipykernel": "7.4.0"
+  },
+  "sampled_max_runner_and_kernel_tree_rss_bytes": 429514752,
+  "minimum_available_system_memory_bytes": 1551601664,
+  "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+  "cells": [
+    {
+      "index": 2,
+      "id": "e7afd837",
+      "execution_count": 1,
+      "seconds": 2.1762278000824153,
+      "error": false
+    },
+    {
+      "index": 4,
+      "id": "24ebb240",
+      "execution_count": 2,
+      "seconds": 12.059537099907175,
+      "error": false
+    },
+    {
+      "index": 6,
+      "id": "81c614c4",
+      "execution_count": 3,
+      "seconds": 1.6985983999911696,
+      "error": false
+    },
+    {
+      "index": 8,
+      "id": "b2e27c3a",
+      "execution_count": 4,
+      "seconds": 0.2411926001077518,
+      "error": false
+    },
+    {
+      "index": 10,
+      "id": "bcecf269",
+      "execution_count": 5,
+      "seconds": 0.15121519996318966,
+      "error": false
+    },
+    {
+      "index": 12,
+      "id": "cff4a222",
+      "execution_count": 6,
+      "seconds": 0.32129849994089454,
+      "error": false
+    }
+  ],
+  "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6"
+}

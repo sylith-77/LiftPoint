@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "checks": {
+    "40_test_input.ipynb": {
+      "status": "passed",
+      "source_sha256": "66ebc9d501bf804a1cb6a0cc0a56b72d079d4f92b152555f26d518c0257a88c4",
+      "code_cells": 5,
+      "executed": false
+    },
+    "45_final_test.ipynb": {
+      "status": "passed",
+      "source_sha256": "e15c42769539ee97b008ba64fdd3639715fdc165139e52c919f9f3709d6acd0e",
+      "code_cells": 6,
+      "executed": false
+    },
+    "50_bootstrap.ipynb": {
+      "status": "passed",
+      "source_sha256": "a790fe35f4bfabcae8b6b27c99d91ffbbd568cf8e600fa181adf522e00eab48c",
+      "code_cells": 6,
+      "executed": false
+    },
+    "90_final_report.ipynb": {
+      "status": "passed",
+      "source_sha256": "c5fab1c79e4509f1626fadbee3d5bdf81b97afd674ee0a98e7548be7de1849f3",
+      "code_cells": 6,
+      "executed_by_preparation_agent": false
+    },
+    "95_completion_checks.ipynb": {
+      "status": "passed",
+      "source_sha256": "d06623678dd7466a3e2115034f4fd68ae3512cc21d4ed7dbb2acbcfedc02f4a2",
+      "code_cells": 7,
+      "executed_by_preparation_agent": false
+    },
+    "46_final_test_repair.ipynb": {
+      "status": "passed",
+      "source_sha256": "420e1f41a4a684105551767001e8b1a527ae85698f7c908971e6de928d5d36ad",
+      "code_cells": 6,
+      "executed_by_preparation_agent": false
+    }
+  },
+  "new_fit_calls": 0,
+  "test_data_or_prediction_access": 0,
+  "test_or_report_notebooks_executed": 0,
+  "retry_branch_synthetic_check": "passed; preserved failed attempt001 cannot be validated using authoritative valid attempt002 metadata",
+  "post_freeze_technical_recovery_note": "46 adds runtime legacy loss-name alias only; original frozen24files unchanged. Actual successful execution is recorded separately in root logs/pointers and evaluation_repairs/metadata.json.",
+  "preparation_checks_are_not_actual_execution_status": true
+}

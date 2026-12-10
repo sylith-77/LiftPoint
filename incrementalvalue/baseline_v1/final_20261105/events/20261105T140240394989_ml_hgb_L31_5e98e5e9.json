@@ -1,0 +1,11 @@
+{
+  "run_id": "ml_hgb_L31",
+  "attempt": "001",
+  "status": "completed",
+  "at_utc": "2026-11-05T14:02:40.392990+00:00",
+  "at_kst": "2026-11-05T23:02:40.392990+09:00",
+  "summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L31\\attempt_001\\summary.json",
+  "selection_gain": 0.021418392658233643,
+  "valid": true,
+  "eligible": true
+}

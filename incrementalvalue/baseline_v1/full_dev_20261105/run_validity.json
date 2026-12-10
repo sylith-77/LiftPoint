@@ -1,0 +1,23 @@
+{
+  "decision_time_kst": "2026-11-05T17:55:19.028810+09:00",
+  "excluded_observation_attempt": {
+    "notebook": "06_observation_mlp.ipynb",
+    "attempt": "001",
+    "original_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp",
+    "archive_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\invalid\\mlp_prefetch_race_attempt001",
+    "reason": "PyDatasetAdapter starts enqueuer before dataset.on_epoch_begin; mutating order in that hook races with batch prefetch. Exclude regardless of observed scores.",
+    "use_for_model_selection": false,
+    "use_for_patience_comparison": false
+  },
+  "cost_runs": {
+    "scope": "resource measurements only; not performance comparisons",
+    "batch_order_v1": true,
+    "note": "Cost model architecture, batch size and input semantics unchanged. Resource results retained for feasibility; observation uses corrected deterministic order."
+  },
+  "fix": "initialize shuffled order before enqueuer start; update it only in on_epoch_end after enqueuer stop; on_epoch_begin does not mutate it",
+  "checks": "00_batch_loading_checks.ipynb passed; reset, before/after epoch begin, same seed, next epoch and validation order",
+  "official_observation_attempts": {
+    "mlp": "002",
+    "gru": "001"
+  }
+}

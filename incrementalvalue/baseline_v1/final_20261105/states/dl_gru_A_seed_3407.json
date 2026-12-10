@@ -1,0 +1,14 @@
+{
+  "run_id": "dl/gru_A/seed_3407",
+  "attempt": "001",
+  "status": "completed",
+  "at_utc": "2026-11-05T13:46:15.267694+00:00",
+  "at_kst": "2026-11-05T22:46:15.267694+09:00",
+  "configuration": "gru_A",
+  "seed": 3407,
+  "technical_valid": true,
+  "best_epoch": 6,
+  "stop_epoch": 11,
+  "selection_gain": 0.03189167380332947,
+  "output": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\gru_A\\seed_3407\\attempt_001"
+}

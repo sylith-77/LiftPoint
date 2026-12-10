@@ -1,0 +1,102 @@
+{
+  "total_notebook_wall_seconds_including_failed_and_excluded": 3278.6274341997923,
+  "note": "Sum of actual notebook execution wall time including kernels, checks, reload, failed/excluded attempts. Excludes authoring, package install and publication time.",
+  "runs": [
+    {
+      "log": "00_batch_loading_checks_attempt_001_execution.json",
+      "notebook": "00_batch_loading_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 19.77656970010139
+    },
+    {
+      "log": "00_batch_loading_checks_attempt_002_execution.json",
+      "notebook": "00_batch_loading_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 8.792382999905385
+    },
+    {
+      "log": "00_memory_mapping_checks_attempt_001_execution.json",
+      "notebook": "00_memory_mapping_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 3.032298899954185
+    },
+    {
+      "log": "00_synthetic_checks_attempt_001_execution.json",
+      "notebook": "00_synthetic_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 15.178680400014855
+    },
+    {
+      "log": "00_synthetic_checks_attempt_002_execution.json",
+      "notebook": "00_synthetic_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 20.539393699960783
+    },
+    {
+      "log": "00_synthetic_checks_execution.json",
+      "notebook": "00_synthetic_checks.ipynb",
+      "status": "failed",
+      "wall_seconds": 5.817429500049911
+    },
+    {
+      "log": "01_build_full_inputs_attempt_001_execution.json",
+      "notebook": "01_build_full_inputs.ipynb",
+      "status": "passed",
+      "wall_seconds": 474.32882129994687
+    },
+    {
+      "log": "02_inspect_full_inputs_attempt_001_execution.json",
+      "notebook": "02_inspect_full_inputs.ipynb",
+      "status": "passed",
+      "wall_seconds": 10.864168500062078
+    },
+    {
+      "log": "03_cost_mlp_attempt_001_execution.json",
+      "notebook": "03_cost_mlp.ipynb",
+      "status": "passed",
+      "wall_seconds": 137.25008450006135
+    },
+    {
+      "log": "04_cost_gru_attempt_001_execution.json",
+      "notebook": "04_cost_gru.ipynb",
+      "status": "passed",
+      "wall_seconds": 379.34458219993394
+    },
+    {
+      "log": "05_cost_review_attempt_001_execution.json",
+      "notebook": "05_cost_review.ipynb",
+      "status": "failed",
+      "wall_seconds": 4.180229499936104
+    },
+    {
+      "log": "05_cost_review_attempt_002_execution.json",
+      "notebook": "05_cost_review.ipynb",
+      "status": "passed",
+      "wall_seconds": 2.544475599890575
+    },
+    {
+      "log": "06_observation_mlp_attempt_001_execution.json",
+      "notebook": "06_observation_mlp.ipynb",
+      "status": "excluded",
+      "wall_seconds": 231.93645899998955
+    },
+    {
+      "log": "06_observation_mlp_attempt_002_execution.json",
+      "notebook": "06_observation_mlp.ipynb",
+      "status": "passed",
+      "wall_seconds": 187.14347290003207
+    },
+    {
+      "log": "07_observation_gru_attempt_001_execution.json",
+      "notebook": "07_observation_gru.ipynb",
+      "status": "passed",
+      "wall_seconds": 1756.886430799961
+    },
+    {
+      "log": "08_patience_and_results_attempt_001_execution.json",
+      "notebook": "08_patience_and_results.ipynb",
+      "status": "passed",
+      "wall_seconds": 21.011954699992202
+    }
+  ]
+}

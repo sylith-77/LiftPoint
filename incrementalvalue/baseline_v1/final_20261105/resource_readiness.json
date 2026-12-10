@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-11-05T13:51:59.087947+00:00",
+  "available_ram_GiB": 3.8411903381347656,
+  "free_disk_GiB": 27.595394134521484,
+  "test_sequence_expected_bytes": 624124800,
+  "max_parallel_training": 2,
+  "intra_threads": 2,
+  "inter_threads": 1,
+  "no_new_cost_measurement_fit": true
+}

@@ -1,0 +1,6 @@
+{
+  "status": "excluded",
+  "original_path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp",
+  "archive_path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\invalid\\mlp_prefetch_race_attempt001",
+  "note": "Original summary/log artifact paths are historical. This archive contains that attempt; original path now hosts corrected attempt_002. Never use this attempt for patience/model selection."
+}

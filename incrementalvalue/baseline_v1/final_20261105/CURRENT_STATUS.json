@@ -1,0 +1,140 @@
+{
+  "phase": "local_completed",
+  "as_of_kst": "2026-11-05T23:17:57.952459+09:00",
+  "states": [
+    {
+      "run_id": "dl/gru_A/seed_2026",
+      "attempt": "001",
+      "status": "completed",
+      "at_utc": "2026-11-05T13:50:30.983748+00:00",
+      "at_kst": "2026-11-05T22:50:30.983748+09:00",
+      "configuration": "gru_A",
+      "seed": 2026,
+      "technical_valid": true,
+      "best_epoch": 10,
+      "stop_epoch": 15,
+      "selection_gain": 0.029555827379226685,
+      "output": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\gru_A\\seed_2026\\attempt_001"
+    },
+    {
+      "run_id": "dl/gru_A/seed_3407",
+      "attempt": "001",
+      "status": "completed",
+      "at_utc": "2026-11-05T13:46:15.267694+00:00",
+      "at_kst": "2026-11-05T22:46:15.267694+09:00",
+      "configuration": "gru_A",
+      "seed": 3407,
+      "technical_valid": true,
+      "best_epoch": 6,
+      "stop_epoch": 11,
+      "selection_gain": 0.03189167380332947,
+      "output": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\gru_A\\seed_3407\\attempt_001"
+    },
+    {
+      "run_id": "dl/simple_rnn/seed_2026",
+      "attempt": "001",
+      "status": "completed",
+      "at_utc": "2026-11-05T13:54:33.099126+00:00",
+      "at_kst": "2026-11-05T22:54:33.099126+09:00",
+      "configuration": "simple_rnn",
+      "seed": 2026,
+      "technical_valid": true,
+      "best_epoch": 5,
+      "stop_epoch": 10,
+      "selection_gain": 0.024648070335388184,
+      "output": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\simple_rnn\\seed_2026\\attempt_001"
+    },
+    {
+      "run_id": "dl/simple_rnn/seed_3407",
+      "attempt": "001",
+      "status": "completed",
+      "at_utc": "2026-11-05T13:57:40.241392+00:00",
+      "at_kst": "2026-11-05T22:57:40.241392+09:00",
+      "configuration": "simple_rnn",
+      "seed": 3407,
+      "technical_valid": true,
+      "best_epoch": 3,
+      "stop_epoch": 8,
+      "selection_gain": 0.02878803014755249,
+      "output": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\simple_rnn\\seed_3407\\attempt_001"
+    },
+    {
+      "run_id": "final_comparison",
+      "attempt": "001",
+      "status": "completed",
+      "at_utc": "2026-11-05T14:17:57.927376+00:00",
+      "at_kst": "2026-11-05T23:17:57.927376+09:00",
+      "test_pointer": ".local\\restart_v1_final_20261105\\final_test_pointer.json",
+      "bootstrap_pointer": ".local\\restart_v1_final_20261105\\bootstrap_pointer.json",
+      "new_fits": 0
+    },
+    {
+      "run_id": "ml_hgb_L15",
+      "attempt": "001",
+      "status": "completed",
+      "at_utc": "2026-11-05T14:02:36.386346+00:00",
+      "at_kst": "2026-11-05T23:02:36.386346+09:00",
+      "summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L15\\attempt_001\\summary.json",
+      "selection_gain": 0.0136948823928833,
+      "valid": true,
+      "eligible": true
+    },
+    {
+      "run_id": "ml_hgb_L31",
+      "attempt": "001",
+      "status": "completed",
+      "at_utc": "2026-11-05T14:02:40.392990+00:00",
+      "at_kst": "2026-11-05T23:02:40.392990+09:00",
+      "summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L31\\attempt_001\\summary.json",
+      "selection_gain": 0.021418392658233643,
+      "valid": true,
+      "eligible": true
+    },
+    {
+      "run_id": "ml_lr_C01",
+      "attempt": "002",
+      "status": "completed",
+      "at_utc": "2026-11-05T14:00:58.116410+00:00",
+      "at_kst": "2026-11-05T23:00:58.116410+09:00",
+      "summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_002\\summary.json",
+      "selection_gain": 0.023264408111572266,
+      "valid": true,
+      "eligible": true
+    },
+    {
+      "run_id": "ml_lr_C1",
+      "attempt": "002",
+      "status": "completed",
+      "at_utc": "2026-11-05T14:00:59.173995+00:00",
+      "at_kst": "2026-11-05T23:00:59.173995+09:00",
+      "summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C1\\attempt_002\\summary.json",
+      "selection_gain": 0.022231638431549072,
+      "valid": true,
+      "eligible": true
+    },
+    {
+      "run_id": "workflow",
+      "attempt": "001",
+      "status": "local_completed",
+      "at_utc": "2026-11-05T14:17:57.930374+00:00",
+      "at_kst": "2026-11-05T23:17:57.930374+09:00",
+      "completion_checks": ".local\\restart_v1_final_20261105\\completion_checks.json",
+      "PPT_work": false,
+      "additional_training_stopped": true
+    }
+  ],
+  "common_budget": {
+    "checked_utc": "2026-11-05T14:17:57.953449+00:00",
+    "elapsed_seconds": 3173.953449,
+    "remaining_seconds": 18426.046551,
+    "deadline_utc": "2026-11-05T19:25:04+00:00",
+    "deadline_kst": "2026-11-06T04:25:04+09:00",
+    "allowed": true,
+    "monotonic_same_boot": true
+  },
+  "final_comparison_completed": true,
+  "bootstrap_complete": true,
+  "additional_training_stopped": true,
+  "remote_verification_record": "publication.json (written after remote verification)",
+  "power_prevention_released": true
+}

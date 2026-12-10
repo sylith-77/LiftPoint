@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "configuration_id": "hgb_L31",
+  "max_abs_prediction_error": 0.0,
+  "predictions_same_customer_order": true,
+  "manual_global_metric_check": "passed",
+  "no_fit_called": true,
+  "prediction_seconds": 1.653304799925536,
+  "factual_validation_bce": 0.5441541783187845,
+  "selected": 12002,
+  "selected_treated": 5939,
+  "selected_control": 6063,
+  "uplift_at_30": 0.05465763807296753,
+  "whole_population_uplift": 0.03323924541473389,
+  "selection_gain": 0.021418392658233643,
+  "estimated_additional_buyers": 656.0009721517563,
+  "subprocess_wall_seconds": 5.586687200004235
+}

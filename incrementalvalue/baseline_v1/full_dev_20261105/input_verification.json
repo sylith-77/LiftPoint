@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "final_test_customers": 0,
+  "static_shape": [
+    160031,
+    91
+  ],
+  "sequence_shape": [
+    160031,
+    60,
+    65
+  ],
+  "train_real_steps": 2325029,
+  "valid_steps": 3101146,
+  "age_median": 45.0,
+  "static_train_mean_max_abs": 1.2420190368282953e-07,
+  "sequence_train_mean_max_abs": 2.775210767531738e-05,
+  "checks": [
+    "fixed split hash/IDs",
+    "no final test",
+    "label equality",
+    "train-only age/vocabulary/scalers",
+    "forbidden features absent",
+    "finite values",
+    "flags/shares in range",
+    "category sum one",
+    "right-zero padding",
+    "length masks",
+    "training standardized means",
+    "receipt totals agree with independent audit",
+    "source parity on synthetic and actual sample"
+  ],
+  "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6"
+}

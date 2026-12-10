@@ -1,0 +1,28 @@
+{
+  "configuration_id": "lr_C1",
+  "family": "LogisticRegression",
+  "C": 1.0,
+  "max_leaf_nodes": null,
+  "seed": 42,
+  "attempt": "002",
+  "protocol_sha256": "e45a9b9a3951a712e2ef0d936ce91fe0905734aa0b0b630dcee579a9980032cc",
+  "ml_config_sha256": "d7f39593c475e5a17bee156396611d2e1e96fe9a32fa6d9aa41bc38f6147a208",
+  "feature_order_sha256": "110b61689d75add0b4b0a3643d23125812388411b103f6bd6385d83143569693",
+  "api_note": "sklearn1.8: default penalty sentinel + l1_ratio=0 maps to pure L2 (_logistic.py1116-1119)",
+  "original_parameters": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  }
+}

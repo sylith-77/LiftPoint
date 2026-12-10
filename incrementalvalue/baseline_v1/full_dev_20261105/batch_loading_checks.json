@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "per_batch_mapping_check": true,
+  "fixture_rows": 4096,
+  "seed": 42,
+  "first_epoch_order_sha256": "5a6e867221e2a4013be8d8ad716c3efd144a543f9c031b872509edb0c14e0e00",
+  "fix": "shuffle in constructor and after enqueuer stopped at on_epoch_end; on_epoch_begin does not mutate order",
+  "scope": "synthetic batch ordering checks; no actual customer/model training"
+}

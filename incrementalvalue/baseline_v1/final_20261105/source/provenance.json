@@ -1,0 +1,19 @@
+{
+  "source_commit": "885ab6a380023289076f2012346f93e6b52658e1",
+  "read_files": [
+    {
+      "path": "AGENTS.md",
+      "sha": "3a3dd2778c9cca228a73cef5102c14f53c173d7b"
+    },
+    {
+      "path": "docs/IncrementalValue_report.md",
+      "sha": "e97bf1646771df77e5503728ca2fe32ea2264eb5"
+    },
+    {
+      "path": "docs/IncrementalValue_project_report_2026-11-05.md",
+      "sha": "a13f5a9c229a7ecb2c9c5722e6719a6641e40059"
+    }
+  ],
+  "read_kst": "2026-11-05T22:25:04+09:00",
+  "cumulative_report_identical_to_prior_published_blob": true
+}

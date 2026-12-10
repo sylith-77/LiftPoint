@@ -1,0 +1,13 @@
+{
+  "status": "prepared_not_executed",
+  "attempt": "002",
+  "scope": "same frozen final evaluation; first technical retry",
+  "freeze_sha256": "7a1c42fb57861db97829ae088e375268d852bfc5e69a51bee5df66bd814b897f",
+  "new_source": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\notebooks\\46_final_test_repair.ipynb",
+  "new_source_sha256": "420e1f41a4a684105551767001e8b1a527ae85698f7c908971e6de928d5d36ad",
+  "original_source_archive": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\evaluation_repairs\\45_original_failed_source.ipynb",
+  "original_source_archive_sha256": "e15c42769539ee97b008ba64fdd3639715fdc165139e52c919f9f3709d6acd0e",
+  "repair": "add existing factual_bce as legacy global custom-object alias; validate full cached development predictions before test prediction",
+  "test_policy_or_model_weights_changed": false,
+  "new_training_calls": 0
+}

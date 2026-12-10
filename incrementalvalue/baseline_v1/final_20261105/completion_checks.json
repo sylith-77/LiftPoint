@@ -1,0 +1,219 @@
+{
+  "status": "passed",
+  "scope": "authorized DL finalist, limited ML, frozen final test and handoff",
+  "source_commit_read": "885ab6a380023289076f2012346f93e6b52658e1",
+  "task_start_kst": "2026-11-05T22:25:04+09:00",
+  "common_new_fit_deadline_kst": "2026-11-06T04:25:04+09:00",
+  "common_six_hour_budget_seconds": 21600,
+  "all_admissions_before_common_deadline": true,
+  "fit_admission_count": 12,
+  "new_DL_valid_completions": 4,
+  "DL_allowed_combinations": [
+    [
+      "gru_A",
+      2026
+    ],
+    [
+      "gru_A",
+      3407
+    ],
+    [
+      "simple_rnn",
+      2026
+    ],
+    [
+      "simple_rnn",
+      3407
+    ]
+  ],
+  "DL_audited_reused_results": 8,
+  "ML_valid_configurations": [
+    "lr_C1",
+    "lr_C01",
+    "hgb_L15",
+    "hgb_L31"
+  ],
+  "ML_actual_classifier_fit_attempts": 8,
+  "normal_low_scores_excluded": false,
+  "technical_or_incomplete_DL_exclusions": [],
+  "technical_or_incomplete_ML_exclusions": [],
+  "final_test_checks": {
+    "both_valid_representatives": true,
+    "final_comparison_performed": true,
+    "bootstrap_complete": true,
+    "technical_evaluation_repair": "legacy compile-loss alias only; original freeze24files preserved; cached validation agreement before first test prediction",
+    "successful_evaluation_source": "46_final_test_repair.ipynb"
+  },
+  "final_test_comparison_completed": true,
+  "final_comparison_blocked_reason": null,
+  "no_final_comparison_without_both_valid_representatives": true,
+  "required_bootstrap_seed": 20261105,
+  "required_interval": "95% percentile",
+  "required_primary_contrast": "DL selection_gain minus ML selection_gain",
+  "output_privacy_checks": [
+    {
+      "notebook": "00_reuse_audit.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "00_reuse_audit.attempt_002.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "00_reuse_audit.attempt_003.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "10_train_gru_A_2026.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "11_train_gru_A_3407.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "12_train_simplernn_2026.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "13_train_simplernn_3407.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "19_dl_selection.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "20_ml_lr_C1.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "20_ml_lr_C1.attempt_002.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "21_ml_lr_C01.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "21_ml_lr_C01.attempt_002.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "22_ml_hgb_L15.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "23_ml_hgb_L31.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "31_ml_selection.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "35_freeze.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "40_test_input.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "45_final_test.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "46_final_test_repair.attempt_002.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "50_bootstrap.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "90_final_report.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    },
+    {
+      "notebook": "95_completion_checks.attempt_001.ipynb",
+      "status": "passed",
+      "exact_customer_identifier_matches": 0,
+      "raw_row_or_large_array_pattern_matches": 0
+    }
+  ],
+  "no_training_or_prediction_in_this_notebook": true,
+  "no_tensorflow_imported": true,
+  "no_large_raw_reaudit_or_training_BCE_recomputation": true,
+  "PPT_excluded": true,
+  "metadata_failed_attempts": [
+    {
+      "source": "00_reuse_audit.ipynb",
+      "executed": "00_reuse_audit.attempt_001.ipynb",
+      "status": "failed",
+      "local_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\00_reuse_audit_attempt_001_execution.json"
+    },
+    {
+      "source": "00_reuse_audit.ipynb",
+      "executed": "00_reuse_audit.attempt_002.ipynb",
+      "status": "failed",
+      "local_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\00_reuse_audit_attempt_002_execution.json"
+    },
+    {
+      "source": "45_final_test.ipynb",
+      "executed": "45_final_test.attempt_001.ipynb",
+      "status": "failed",
+      "local_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\45_final_test_attempt_001_execution.json"
+    }
+  ],
+  "result_files_sha256": {
+    "RESULTS.md": "e7709b388436012b41c480ebb5a23d98202fe552de5205c85993f26d4bb9f255",
+    "FINAL_RESULTS.md": "e7709b388436012b41c480ebb5a23d98202fe552de5205c85993f26d4bb9f255",
+    "HANDOFF_DATA.json": "1006617e411ec3b5ad41914d08d2ea20be27956c3f619a35150737aaaaa243d9",
+    "execution_manifest.json": "344906ebfad4e47a6d7f64353550d8750629e10180a2f2f3217912f359192973",
+    "cost_summary.json": "47d887e8e4d16abbbf581d9d3028e2b2a4958a183b6ad547f9e840dce42a35d4"
+  },
+  "completed_utc": "2026-11-05T14:12:41.050877+00:00"
+}

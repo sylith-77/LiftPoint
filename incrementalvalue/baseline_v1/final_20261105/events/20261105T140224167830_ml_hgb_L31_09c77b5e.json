@@ -1,0 +1,18 @@
+{
+  "run_id": "ml_hgb_L31",
+  "attempt": "001",
+  "status": "running",
+  "at_utc": "2026-11-05T14:02:24.166831+00:00",
+  "at_kst": "2026-11-05T23:02:24.166831+09:00",
+  "fit_label": "p1 initial",
+  "budget": {
+    "checked_utc": "2026-11-05T14:02:24.165832+00:00",
+    "elapsed_seconds": 2240.165832,
+    "remaining_seconds": 19359.834168,
+    "deadline_utc": "2026-11-05T19:25:04+00:00",
+    "deadline_kst": "2026-11-06T04:25:04+09:00",
+    "allowed": true,
+    "monotonic_same_boot": true
+  },
+  "protocol_sha256": "e45a9b9a3951a712e2ef0d936ce91fe0905734aa0b0b630dcee579a9980032cc"
+}

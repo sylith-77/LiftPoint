@@ -1,0 +1,107 @@
+{
+  "purpose": "authorized DL finalist; four new valid fits, no test in training notebook",
+  "configuration": "simple_rnn",
+  "attempt": "001",
+  "model": "simplernn",
+  "variant": "baseline",
+  "encoder_units": 32,
+  "shared_dropout": 0.0,
+  "mode": "dl_finalist",
+  "protocol_sha256": "834b56e0f96fea60e164db257aaf2dab5906ab5403e2d61c1522c24f2e765e51",
+  "experiment_id": "dl_finalist",
+  "source_commit": "885ab6a380023289076f2012346f93e6b52658e1",
+  "seed": 2026,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "patience": 5,
+  "min_delta": 0.0,
+  "learning_rate": 0.001,
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "final_test_customers": 0,
+  "initial_weights_sha256": "5181c79943a33842334543d4ae1e063eedbbc4150170d44542c3c17d2421d0a1",
+  "initial_optimizer_iterations": 0,
+  "warm_started": false,
+  "epochs_run": 10,
+  "best_epoch": 5,
+  "stop_epoch": 10,
+  "stop_reason": "patience",
+  "fit_seconds": 446.4617868999485,
+  "memory": {
+    "sample_interval_seconds": 0.2,
+    "samples": 2039,
+    "sampled_max_kernel_rss_bytes": 590729216,
+    "minimum_available_system_memory_bytes": 3791151104,
+    "note": "Sampled RSS includes mmap resident pages, data/framework/kernel. Not guaranteed instantaneous peak. GPU memory not measured."
+  },
+  "parameters": 7266,
+  "versions": {
+    "tensorflow": "2.20.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "psutil": "7.1.3",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "python": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+  "devices": [
+    "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+  ],
+  "cpu_threads": {
+    "intra": 2,
+    "inter": 1
+  },
+  "padding_error_before": 0.0,
+  "padding_error_after": 0.0,
+  "padding_error_reloaded": 0.0,
+  "factual_branch_checks": [
+    {
+      "condition": 0,
+      "observed_gradient_nonzero": true,
+      "opposite_direct_gradient_zero": true
+    },
+    {
+      "condition": 1,
+      "observed_gradient_nonzero": true,
+      "opposite_direct_gradient_zero": true
+    }
+  ],
+  "reload_max_abs_error": 0.0,
+  "best_validation": {
+    "epoch": 5,
+    "loss": 0.5379360914230347,
+    "val_loss": 0.5474976897239685,
+    "manual_val_bce": 0.5474979916266931,
+    "train_order_epoch_index": 4,
+    "train_order_sha256": "dd5cca2bbeeaa00c47d405bc28495579ca7439a99bb969732a9fb2d3b62b56b6",
+    "train_customer_order_sha256": "616f08db91666aff0e50208ec290032d9b14b64a38be8c783d271cf180281b26",
+    "train_order_matches_original_rule": true,
+    "selected": 12002,
+    "selected_treated": 5912,
+    "selected_control": 6090,
+    "uplift_at_30": 0.05788731575012207,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.024648070335388184,
+    "estimated_additional_buyers": 694.7635636329651,
+    "epoch_wall_seconds": 43.27603159996215,
+    "kernel_rss_bytes": 589078528,
+    "system_available_bytes": 3940352000
+  },
+  "batch_loading": "mmap + PyDataset: workers=2, queue=2, fixed-order validation, shuffled training indices per seed+epoch",
+  "measurement_notes": [
+    "Each notebook uses a fresh kernel; model cost and observation separately initialized.",
+    "Epoch wall includes training, built-in validation, full custom prediction, checkpoint and early-stop callbacks; history JSON writing adds small uncounted overhead.",
+    "fit seconds includes fit initialization and callbacks. RSS sampling includes mmap pages and framework. Not true peak or GPU memory. No tracemalloc."
+  ],
+  "artifacts": {
+    "best.keras": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\simple_rnn\\seed_2026\\attempt_001\\best.keras",
+    "history.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\simple_rnn\\seed_2026\\attempt_001\\history.json",
+    "learning_curves.png": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\simple_rnn\\seed_2026\\attempt_001\\learning_curves.png",
+    "learning_curves.svg": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\simple_rnn\\seed_2026\\attempt_001\\learning_curves.svg",
+    "validation_predictions.npz": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\simple_rnn\\seed_2026\\attempt_001\\validation_predictions.npz",
+    "fit_measurements.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\simple_rnn\\seed_2026\\attempt_001\\fit_measurements.json"
+  }
+}

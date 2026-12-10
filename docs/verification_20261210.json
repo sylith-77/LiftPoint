@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "ui_initial_render": "passed",
+  "new_fit": 0,
+  "new_performance_evaluation": 0,
+  "separate_reproduction": "see LiftPoint_reproduction.log",
+  "frozen_output_reproduction": [
+    {
+      "model": "DL",
+      "status": "passed",
+      "atol": 1e-06,
+      "rtol": 0,
+      "customer_count": 40008,
+      "feature_count": 91,
+      "max_probability_abs_error": 0.0,
+      "selected_count_actual": 12002,
+      "selected_symmetric_difference": 0
+    },
+    {
+      "model": "ML",
+      "status": "passed",
+      "atol": 1e-06,
+      "rtol": 0,
+      "customer_count": 40008,
+      "feature_count": 91,
+      "max_probability_abs_error": 0.0,
+      "selected_count_actual": 12002,
+      "selected_symmetric_difference": 0
+    }
+  ]
+}

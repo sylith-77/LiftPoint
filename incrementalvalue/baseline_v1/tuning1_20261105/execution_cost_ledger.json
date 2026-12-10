@@ -1,0 +1,66 @@
+{
+  "total_notebook_wall_seconds_including_failed_and_excluded": 4088.062593600014,
+  "note": "Sum of actual notebook execution wall time including kernels, checks, reload, failed/excluded attempts. Excludes authoring, package install and publication time.",
+  "runs": [
+    {
+      "log": "00_baseline_reuse_check_attempt_001_execution.json",
+      "notebook": "00_baseline_reuse_check.ipynb",
+      "status": "passed",
+      "wall_seconds": 4.237376899924129
+    },
+    {
+      "log": "10_train_gru_A_attempt_001_execution.json",
+      "notebook": "10_train_gru_A.ipynb",
+      "status": "passed",
+      "wall_seconds": 1569.9640021000523
+    },
+    {
+      "log": "11_train_gru_B_attempt_001_execution.json",
+      "notebook": "11_train_gru_B.ipynb",
+      "status": "passed",
+      "wall_seconds": 1179.048078999971
+    },
+    {
+      "log": "12_train_gru_AB_attempt_001_execution.json",
+      "notebook": "12_train_gru_AB.ipynb",
+      "status": "passed",
+      "wall_seconds": 744.9039191000629
+    },
+    {
+      "log": "13_train_mlp_A_attempt_001_execution.json",
+      "notebook": "13_train_mlp_A.ipynb",
+      "status": "passed",
+      "wall_seconds": 198.38306230003946
+    },
+    {
+      "log": "14_train_mlp_B_attempt_001_execution.json",
+      "notebook": "14_train_mlp_B.ipynb",
+      "status": "passed",
+      "wall_seconds": 171.86682980007026
+    },
+    {
+      "log": "15_train_mlp_AB_attempt_001_execution.json",
+      "notebook": "15_train_mlp_AB.ipynb",
+      "status": "passed",
+      "wall_seconds": 197.53009539993946
+    },
+    {
+      "log": "90_results_attempt_001_execution.json",
+      "notebook": "90_results.ipynb",
+      "status": "passed",
+      "wall_seconds": 9.391568999970332
+    },
+    {
+      "log": "95_completion_checks_attempt_001_execution.json",
+      "notebook": "95_completion_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 3.85027729999274
+    },
+    {
+      "log": "96_shareable_graphs_attempt_001_execution.json",
+      "notebook": "96_shareable_graphs.ipynb",
+      "status": "passed",
+      "wall_seconds": 8.887382699991576
+    }
+  ]
+}

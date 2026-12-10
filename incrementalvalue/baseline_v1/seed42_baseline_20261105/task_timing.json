@@ -1,0 +1,15 @@
+{
+  "task_start_utc": "2026-11-05T10:24:41+00:00",
+  "results_and_curves_completed_utc": "2026-11-05T11:12:27.846610+00:00",
+  "results_and_curves_completed_kst": "2026-11-05T20:12:27.846610+09:00",
+  "elapsed_seconds_to_results": 2866.84661,
+  "new_fit_runs": 5,
+  "audited_reuse_results": 2,
+  "new_fit_seconds_sum": 4037.5814221000765,
+  "new_training_notebooks_seconds_sum": 4777.072002400062,
+  "target_kst": "2026-11-05T20:40:00+09:00",
+  "target_was_hard_stop": false,
+  "completed_before_target": true,
+  "max_concurrent_training_or_reload_workloads": 2,
+  "note": "Sums overlap in real time; CPU load includes concurrent work. Original MLP/GRU p10 fits are historical, not charged as new fits."
+}

@@ -1,0 +1,48 @@
+{
+  "head_measurements": {
+    "0": {
+      "seconds": 8.166142700007185,
+      "status": "completed",
+      "memory": {
+        "sample_interval_seconds": 0.2,
+        "samples": 38,
+        "sampled_max_kernel_rss_bytes": 373207040,
+        "minimum_available_system_memory_bytes": 4335017984,
+        "note": "Sampled kernel RSS includes input and sklearn/BLAS; not true instantaneous peak or GPU memory."
+      },
+      "training_customers": 60034
+    },
+    "1": {
+      "seconds": 7.754286300041713,
+      "status": "completed",
+      "memory": {
+        "sample_interval_seconds": 0.2,
+        "samples": 37,
+        "sampled_max_kernel_rss_bytes": 373923840,
+        "minimum_available_system_memory_bytes": 4281036800,
+        "note": "Sampled kernel RSS includes input and sklearn/BLAS; not true instantaneous peak or GPU memory."
+      },
+      "training_customers": 59989
+    }
+  },
+  "fit_attempts": [
+    {
+      "condition": 0,
+      "fit_label": "initial",
+      "max_iter": 200,
+      "status": "completed",
+      "seconds": 8.08353740000166,
+      "warnings": []
+    },
+    {
+      "condition": 1,
+      "fit_label": "initial",
+      "max_iter": 200,
+      "status": "completed",
+      "seconds": 7.675521099939942,
+      "warnings": []
+    }
+  ],
+  "actual_fit_attempts": 2,
+  "convergence_retries": 0
+}

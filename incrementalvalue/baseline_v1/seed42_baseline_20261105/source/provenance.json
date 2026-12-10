@@ -1,0 +1,11 @@
+{
+  "read_commit": "ffce1f3f650f4384f785c8b89570408c34a9e802",
+  "report_blob": "549148a4e77f4379bb0bff6f1bcb5adfe01fa98b",
+  "read_sections": "1-34; section34 adds bounded factorial tuning plan; current task does not execute tuning",
+  "scope": "seven models seed42 baseline; p5/max50/b64; reuse verified MLP GRU only; no cost-only fits; no other seeds or final test",
+  "input_fit_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6",
+  "user_target_kst": "2026-11-05 20:40:00",
+  "hard_stop_at_target": false,
+  "task_start_kst": "2026-11-05 19:24:41",
+  "execution_note": "readiness execution runner was copied before its hardcoded metadata SHA was corrected; readiness notebook/config shows ffce pinned SHA. All training runner metadata resolves current config SHA."
+}

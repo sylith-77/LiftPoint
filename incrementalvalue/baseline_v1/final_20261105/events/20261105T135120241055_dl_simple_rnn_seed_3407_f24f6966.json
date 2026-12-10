@@ -1,0 +1,10 @@
+{
+  "run_id": "dl/simple_rnn/seed_3407",
+  "attempt": "001",
+  "status": "awaiting",
+  "at_utc": "2026-11-05T13:51:20.239056+00:00",
+  "at_kst": "2026-11-05T22:51:20.239056+09:00",
+  "configuration": "simple_rnn",
+  "seed": 3407,
+  "output": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\dl\\simple_rnn\\seed_3407\\attempt_001"
+}

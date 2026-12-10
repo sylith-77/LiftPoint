@@ -1,0 +1,222 @@
+{
+  "status": "passed",
+  "scope": "first tuning only: six new fits plus two audited reused baselines; file-only completion audit",
+  "source_commit": "ffce1f3f650f4384f785c8b89570408c34a9e802",
+  "protocol_sha256": "b6813682e15b5f9f74ce68f0c382a557ff4c059d64d0609f1d84967229b5093e",
+  "seed": 42,
+  "patience": 5,
+  "max_epochs": 50,
+  "batch_size": 64,
+  "baseline_reused": 2,
+  "new_training_runs_in_experiment": 6,
+  "new_training_runs_in_this_audit": 0,
+  "new_predictions_in_this_audit": 0,
+  "posthoc_training_loss_evaluations": 0,
+  "final_test_customers": 0,
+  "additional_seeds_run": [],
+  "second_tuning_run": false,
+  "ml_comparison_run": false,
+  "input_sha256": {
+    "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+    "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+    "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+  },
+  "result_json_sha256": "3f7d67323dac47e8c0ae72a470a3292f6e69d4fd3fceea1b70befd15f65e054f",
+  "baseline_reuse_check_sha256": "22f1a13fc9f921cdf25fd3df5bb2dea57e6038a2bc3e1b97d775fa097fdf0f0d",
+  "checks": {
+    "settings_counts_input_and_protocol": "passed",
+    "baseline_reuse_logged_losses_and_cost_scopes": "passed",
+    "six_new_fits_14_cells_structure_checkpoint_and_reload": "passed",
+    "saved_predictions_validation_customer_order": "passed",
+    "unrounded_factorial_math_separate_judgments_and_logged_bce": "passed",
+    "notebook_format_syntax_actual_execution_and_output_privacy": "passed"
+  },
+  "baseline_evidence": [
+    {
+      "model": "mlp",
+      "best_epoch": 3,
+      "p5_stop_epoch": 8,
+      "method": "audited replay, no new fit",
+      "status": "passed"
+    },
+    {
+      "model": "gru",
+      "best_epoch": 5,
+      "p5_stop_epoch": 10,
+      "method": "audited replay, no new fit",
+      "status": "passed"
+    }
+  ],
+  "new_execution_evidence": [
+    {
+      "model": "gru",
+      "variant": "A",
+      "status": "passed",
+      "executed_code_cells": 14,
+      "source_sha256": "d23e95f7300bffa7d38c76714a88b5bc80bde8220a8d8becbd4d7b2517576257",
+      "best_epoch": 12,
+      "stop_epoch": 17,
+      "stored_optimizer_steps": 22512,
+      "encoder_units": 16,
+      "shared_dropout": 0.0,
+      "reload_error": 0.0,
+      "prediction_customer_order_matches": true
+    },
+    {
+      "model": "gru",
+      "variant": "B",
+      "status": "passed",
+      "executed_code_cells": 14,
+      "source_sha256": "7c3ae3de66555974e440998d407f210520eb87a8be0f8e4a8059a103820e3388",
+      "best_epoch": 5,
+      "stop_epoch": 10,
+      "stored_optimizer_steps": 9380,
+      "encoder_units": 32,
+      "shared_dropout": 0.2,
+      "reload_error": 0.0,
+      "prediction_customer_order_matches": true
+    },
+    {
+      "model": "gru",
+      "variant": "AB",
+      "status": "passed",
+      "executed_code_cells": 14,
+      "source_sha256": "70fdef0af326393da5365a72e8da3cdba9d67a1d1324365f5e8fdc8f617f9f78",
+      "best_epoch": 3,
+      "stop_epoch": 8,
+      "stored_optimizer_steps": 5628,
+      "encoder_units": 16,
+      "shared_dropout": 0.2,
+      "reload_error": 0.0,
+      "prediction_customer_order_matches": true
+    },
+    {
+      "model": "mlp",
+      "variant": "A",
+      "status": "passed",
+      "executed_code_cells": 14,
+      "source_sha256": "98f46aed38288599017e71b0473adf0b26b64ce1a2e5e03d2cd619285be6ad41",
+      "best_epoch": 8,
+      "stop_epoch": 13,
+      "stored_optimizer_steps": 15008,
+      "encoder_units": 32,
+      "shared_dropout": 0.0,
+      "reload_error": 0.0,
+      "prediction_customer_order_matches": true
+    },
+    {
+      "model": "mlp",
+      "variant": "B",
+      "status": "passed",
+      "executed_code_cells": 14,
+      "source_sha256": "f2fc1fc219054ba4d25005485db51ecff5b3462610902f4588d34f464d90d7d5",
+      "best_epoch": 1,
+      "stop_epoch": 6,
+      "stored_optimizer_steps": 1876,
+      "encoder_units": 64,
+      "shared_dropout": 0.2,
+      "reload_error": 0.0,
+      "prediction_customer_order_matches": true
+    },
+    {
+      "model": "mlp",
+      "variant": "AB",
+      "status": "passed",
+      "executed_code_cells": 14,
+      "source_sha256": "9c31ecc0eacecde018a5035168c2ab8dff07c09f02a78d4c03d89cbad7269df1",
+      "best_epoch": 11,
+      "stop_epoch": 16,
+      "stored_optimizer_steps": 20636,
+      "encoder_units": 32,
+      "shared_dropout": 0.2,
+      "reload_error": 0.0,
+      "prediction_customer_order_matches": true
+    }
+  ],
+  "factorial_evidence": [
+    {
+      "model": "gru",
+      "S0_pp": 6.4695000648498535,
+      "SA_pp": 6.640183925628662,
+      "SB_pp": 5.904966592788696,
+      "SAB_pp": 6.123721599578857,
+      "A_minus_baseline_pp": 0.1706838607788086,
+      "B_minus_baseline_pp": -0.5645334720611572,
+      "AB_minus_baseline_pp": -0.3457784652709961,
+      "interaction_pp": 0.04807114601135254,
+      "interaction_positive": true,
+      "AB_better_than_baseline": false,
+      "status": "passed"
+    },
+    {
+      "model": "mlp",
+      "S0_pp": 6.355464458465576,
+      "SA_pp": 6.213697791099548,
+      "SB_pp": 6.774312257766724,
+      "SAB_pp": 6.1788588762283325,
+      "A_minus_baseline_pp": -0.14176666736602783,
+      "B_minus_baseline_pp": 0.41884779930114746,
+      "AB_minus_baseline_pp": -0.17660558223724365,
+      "interaction_pp": -0.4536867141723633,
+      "interaction_positive": false,
+      "AB_better_than_baseline": false,
+      "status": "passed"
+    }
+  ],
+  "executed_notebooks_checked": [
+    {
+      "name": "00_baseline_reuse_check.attempt_001.ipynb",
+      "executed_code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "name": "10_train_gru_A.attempt_001.ipynb",
+      "executed_code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "11_train_gru_B.attempt_001.ipynb",
+      "executed_code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "12_train_gru_AB.attempt_001.ipynb",
+      "executed_code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "13_train_mlp_A.attempt_001.ipynb",
+      "executed_code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "14_train_mlp_B.attempt_001.ipynb",
+      "executed_code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "15_train_mlp_AB.attempt_001.ipynb",
+      "executed_code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "90_results.attempt_001.ipynb",
+      "executed_code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "name": "96_shareable_graphs.attempt_001.ipynb",
+      "executed_code_cells": 7,
+      "status": "passed"
+    }
+  ],
+  "text_outputs_checked": 289,
+  "text_output_bytes": 200167,
+  "models_at_max_epochs": [],
+  "notes": [
+    "BCE checked against existing history only. No loss reevaluation.",
+    "Existing baseline checkpoint audit was reused; p5 prefix time and original p10 memory scopes remain distinct.",
+    "New saved Keras ZIP config/HDF5 read without TensorFlow loading or inference.",
+    "Current 95 notebook is saved incrementally and its completion is evidenced by its runner log."
+  ]
+}

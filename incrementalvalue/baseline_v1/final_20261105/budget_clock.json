@@ -1,0 +1,7 @@
+{
+  "task_start_utc": "2026-11-05T13:25:04+00:00",
+  "initialized_utc": "2026-11-05T13:28:02.333806+00:00",
+  "system_boot_time": 1793234498.2685242,
+  "task_start_monotonic_ns": 650605728194000,
+  "deadline_utc": "2026-11-05T19:25:04+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "workflow",
+  "attempt": "001",
+  "status": "local_completed",
+  "at_utc": "2026-11-05T14:17:57.930374+00:00",
+  "at_kst": "2026-11-05T23:17:57.930374+09:00",
+  "completion_checks": ".local\\restart_v1_final_20261105\\completion_checks.json",
+  "PPT_work": false,
+  "additional_training_stopped": true
+}

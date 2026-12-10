@@ -1,0 +1,56 @@
+{
+  "status": "authorized_first_factorial_tuning_six_new_fits_only",
+  "experiment_id": "tune1_seed42",
+  "source_commit": "ffce1f3f650f4384f785c8b89570408c34a9e802",
+  "inputs": "../restart_v1_full_20261105/inputs",
+  "previous_run": "../restart_v1_full_20261105",
+  "seeds": [
+    42
+  ],
+  "models": [
+    "mlp",
+    "gru"
+  ],
+  "patience": 5,
+  "max_epochs": 50,
+  "batch_size": 64,
+  "min_delta": 0.0,
+  "learning_rate": 0.001,
+  "intra_threads": 2,
+  "inter_threads": 1,
+  "recurrent_units": 32,
+  "mlp_units": 64,
+  "static_units": 16,
+  "shared_units": 32,
+  "branch_units": 16,
+  "conv_filters": 32,
+  "conv_kernel": 3,
+  "cnn_layers": 2,
+  "tcn_dilations": [
+    1,
+    2,
+    4
+  ],
+  "tcn_convs_per_block": 2,
+  "normalization": "none",
+  "checkpoint_metric": "overall_uplift_at_30",
+  "selected_validation_customers": 12002,
+  "baseline_run": "../restart_v1_seed42_20261105",
+  "variants": {
+    "A": {
+      "reduce_encoder": true,
+      "shared_dropout": 0.0
+    },
+    "B": {
+      "reduce_encoder": false,
+      "shared_dropout": 0.2
+    },
+    "AB": {
+      "reduce_encoder": true,
+      "shared_dropout": 0.2
+    }
+  },
+  "reduced_gru_units": 16,
+  "reduced_mlp_units": 32,
+  "task_start_utc": "2026-11-05T11:31:16+00:00"
+}

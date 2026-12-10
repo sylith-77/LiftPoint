@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "input_checks": [
+    "fixed split hash",
+    "2000 train and 500 validation",
+    "zero final test customers",
+    "forbidden variables absent",
+    "unique feature names",
+    "finite arrays",
+    "zero padded inputs",
+    "category shares sum to one",
+    "training scaled means near zero"
+  ],
+  "models": {
+    "mlp": {
+      "fresh_process_reload_max_abs_error": 0.0,
+      "overall_metric_manual_check": "passed",
+      "selected_treated_buyers": 29,
+      "selected_control_buyers": 30,
+      "selected": 150,
+      "selected_treated": 62,
+      "selected_control": 88,
+      "uplift_at_30": 0.12683284282684326,
+      "whole_population_uplift": 0.1040915846824646,
+      "selection_gain": 0.022741258144378662,
+      "estimated_additional_buyers": 19.02492642402649
+    },
+    "gru": {
+      "fresh_process_reload_max_abs_error": 0.0,
+      "overall_metric_manual_check": "passed",
+      "selected_treated_buyers": 40,
+      "selected_control_buyers": 31,
+      "selected": 150,
+      "selected_treated": 73,
+      "selected_control": 77,
+      "uplift_at_30": 0.14534780383110046,
+      "whole_population_uplift": 0.1040915846824646,
+      "selection_gain": 0.041256219148635864,
+      "estimated_additional_buyers": 21.80217057466507
+    }
+  },
+  "sequence_shape": [
+    2500,
+    60,
+    65
+  ],
+  "static_shape": [
+    2500,
+    91
+  ],
+  "selected_train_ids_sha256": "a5687bd51c3fdb88aa1ed0fdf20004fe78e5598cbb5b57c997023157fbba89e7",
+  "selected_validation_ids_sha256": "fdc5561d578394d21fb5c14b7cf07dae165cd758856a03d32e429d4ea5cfe7ac"
+}

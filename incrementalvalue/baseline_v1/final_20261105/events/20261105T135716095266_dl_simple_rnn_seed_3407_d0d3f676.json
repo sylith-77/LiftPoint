@@ -1,0 +1,9 @@
+{
+  "run_id": "dl/simple_rnn/seed_3407",
+  "attempt": "001",
+  "status": "validating",
+  "at_utc": "2026-11-05T13:57:16.093267+00:00",
+  "at_kst": "2026-11-05T22:57:16.093267+09:00",
+  "epochs_run": 8,
+  "fit_seconds": 346.1370312999934
+}

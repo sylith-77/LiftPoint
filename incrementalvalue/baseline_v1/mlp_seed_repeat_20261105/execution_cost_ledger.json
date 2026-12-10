@@ -1,0 +1,60 @@
+{
+  "total_notebook_wall_seconds_including_failed_and_excluded": 1037.342237799894,
+  "note": "Sum of actual notebook execution wall time including kernels, checks, reload, failed/excluded attempts. Excludes authoring, package install and publication time.",
+  "runs": [
+    {
+      "log": "00_seed42_reuse_check_attempt_001_execution.json",
+      "notebook": "00_seed42_reuse_check.ipynb",
+      "status": "failed",
+      "wall_seconds": 5.245115600060672
+    },
+    {
+      "log": "00_seed42_reuse_check_attempt_002_execution.json",
+      "notebook": "00_seed42_reuse_check.ipynb",
+      "status": "passed",
+      "wall_seconds": 4.385044800001197
+    },
+    {
+      "log": "10_train_mlp_baseline_2026_attempt_001_execution.json",
+      "notebook": "10_train_mlp_baseline_2026.ipynb",
+      "status": "passed",
+      "wall_seconds": 309.30686089990195
+    },
+    {
+      "log": "11_train_mlp_B_2026_attempt_001_execution.json",
+      "notebook": "11_train_mlp_B_2026.ipynb",
+      "status": "passed",
+      "wall_seconds": 326.242575100041
+    },
+    {
+      "log": "12_train_mlp_baseline_3407_attempt_001_execution.json",
+      "notebook": "12_train_mlp_baseline_3407.ipynb",
+      "status": "passed",
+      "wall_seconds": 193.22250689996872
+    },
+    {
+      "log": "13_train_mlp_B_3407_attempt_001_execution.json",
+      "notebook": "13_train_mlp_B_3407.ipynb",
+      "status": "passed",
+      "wall_seconds": 180.63403590000235
+    },
+    {
+      "log": "90_results_attempt_001_execution.json",
+      "notebook": "90_results.ipynb",
+      "status": "passed",
+      "wall_seconds": 7.563287899945863
+    },
+    {
+      "log": "95_completion_checks_attempt_001_execution.json",
+      "notebook": "95_completion_checks.ipynb",
+      "status": "failed",
+      "wall_seconds": 5.506026900024153
+    },
+    {
+      "log": "95_completion_checks_attempt_002_execution.json",
+      "notebook": "95_completion_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 5.236783799948171
+    }
+  ]
+}

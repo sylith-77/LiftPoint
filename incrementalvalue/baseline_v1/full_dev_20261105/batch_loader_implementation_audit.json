@@ -1,0 +1,10 @@
+{
+  "keras_version": "3.15.1",
+  "installed_source": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Lib\\site-packages\\keras\\src\\trainers\\data_adapters\\py_dataset_adapter.py",
+  "hooks": {
+    "on_epoch_begin": "def on_epoch_begin(self):\n        if self._within_epoch:\n            raise ValueError(\n                \"`on_epoch_begin` was called twice without `on_epoch_end` \"\n                \"having been called.\"\n            )\n        self._within_epoch = True\n        if self.enqueuer:\n            self.enqueuer.start()\n        self.py_dataset.on_epoch_begin()",
+    "on_epoch_end": "def on_epoch_end(self):\n        if self.enqueuer:\n            self.enqueuer.stop()\n        self.py_dataset.on_epoch_end()\n        self._within_epoch = False"
+  },
+  "finding": "enqueuer.start precedes dataset.on_epoch_begin; enqueuer.stop precedes dataset.on_epoch_end",
+  "implementation_fix": "No order mutation in on_epoch_begin. Shuffle in constructor and after stopped enqueuer in on_epoch_end."
+}

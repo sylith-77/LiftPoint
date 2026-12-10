@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "no_fit_or_prediction_executed": true,
+  "notebooks": [
+    {
+      "file": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\notebooks\\20_ml_lr_C1.ipynb",
+      "source_sha256": "88f5fc56acc7fc62473a2920ca23879b2a8077442bf5daa9ae6cd74e6817f344",
+      "configuration": "lr_C1",
+      "code_cells": 10,
+      "syntax_and_schema": "passed",
+      "constructor_parameter_validation": "passed",
+      "fit_executed": false,
+      "predictions_executed": false,
+      "status": "repaired_ready_unexecuted",
+      "next_attempt": "002"
+    },
+    {
+      "file": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\notebooks\\21_ml_lr_C01.ipynb",
+      "source_sha256": "c8185b2041795292b1ab0a31920f197600196fc9357f5d7ac89322fb77718d39",
+      "configuration": "lr_C01",
+      "code_cells": 10,
+      "syntax_and_schema": "passed",
+      "constructor_parameter_validation": "passed",
+      "fit_executed": false,
+      "predictions_executed": false,
+      "status": "repaired_ready_unexecuted",
+      "next_attempt": "002"
+    },
+    {
+      "file": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\notebooks\\22_ml_hgb_L15.ipynb",
+      "source_sha256": "3b2fa7e184fb5bec3f0d69412b0fb99c57841626474800d990a4101089cad980",
+      "configuration": "hgb_L15",
+      "code_cells": 10,
+      "syntax_and_schema": "passed",
+      "constructor_parameter_validation": "passed",
+      "fit_executed": false,
+      "predictions_executed": false,
+      "status": "repaired_ready_unexecuted",
+      "next_attempt": "001"
+    },
+    {
+      "file": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\notebooks\\23_ml_hgb_L31.ipynb",
+      "source_sha256": "a7f7393882fc2c30ca314d26dfc04aacdad1241a42c3a22fe41416379924aaf7",
+      "configuration": "hgb_L31",
+      "code_cells": 10,
+      "syntax_and_schema": "passed",
+      "constructor_parameter_validation": "passed",
+      "fit_executed": false,
+      "predictions_executed": false,
+      "status": "repaired_ready_unexecuted",
+      "next_attempt": "001"
+    }
+  ],
+  "input_guard_repair": "input_guard_repair.json"
+}

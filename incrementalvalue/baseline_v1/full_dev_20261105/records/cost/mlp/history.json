@@ -1,0 +1,34 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.5480533838272095,
+    "val_loss": 0.5466552972793579,
+    "manual_val_bce": 0.5466557951649942,
+    "selected": 12002,
+    "selected_treated": 5944,
+    "selected_control": 6058,
+    "uplift_at_30": 0.055386513471603394,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.022147268056869507,
+    "estimated_additional_buyers": 664.7489346861839,
+    "epoch_wall_seconds": 8.107765299966559,
+    "kernel_rss_bytes": 526733312,
+    "system_available_bytes": 5509726208
+  },
+  {
+    "epoch": 2,
+    "loss": 0.542156457901001,
+    "val_loss": 0.5466706156730652,
+    "manual_val_bce": 0.5466705472352531,
+    "selected": 12002,
+    "selected_treated": 5956,
+    "selected_control": 6046,
+    "uplift_at_30": 0.04569190740585327,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.012452661991119385,
+    "estimated_additional_buyers": 548.394272685051,
+    "epoch_wall_seconds": 5.794658900005743,
+    "kernel_rss_bytes": 529788928,
+    "system_available_bytes": 5495455744
+  }
+]

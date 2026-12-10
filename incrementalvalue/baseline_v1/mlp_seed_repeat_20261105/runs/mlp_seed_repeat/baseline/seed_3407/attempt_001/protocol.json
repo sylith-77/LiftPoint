@@ -1,0 +1,59 @@
+{
+  "config": {
+    "status": "authorized_mlp_additional_seed_repeat_only",
+    "experiment_id": "mlp_seed_repeat",
+    "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+    "inputs": "../restart_v1_full_20261105/inputs",
+    "previous_run": "../restart_v1_full_20261105",
+    "first_tuning_run": "../restart_v1_tune1_20261105",
+    "baseline_run": "../restart_v1_seed42_20261105",
+    "seeds": [
+      2026,
+      3407
+    ],
+    "exploratory_seed": 42,
+    "models": [
+      "mlp"
+    ],
+    "variants": {
+      "baseline": {
+        "shared_dropout": 0.0
+      },
+      "B": {
+        "shared_dropout": 0.2
+      }
+    },
+    "mlp_units": 64,
+    "shared_units": 32,
+    "branch_units": 16,
+    "batch_size": 64,
+    "max_epochs": 50,
+    "patience": 5,
+    "min_delta": 0.0,
+    "learning_rate": 0.001,
+    "intra_threads": 2,
+    "inter_threads": 1,
+    "selected_validation_customers": 12002,
+    "task_start_utc": "2026-11-05T12:39:59+00:00",
+    "is_second_tuning": false,
+    "valid_runs_required": 4
+  },
+  "support_sha256": {
+    "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+    "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+    "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+    "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+  },
+  "notebook_code_sha256": {
+    "10_train_mlp_baseline_2026.ipynb": "47bb76229461892e683ba91579e4e8302c4e1f32971715478724748b4835d97a",
+    "11_train_mlp_B_2026.ipynb": "47bb76229461892e683ba91579e4e8302c4e1f32971715478724748b4835d97a",
+    "12_train_mlp_baseline_3407.ipynb": "47bb76229461892e683ba91579e4e8302c4e1f32971715478724748b4835d97a",
+    "13_train_mlp_B_3407.ipynb": "47bb76229461892e683ba91579e4e8302c4e1f32971715478724748b4835d97a"
+  },
+  "input_sha256": {
+    "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+    "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+    "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+  },
+  "sha256": "ad18138dfdca26ae7275095b14c12afab2c37564dcb1f15d39f766af0607fcc5"
+}

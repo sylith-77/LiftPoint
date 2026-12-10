@@ -1,0 +1,530 @@
+{
+  "status": "complete_mlp_additional_seed_repeat_check",
+  "experiment_name": "MLP 추가 시드 반복 확인",
+  "source_commit_read": "4d665c3384ffb41fdd917de233742433bb3702af",
+  "new_seeds": [
+    2026,
+    3407
+  ],
+  "exploratory_reused_seed": 42,
+  "new_valid_completions": 4,
+  "actual_attempts_recorded": 4,
+  "attempts": [
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "attempt": "001",
+      "status": "passed",
+      "log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\10_train_mlp_baseline_2026_attempt_001_execution.json",
+      "fit_cell_started_or_completed": true
+    },
+    {
+      "seed": 2026,
+      "variant": "B",
+      "attempt": "001",
+      "status": "passed",
+      "log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\11_train_mlp_B_2026_attempt_001_execution.json",
+      "fit_cell_started_or_completed": true
+    },
+    {
+      "seed": 3407,
+      "variant": "baseline",
+      "attempt": "001",
+      "status": "passed",
+      "log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\12_train_mlp_baseline_3407_attempt_001_execution.json",
+      "fit_cell_started_or_completed": true
+    },
+    {
+      "seed": 3407,
+      "variant": "B",
+      "attempt": "001",
+      "status": "passed",
+      "log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\13_train_mlp_B_3407_attempt_001_execution.json",
+      "fit_cell_started_or_completed": true
+    }
+  ],
+  "actual_training_attempts_recorded": 4,
+  "prerequisite_seed42_reuse_audit_counts": {
+    "attempts": 2,
+    "failed": 1,
+    "training_attempts": 0
+  },
+  "reused_results": 2,
+  "second_tuning_run": false,
+  "gru_repeat_run": false,
+  "ml_comparison_run": false,
+  "ensemble_run": false,
+  "extra_seed_runs": [],
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "selected_customers": 12002,
+  "final_test_customers": 0,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "patience": 5,
+  "min_delta": 0,
+  "learning_rate": 0.001,
+  "encoder_units": 64,
+  "protocol_sha256": "ad18138dfdca26ae7275095b14c12afab2c37564dcb1f15d39f766af0607fcc5",
+  "input_sha256": {
+    "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+    "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+    "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+  },
+  "seed42_reuse_check_sha256": "c70fc51c905be748478060a7242944e95d3579d4d9a8f5eaff15b4171f2e8acf",
+  "rows": [
+    {
+      "seed": 42,
+      "variant": "baseline",
+      "seed_role": "exploratory_selected_on_seed42",
+      "result_type": "audited_seed42_reuse",
+      "encoder_units": 64,
+      "shared_dropout_rate": 0.0,
+      "selected_effect_pp": 6.355464458465576,
+      "whole_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 3.0315399169921875,
+      "best_epoch": 3,
+      "stop_epoch": 8,
+      "max_epochs_reached": false,
+      "best_train_bce_logged": 0.5403422117233276,
+      "best_validation_bce_logged": 0.5461313724517822,
+      "terminal_train_bce_logged": 0.5368213057518005,
+      "terminal_validation_bce_logged": 0.5448851585388184,
+      "best_validation_bce_manual_recorded": 0.5461313619064272,
+      "terminal_validation_bce_manual_recorded": 0.5448854550656386,
+      "time_seconds": 55.30578559997957,
+      "time_measurement": "p5 first-stop prefix: recorded epoch sum",
+      "fit_seconds_this_task": 0.0,
+      "notebook_wall_seconds_this_task": null,
+      "fresh_reload_cell_seconds_this_task": null,
+      "original_source_fit_seconds": 85.53509469993878,
+      "sampled_kernel_rss_GiB": 0.49845123291015625,
+      "rss_measurement": "original full p10 fit, not p5 prefix peak",
+      "parameters": 9058,
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp"
+    },
+    {
+      "seed": 42,
+      "variant": "B",
+      "seed_role": "exploratory_selected_on_seed42",
+      "result_type": "audited_seed42_reuse",
+      "encoder_units": 64,
+      "shared_dropout_rate": 0.2,
+      "selected_effect_pp": 6.774312257766724,
+      "whole_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 3.450387716293335,
+      "best_epoch": 1,
+      "stop_epoch": 6,
+      "max_epochs_reached": false,
+      "best_train_bce_logged": 0.5517717003822327,
+      "best_validation_bce_logged": 0.5484483242034912,
+      "terminal_train_bce_logged": 0.5401796698570251,
+      "terminal_validation_bce_logged": 0.5443012714385986,
+      "best_validation_bce_manual_recorded": 0.548448279004797,
+      "terminal_validation_bce_manual_recorded": 0.5443019024085558,
+      "time_seconds": 40.06596040003933,
+      "time_measurement": "original seed42 B fit wall",
+      "fit_seconds_this_task": 0.0,
+      "notebook_wall_seconds_this_task": null,
+      "fresh_reload_cell_seconds_this_task": null,
+      "original_source_fit_seconds": 40.06596040003933,
+      "sampled_kernel_rss_GiB": 0.5026283264160156,
+      "rss_measurement": "original seed42 B full fit",
+      "parameters": 9058,
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_tune1_20261105\\runs\\tune1_seed42\\mlp\\B\\seed_42"
+    },
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "seed_role": "new_confirmation_seed",
+      "result_type": "new_seed_repeat_fit",
+      "encoder_units": 64,
+      "shared_dropout_rate": 0.0,
+      "selected_effect_pp": 6.682431697845459,
+      "whole_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 3.3585071563720703,
+      "best_epoch": 8,
+      "stop_epoch": 13,
+      "max_epochs_reached": false,
+      "best_train_bce_logged": 0.5363123416900635,
+      "best_validation_bce_logged": 0.5451290011405945,
+      "terminal_train_bce_logged": 0.532741129398346,
+      "terminal_validation_bce_logged": 0.5457473993301392,
+      "best_validation_bce_manual_recorded": 0.545128983761791,
+      "terminal_validation_bce_manual_recorded": 0.5457478657936143,
+      "time_seconds": 123.54841069993563,
+      "time_measurement": "this execution fit wall",
+      "fit_seconds_this_task": 123.54841069993563,
+      "notebook_wall_seconds_this_task": 309.30686089990195,
+      "fresh_reload_cell_seconds_this_task": 162.71590550011024,
+      "original_source_fit_seconds": 123.54841069993563,
+      "sampled_kernel_rss_GiB": 0.5121116638183594,
+      "rss_measurement": "this execution fit sampled kernel RSS",
+      "parameters": 9058,
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001"
+    },
+    {
+      "seed": 2026,
+      "variant": "B",
+      "seed_role": "new_confirmation_seed",
+      "result_type": "new_seed_repeat_fit",
+      "encoder_units": 64,
+      "shared_dropout_rate": 0.2,
+      "selected_effect_pp": 6.824320554733276,
+      "whole_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 3.5003960132598877,
+      "best_epoch": 10,
+      "stop_epoch": 15,
+      "max_epochs_reached": false,
+      "best_train_bce_logged": 0.5380394458770752,
+      "best_validation_bce_logged": 0.5448996424674988,
+      "terminal_train_bce_logged": 0.5354267954826355,
+      "terminal_validation_bce_logged": 0.5448870658874512,
+      "best_validation_bce_manual_recorded": 0.5448998527274425,
+      "terminal_validation_bce_manual_recorded": 0.5448870697569891,
+      "time_seconds": 139.10060190001968,
+      "time_measurement": "this execution fit wall",
+      "fit_seconds_this_task": 139.10060190001968,
+      "notebook_wall_seconds_this_task": 326.242575100041,
+      "fresh_reload_cell_seconds_this_task": 166.54821849998552,
+      "original_source_fit_seconds": 139.10060190001968,
+      "sampled_kernel_rss_GiB": 0.5119171142578125,
+      "rss_measurement": "this execution fit sampled kernel RSS",
+      "parameters": 9058,
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_2026\\attempt_001"
+    },
+    {
+      "seed": 3407,
+      "variant": "baseline",
+      "seed_role": "new_confirmation_seed",
+      "result_type": "new_seed_repeat_fit",
+      "encoder_units": 64,
+      "shared_dropout_rate": 0.0,
+      "selected_effect_pp": 7.191449403762817,
+      "whole_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 3.8675248622894287,
+      "best_epoch": 1,
+      "stop_epoch": 6,
+      "max_epochs_reached": false,
+      "best_train_bce_logged": 0.5485537052154541,
+      "best_validation_bce_logged": 0.5478364825248718,
+      "terminal_train_bce_logged": 0.5376888513565063,
+      "terminal_validation_bce_logged": 0.5475155711174011,
+      "best_validation_bce_manual_recorded": 0.5478368574638534,
+      "terminal_validation_bce_manual_recorded": 0.5475155919500186,
+      "time_seconds": 45.35305519995745,
+      "time_measurement": "this execution fit wall",
+      "fit_seconds_this_task": 45.35305519995745,
+      "notebook_wall_seconds_this_task": 193.22250689996872,
+      "fresh_reload_cell_seconds_this_task": 123.95466650009621,
+      "original_source_fit_seconds": 45.35305519995745,
+      "sampled_kernel_rss_GiB": 0.5071601867675781,
+      "rss_measurement": "this execution fit sampled kernel RSS",
+      "parameters": 9058,
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_3407\\attempt_001"
+    },
+    {
+      "seed": 3407,
+      "variant": "B",
+      "seed_role": "new_confirmation_seed",
+      "result_type": "new_seed_repeat_fit",
+      "encoder_units": 64,
+      "shared_dropout_rate": 0.2,
+      "selected_effect_pp": 6.4949363470077515,
+      "whole_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 3.171011805534363,
+      "best_epoch": 1,
+      "stop_epoch": 6,
+      "max_epochs_reached": false,
+      "best_train_bce_logged": 0.5523903965950012,
+      "best_validation_bce_logged": 0.5478284955024719,
+      "terminal_train_bce_logged": 0.540060818195343,
+      "terminal_validation_bce_logged": 0.5486327409744263,
+      "best_validation_bce_manual_recorded": 0.5478287083157038,
+      "terminal_validation_bce_manual_recorded": 0.5486333871684703,
+      "time_seconds": 43.876533999922685,
+      "time_measurement": "this execution fit wall",
+      "fit_seconds_this_task": 43.876533999922685,
+      "notebook_wall_seconds_this_task": 180.63403590000235,
+      "fresh_reload_cell_seconds_this_task": 119.55037730000913,
+      "original_source_fit_seconds": 43.876533999922685,
+      "sampled_kernel_rss_GiB": 0.5070877075195312,
+      "rss_measurement": "this execution fit sampled kernel RSS",
+      "parameters": 9058,
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_3407\\attempt_001"
+    }
+  ],
+  "paired_results": [
+    {
+      "seed": 2026,
+      "role": "primary_confirmation",
+      "baseline_effect_pp": 6.682431697845459,
+      "B_effect_pp": 6.824320554733276,
+      "B_minus_baseline_pp": 0.14188885688781738,
+      "baseline_gain_pp": 3.3585071563720703,
+      "B_gain_pp": 3.5003960132598877
+    },
+    {
+      "seed": 3407,
+      "role": "primary_confirmation",
+      "baseline_effect_pp": 7.191449403762817,
+      "B_effect_pp": 6.4949363470077515,
+      "B_minus_baseline_pp": -0.6965130567550659,
+      "baseline_gain_pp": 3.8675248622894287,
+      "B_gain_pp": 3.171011805534363
+    },
+    {
+      "seed": 42,
+      "role": "exploratory",
+      "baseline_effect_pp": 6.355464458465576,
+      "B_effect_pp": 6.774312257766724,
+      "B_minus_baseline_pp": 0.41884779930114746,
+      "baseline_gain_pp": 3.0315399169921875,
+      "B_gain_pp": 3.450387716293335
+    }
+  ],
+  "primary_new_seed_mean_difference_pp": -0.27731209993362427,
+  "primary_interpretation": "새 시드에서 개선 방향이 일관되지 않았다.",
+  "secondary_three_seed_summary": [
+    {
+      "variant": "baseline",
+      "runs": 3,
+      "effect_mean_pp": 6.743115186691284,
+      "effect_sample_std_pp": 0.4212832438571274,
+      "gain_mean_pp": 3.4191906452178955,
+      "gain_sample_std_pp": 0.4212832438571274,
+      "includes_exploratory_seed42": true
+    },
+    {
+      "variant": "B",
+      "runs": 3,
+      "effect_mean_pp": 6.6978563865025835,
+      "effect_sample_std_pp": 0.17750384295223576,
+      "gain_mean_pp": 3.3739318450291953,
+      "gain_sample_std_pp": 0.17750384295223576,
+      "includes_exploratory_seed42": true
+    }
+  ],
+  "order_pair_checks": [
+    {
+      "seed": 2026,
+      "common_epochs": 13,
+      "baseline_epochs": 13,
+      "B_epochs": 15,
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_order_epoch_index": 0,
+          "train_order_sha256": "9bfba5869441de468898212e535bf0ccf0955bdc666ac628bb9ed3a01c6ee97d",
+          "train_customer_order_sha256": "8cb5a4b305857c7e1997e13db760a4b2b83a4869a596ea4881064b2241a7f50f",
+          "status": "matched"
+        },
+        {
+          "epoch": 2,
+          "train_order_epoch_index": 1,
+          "train_order_sha256": "40bd454be2a9d871eaab411d344d167dd0a89446f43716347daa50a903e82178",
+          "train_customer_order_sha256": "5b9640652fd87990edb65bb7bc482f2327ca9e0118859b390a449e6cac977024",
+          "status": "matched"
+        },
+        {
+          "epoch": 3,
+          "train_order_epoch_index": 2,
+          "train_order_sha256": "246c614f844109f7e0ce277533a8e1ad1700aaab0e7fddd1e9090c60bfc282bb",
+          "train_customer_order_sha256": "130ef450704282e0e49c8503292ebb099880aaf11d480923531d9044b0722f17",
+          "status": "matched"
+        },
+        {
+          "epoch": 4,
+          "train_order_epoch_index": 3,
+          "train_order_sha256": "2d36075cdea7dd93ea23ca5c0c77afd054c6276ff5fc858a6086ea39abc0ed16",
+          "train_customer_order_sha256": "52c324718447f9e5f381c754b7d5d9fab2025ba215baf877e0ef595aa0c55479",
+          "status": "matched"
+        },
+        {
+          "epoch": 5,
+          "train_order_epoch_index": 4,
+          "train_order_sha256": "dd5cca2bbeeaa00c47d405bc28495579ca7439a99bb969732a9fb2d3b62b56b6",
+          "train_customer_order_sha256": "616f08db91666aff0e50208ec290032d9b14b64a38be8c783d271cf180281b26",
+          "status": "matched"
+        },
+        {
+          "epoch": 6,
+          "train_order_epoch_index": 5,
+          "train_order_sha256": "c5f7478efd86ed5b6af5402afedf39fd9e94194bdb553dabadc450318a377be9",
+          "train_customer_order_sha256": "fc77d41bb921f85fdbd21e2188c566c46559193dfd98983bd2e45877cda6031a",
+          "status": "matched"
+        },
+        {
+          "epoch": 7,
+          "train_order_epoch_index": 6,
+          "train_order_sha256": "65a9a0a323dc8cb54c572238a63db95cc0b14c052391fd7a8fe10cdd584b0fec",
+          "train_customer_order_sha256": "a7c3c7b20d1770cb0ea18c7fde28366e20a5d5eb66690ac2505debec3bcf41d4",
+          "status": "matched"
+        },
+        {
+          "epoch": 8,
+          "train_order_epoch_index": 7,
+          "train_order_sha256": "da17d66ed43f9356158d5135491dbf23fff8d397d37fe1069082826816746507",
+          "train_customer_order_sha256": "1a5f3745478efc9f9550ba6316fee6be9890a70bc4208310f7ace049ffb5ef83",
+          "status": "matched"
+        },
+        {
+          "epoch": 9,
+          "train_order_epoch_index": 8,
+          "train_order_sha256": "a2cb5483f46fd2bbd975fdde5f56366e879f2438eeedcbe04a5cc93aca6527f2",
+          "train_customer_order_sha256": "be6b1819e80ba79aa9676725b4558124bce968e1a1d710c27420860035850534",
+          "status": "matched"
+        },
+        {
+          "epoch": 10,
+          "train_order_epoch_index": 9,
+          "train_order_sha256": "efe9b9028117f8518f87a9e0239e45ca1110acb1ecb5ec35e72ed23a35a2c4b1",
+          "train_customer_order_sha256": "4428b6614e1607375d19f9ffa439cc717de13a2256bbd2c3cd5c52d068c90a2d",
+          "status": "matched"
+        },
+        {
+          "epoch": 11,
+          "train_order_epoch_index": 10,
+          "train_order_sha256": "ec79896210357540ea9ae7d9348ff47aaa321421aa3a9653279a4125935816e0",
+          "train_customer_order_sha256": "7e2cd978f4d329df1b74c566f9f2593c1008d487d4330da4a269e8352296fe6b",
+          "status": "matched"
+        },
+        {
+          "epoch": 12,
+          "train_order_epoch_index": 11,
+          "train_order_sha256": "df9f11d6c3015bb6f39fb40830621ca7758241505bd5321c6d4e88679dd9e177",
+          "train_customer_order_sha256": "50c37b45a324988a041763c3bac6ae19d494c8f3cd37e53d43dfaf5676c69d86",
+          "status": "matched"
+        },
+        {
+          "epoch": 13,
+          "train_order_epoch_index": 12,
+          "train_order_sha256": "ea1508d2fb39fa159f48fa3451838cd475ba46240287bc72732908006bdf94ed",
+          "train_customer_order_sha256": "5d0dde58e60b8cebfdbf4e1f106cb4792e8d78bf89f1b3abae9e6043abded833",
+          "status": "matched"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "seed": 3407,
+      "common_epochs": 6,
+      "baseline_epochs": 6,
+      "B_epochs": 6,
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_order_epoch_index": 0,
+          "train_order_sha256": "cf3e4c182d742150af3e27f888620eaa57fb87bd291372b988a6cbc651575077",
+          "train_customer_order_sha256": "dc35f9d3369fe279d387f7b93e7af5fbd5731393e9c2f83da30a3fd21d6a516d",
+          "status": "matched"
+        },
+        {
+          "epoch": 2,
+          "train_order_epoch_index": 1,
+          "train_order_sha256": "260d2ae2ac73a87216d360030c29d3aa07a7339b54fdab476330b4939009abdb",
+          "train_customer_order_sha256": "b3ba9af9ead60d3d6bc7692b20d60f6cf45cd29e3bbc074382f538d75048a2e5",
+          "status": "matched"
+        },
+        {
+          "epoch": 3,
+          "train_order_epoch_index": 2,
+          "train_order_sha256": "8da9084e465c52355d9f19855610d94c1e2f94a6b9cf022e181be1af222cb7fb",
+          "train_customer_order_sha256": "126c9d9ff743f310b7869fc45faf770f63cd45d957bffb781a36c3a6a4ca3131",
+          "status": "matched"
+        },
+        {
+          "epoch": 4,
+          "train_order_epoch_index": 3,
+          "train_order_sha256": "7ba309646e6f0af3c3afb5294a6e2756c370265e604f59c01870f0f051a93a93",
+          "train_customer_order_sha256": "325575214baad74f0924884096864e5297c79b58c17c09b8b678c028e1418347",
+          "status": "matched"
+        },
+        {
+          "epoch": 5,
+          "train_order_epoch_index": 4,
+          "train_order_sha256": "88270c29d94b7393f23af55a9ecfa3f95bf2b1b3ee3a107148b76c230675d213",
+          "train_customer_order_sha256": "a1a964f23f190077fe08b98b5ee8da33b70541b4b9a1a19dfd140d9aac846904",
+          "status": "matched"
+        },
+        {
+          "epoch": 6,
+          "train_order_epoch_index": 5,
+          "train_order_sha256": "c6c2c47b01c342b6fa9b0b11852cd20647a7c41523f7ab674c766e68bec89d04",
+          "train_customer_order_sha256": "f2c87c56f75cc737323d62d2066927d82991df0ed6e3e41b50eb452d0568cc42",
+          "status": "matched"
+        }
+      ],
+      "status": "passed"
+    }
+  ],
+  "evidence": {
+    "42/baseline": {
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\runs\\observation\\mlp",
+      "reuse_audit": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\seed42_reuse_check.json"
+    },
+    "42/B": {
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_tune1_20261105\\runs\\tune1_seed42\\mlp\\B\\seed_42",
+      "reuse_audit": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\seed42_reuse_check.json"
+    },
+    "2026/baseline": {
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001",
+      "summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001\\summary.json",
+      "history": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001\\history.json",
+      "fresh_reload": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_2026\\attempt_001\\fresh_reload_verification.json",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\10_train_mlp_baseline_2026.ipynb",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\10_train_mlp_baseline_2026_attempt_001_execution.json",
+      "source_sha256": "fb51548c147f0f0b82a5b26ae6cbfedf7aaa5f424d77f1c0df5e02a66c9a2378",
+      "attempt": "attempt_001"
+    },
+    "2026/B": {
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_2026\\attempt_001",
+      "summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_2026\\attempt_001\\summary.json",
+      "history": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_2026\\attempt_001\\history.json",
+      "fresh_reload": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_2026\\attempt_001\\fresh_reload_verification.json",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\11_train_mlp_B_2026.ipynb",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\11_train_mlp_B_2026_attempt_001_execution.json",
+      "source_sha256": "9776e7a5a57a8018636e34a650eeff4e32cf0d1581f3c8cb3969492baf09b6e5",
+      "attempt": "attempt_001"
+    },
+    "3407/baseline": {
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_3407\\attempt_001",
+      "summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_3407\\attempt_001\\summary.json",
+      "history": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_3407\\attempt_001\\history.json",
+      "fresh_reload": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\baseline\\seed_3407\\attempt_001\\fresh_reload_verification.json",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\12_train_mlp_baseline_3407.ipynb",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\12_train_mlp_baseline_3407_attempt_001_execution.json",
+      "source_sha256": "51608a2655db6c14fa8d267a8ce8a0ee7047595af2e96ffc5916abdb6f197b1a",
+      "attempt": "attempt_001"
+    },
+    "3407/B": {
+      "source_folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_3407\\attempt_001",
+      "summary": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_3407\\attempt_001\\summary.json",
+      "history": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_3407\\attempt_001\\history.json",
+      "fresh_reload": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\runs\\mlp_seed_repeat\\B\\seed_3407\\attempt_001\\fresh_reload_verification.json",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\13_train_mlp_B_3407.ipynb",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\13_train_mlp_B_3407_attempt_001_execution.json",
+      "source_sha256": "c1a9b084defb0db19c411d4adb313eb9eaf8983ea9796ff5adb7877ef9b7f255",
+      "attempt": "attempt_001"
+    }
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.7",
+    "nbformat": "5.11.1"
+  },
+  "task_start_utc": "2026-11-05T12:39:59+00:00",
+  "results_completed_utc": "2026-11-05T12:56:25.415899+00:00",
+  "elapsed_seconds_to_results": 986.415899,
+  "new_fit_seconds_sum": 351.87860179983545,
+  "valid_new_notebook_wall_seconds_sum": 1009.405978799914,
+  "notes": [
+    "Seed42 selected the candidate and is exploratory, not an independent confirmation.",
+    "B training BCE includes active Dropout and evolving weights; validation BCE uses training=False.",
+    "BCE is read from history; no full-training-data reevaluation.",
+    "Same validation customers; this checks initialization/training order variability, not new-customer generalization.",
+    "No MLP overall-seven-model winner, no GRU A elimination, no second tuning or final test.",
+    "Time includes concurrent resource load; sampled kernel RSS is not instantaneous peak or GPU memory."
+  ]
+}

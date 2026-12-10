@@ -1,0 +1,166 @@
+{
+  "status": "passed",
+  "purpose": "limited four-setting ML comparison",
+  "configuration_id": "lr_C1",
+  "family": "LogisticRegression",
+  "learner": "T-learner",
+  "seed": 42,
+  "attempt": "002",
+  "protocol_sha256": "e45a9b9a3951a712e2ef0d936ce91fe0905734aa0b0b630dcee579a9980032cc",
+  "ml_config_sha256": "d7f39593c475e5a17bee156396611d2e1e96fe9a32fa6d9aa41bc38f6147a208",
+  "source_commit": "885ab6a380023289076f2012346f93e6b52658e1",
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "final_test_customers": 0,
+  "selected_customers": 12002,
+  "input_features": 91,
+  "feature_order_sha256": "110b61689d75add0b4b0a3643d23125812388411b103f6bd6385d83143569693",
+  "validation_customer_order_sha256": "dbf1c148cc07ccf41b48631ef2e2b9222a3237701090e2c03d955adca34d9072",
+  "validation_customer_order_encoding": "UTF-8; str IDs joined with LF; no trailing LF",
+  "validation_customer_order_numpy_bytes_sha256": "8fdbd69e0761d190a61b0e75604718f32e69b606039b9306d835c34328d3064d",
+  "validation": {
+    "selected": 12002,
+    "selected_treated": 5962,
+    "selected_control": 6040,
+    "uplift_at_30": 0.05547088384628296,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.022231638431549072,
+    "estimated_additional_buyers": 665.7615479230881
+  },
+  "best_validation": {
+    "selected": 12002,
+    "selected_treated": 5962,
+    "selected_control": 6040,
+    "uplift_at_30": 0.05547088384628296,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.022231638431549072,
+    "estimated_additional_buyers": 665.7615479230881
+  },
+  "factual_validation_bce": 0.5522923354711932,
+  "training_bce": "not recomputed; no extra full-training evaluation",
+  "fit_seconds": 3.77882710006088,
+  "head_measurements": {
+    "0": {
+      "seconds": 1.9141357999760658,
+      "status": "completed",
+      "memory": {
+        "sample_interval_seconds": 0.2,
+        "samples": 10,
+        "sampled_max_kernel_rss_bytes": 353619968,
+        "minimum_available_system_memory_bytes": 4473368576,
+        "note": "Sampled kernel RSS includes input and sklearn/BLAS; not true instantaneous peak or GPU memory."
+      },
+      "training_customers": 60034
+    },
+    "1": {
+      "seconds": 1.8646913000848144,
+      "status": "completed",
+      "memory": {
+        "sample_interval_seconds": 0.2,
+        "samples": 10,
+        "sampled_max_kernel_rss_bytes": 353943552,
+        "minimum_available_system_memory_bytes": 4480471040,
+        "note": "Sampled kernel RSS includes input and sklearn/BLAS; not true instantaneous peak or GPU memory."
+      },
+      "training_customers": 59989
+    }
+  },
+  "memory": {
+    "sampled_max_kernel_rss_bytes": 353943552,
+    "minimum_available_system_memory_bytes": 4473368576,
+    "sample_interval_seconds": 0.2,
+    "note": "Maximum sampled kernel RSS across both head fits, includes data/framework; not GPU/true peak."
+  },
+  "validation_inference_seconds": 0.04021780006587505,
+  "actual_classifier_fit_attempts": 2,
+  "convergence_retry_count": 0,
+  "model_artifacts": {
+    "p0": {
+      "path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C1\\attempt_002\\model_p0.joblib",
+      "sha256": "07d5f1931f28a718272de6051f2def01a49a617c69f8624afa761569041da3a3",
+      "parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "n_iter": [
+        124
+      ]
+    },
+    "p1": {
+      "path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C1\\attempt_002\\model_p1.joblib",
+      "sha256": "328e50798e6d8c974623a67c0f25a2bca6fe83b3e3ef45abe7e25d6436a65eae",
+      "parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "n_iter": [
+        141
+      ]
+    }
+  },
+  "api_note": "sklearn1.8: default penalty sentinel + l1_ratio=0 maps to pure L2 (_logistic.py1116-1119)",
+  "python": "3.12.6",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.6.0",
+    "psutil": "7.1.3",
+    "threadpoolctl": "3.7.0",
+    "nbformat": "5.11.1"
+  },
+  "fit_threads": 2,
+  "warm_started": false,
+  "artifacts": {
+    "validation_predictions": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C1\\attempt_002\\validation_predictions.npz",
+    "fit_measurements": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C1\\attempt_002\\fit_measurements.json"
+  },
+  "validity": {
+    "eligible": true,
+    "excluded": false,
+    "reason": "All required technical checks passed; score is not a validity gate."
+  },
+  "fresh_reload_verification": {
+    "status": "passed",
+    "configuration_id": "lr_C1",
+    "max_abs_prediction_error": 0.0,
+    "predictions_same_customer_order": true,
+    "manual_global_metric_check": "passed",
+    "no_fit_called": true,
+    "prediction_seconds": 0.07877570006530732,
+    "factual_validation_bce": 0.5522923354711932,
+    "selected": 12002,
+    "selected_treated": 5962,
+    "selected_control": 6040,
+    "uplift_at_30": 0.05547088384628296,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.022231638431549072,
+    "estimated_additional_buyers": 665.7615479230881,
+    "subprocess_wall_seconds": 3.2632152000442147
+  },
+  "reload_max_abs_error": 0.0
+}

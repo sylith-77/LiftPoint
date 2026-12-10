@@ -1,0 +1,21 @@
+{
+  "observed_condition_only_training": true,
+  "no_counterfactual_labels_created": true,
+  "feature_count": 91,
+  "feature_order_sha256": "110b61689d75add0b4b0a3643d23125812388411b103f6bd6385d83143569693",
+  "validation_customer_order_sha256": "dbf1c148cc07ccf41b48631ef2e2b9222a3237701090e2c03d955adca34d9072",
+  "validation_customer_order_encoding": "UTF-8; str IDs joined with LF; no trailing LF",
+  "validation_customer_order_numpy_bytes_sha256": "8fdbd69e0761d190a61b0e75604718f32e69b606039b9306d835c34328d3064d",
+  "global_selected": 12002,
+  "manual_global_metric_check": "passed",
+  "final_test_customers": 0,
+  "no_preprocessing_refit_or_new_features": true,
+  "fixed_random_state": 42,
+  "warm_started": false,
+  "technical_validity_not_score_threshold": true,
+  "source_input_sha256": {
+    "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+    "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+    "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+  }
+}

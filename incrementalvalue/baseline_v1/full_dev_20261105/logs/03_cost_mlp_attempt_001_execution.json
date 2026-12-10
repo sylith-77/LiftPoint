@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "failure": null,
+  "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\notebooks\\03_cost_mlp.ipynb",
+  "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\executed\\03_cost_mlp.attempt_001.ipynb",
+  "source_sha256": "b9b35a5ef4710074700c5fdb2f2d1f5281d9779dc2466cafe459161dfb306655",
+  "command": [
+    "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+    "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\support\\execute_notebook.py",
+    "03_cost_mlp.ipynb",
+    "--attempt",
+    "001"
+  ],
+  "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\support\\execute_notebook.py 03_cost_mlp.ipynb --attempt 001",
+  "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "wall_seconds": 137.25008450006135,
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "tensorflow": "2.20.0",
+    "keras": "3.15.1",
+    "scikit-learn": "1.8.0",
+    "psutil": "7.1.3",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.1",
+    "ipykernel": "7.4.0"
+  },
+  "sampled_max_runner_and_kernel_tree_rss_bytes": 1051725824,
+  "minimum_available_system_memory_bytes": 4740689920,
+  "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+  "cells": [
+    {
+      "index": 2,
+      "id": "d4bea11f",
+      "execution_count": 1,
+      "seconds": 0.4916584000457078,
+      "error": false
+    },
+    {
+      "index": 4,
+      "id": "598810f1",
+      "execution_count": 2,
+      "seconds": 0.019135999958962202,
+      "error": false
+    },
+    {
+      "index": 6,
+      "id": "a37908f1",
+      "execution_count": 3,
+      "seconds": 14.589032700052485,
+      "error": false
+    },
+    {
+      "index": 8,
+      "id": "e1304938",
+      "execution_count": 4,
+      "seconds": 0.008531600004062057,
+      "error": false
+    },
+    {
+      "index": 10,
+      "id": "6fb35e94",
+      "execution_count": 5,
+      "seconds": 1.3388178999302909,
+      "error": false
+    },
+    {
+      "index": 12,
+      "id": "94c9ad81",
+      "execution_count": 6,
+      "seconds": 0.013904099934734404,
+      "error": false
+    },
+    {
+      "index": 14,
+      "id": "7c1437e4",
+      "execution_count": 7,
+      "seconds": 0.2114579000044614,
+      "error": false
+    },
+    {
+      "index": 16,
+      "id": "60e23e15",
+      "execution_count": 8,
+      "seconds": 0.013016900047659874,
+      "error": false
+    },
+    {
+      "index": 18,
+      "id": "0640349d",
+      "execution_count": 9,
+      "seconds": 0.017028700094670057,
+      "error": false
+    },
+    {
+      "index": 20,
+      "id": "183e4529",
+      "execution_count": 10,
+      "seconds": 14.011209700023755,
+      "error": false
+    },
+    {
+      "index": 22,
+      "id": "8145cad6",
+      "execution_count": 11,
+      "seconds": 0.7590876000467688,
+      "error": false
+    },
+    {
+      "index": 24,
+      "id": "eb961274",
+      "execution_count": 12,
+      "seconds": 1.2981496000429615,
+      "error": false
+    },
+    {
+      "index": 26,
+      "id": "e519a692",
+      "execution_count": 13,
+      "seconds": 0.02606730000115931,
+      "error": false
+    },
+    {
+      "index": 28,
+      "id": "fc973f4d",
+      "execution_count": 14,
+      "seconds": 101.62243009998929,
+      "error": false
+    }
+  ],
+  "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6"
+}

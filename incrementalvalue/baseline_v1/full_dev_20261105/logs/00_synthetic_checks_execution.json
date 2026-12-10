@@ -1,0 +1,49 @@
+{
+  "status": "failed",
+  "failure": "CellExecutionError(\"An error occurred while executing the following cell:\\n------------------\\nimport tempfile, subprocess\\nimport numpy as np\\nimport pandas as pd\\nfrom build_inputs import choose, customer, REF\\nfrom metrics import evaluate\\na = SimpleNamespace(split=SPLIT)\\nsplit = pd.read_csv(a.split, dtype=str)\\ntrain = choose(split.loc[split.split.eq('train'),'client_id'],2)\\nvalid = choose(split.loc[split.split.eq('validation'),'client_id'],2)\\nassert set(train).isdisjoint(valid)\\nprint('가상 자료 고객:', len(train), len(valid))\\n\\n------------------\\n\\n\\n\\x1b[31m---------------------------------------------------------------------------\\x1b[39m\\n\\x1b[31mNameError\\x1b[39m                                 Traceback (most recent call last)\\n\\x1b[36mCell\\x1b[39m\\x1b[36m \\x1b[39m\\x1b[32mIn[2]\\x1b[39m\\x1b[32m, line 6\\x1b[39m\\n\\x1b[32m      2\\x1b[39m \\x1b[38;5;28;01mimport\\x1b[39;00m numpy \\x1b[38;5;28;01mas\\x1b[39;00m np\\n\\x1b[32m      3\\x1b[39m \\x1b[38;5;28;01mimport\\x1b[39;00m pandas \\x1b[38;5;28;01mas\\x1b[39;00m pd\\n\\x1b[32m      4\\x1b[39m \\x1b[38;5;28;01mfrom\\x1b[39;00m build_inputs \\x1b[38;5;28;01mimport\\x1b[39;00m choose, customer, REF\\n\\x1b[32m      5\\x1b[39m \\x1b[38;5;28;01mfrom\\x1b[39;00m metrics \\x1b[38;5;28;01mimport\\x1b[39;00m evaluate\\n\\x1b[32m----> \\x1b[39m\\x1b[32m6\\x1b[39m a = SimpleNamespace(split=SPLIT)\\n\\x1b[32m      7\\x1b[39m split = pd.read_csv(a.split, dtype=str)\\n\\x1b[32m      8\\x1b[39m train = choose(split.loc[split.split.eq(\\x1b[33m'train'\\x1b[39m),\\x1b[33m'client_id'\\x1b[39m],\\x1b[32m2\\x1b[39m)\\n\\x1b[32m      9\\x1b[39m valid = choose(split.loc[split.split.eq(\\x1b[33m'validation'\\x1b[39m),\\x1b[33m'client_id'\\x1b[39m],\\x1b[32m2\\x1b[39m)\\n\\n\\x1b[31mNameError\\x1b[39m: name 'SimpleNamespace' is not defined\\n\")",
+  "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\notebooks\\00_synthetic_checks.ipynb",
+  "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\executed\\00_synthetic_checks.ipynb",
+  "source_sha256": "b2e4a018fa1249798bf68ada7e8233f38e76a22cf6b37c1d9a0b383601e0b935",
+  "command": [
+    "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+    "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\support\\execute_notebook.py",
+    "00_synthetic_checks.ipynb"
+  ],
+  "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\support\\execute_notebook.py 00_synthetic_checks.ipynb",
+  "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "wall_seconds": 5.817429500049911,
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "tensorflow": "2.20.0",
+    "keras": "3.15.1",
+    "scikit-learn": "1.8.0",
+    "psutil": "7.1.3",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.1",
+    "ipykernel": "7.4.0"
+  },
+  "sampled_max_runner_and_kernel_tree_rss_bytes": 210595840,
+  "minimum_available_system_memory_bytes": 3771351040,
+  "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+  "cells": [
+    {
+      "index": 2,
+      "id": "5ff3faba",
+      "execution_count": 1,
+      "seconds": 0.8833048000233248,
+      "error": false
+    },
+    {
+      "index": 4,
+      "id": "cell-004",
+      "execution_count": 2,
+      "seconds": 2.585016499971971,
+      "error": true
+    }
+  ],
+  "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6"
+}

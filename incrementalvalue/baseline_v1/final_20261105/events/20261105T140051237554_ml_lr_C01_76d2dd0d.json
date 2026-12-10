@@ -1,0 +1,9 @@
+{
+  "run_id": "ml_lr_C01",
+  "attempt": "002",
+  "status": "pending",
+  "at_utc": "2026-11-05T14:00:51.235554+00:00",
+  "at_kst": "2026-11-05T23:00:51.235554+09:00",
+  "configuration": "lr_C01",
+  "phase": "ML model inputs and settings checked"
+}

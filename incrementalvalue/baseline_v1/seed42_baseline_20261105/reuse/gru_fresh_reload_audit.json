@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "model": "gru",
+  "max_abs_reload_prediction_error": 0.0,
+  "new_definition_max_abs_prediction_error": 0.0,
+  "new_definition_observed_loss_error": 0.0,
+  "new_definition_gradient_error": 0.0,
+  "padding_error": 0.0,
+  "initial_hash_matches": true,
+  "parameters_match": true,
+  "score": {
+    "selected": 12002,
+    "selected_treated": 5896,
+    "selected_control": 6106,
+    "uplift_at_30": 0.06469500064849854,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.03145575523376465,
+    "estimated_additional_buyers": 776.4693977832794
+  },
+  "audit_seconds": 189.46374059992377
+}

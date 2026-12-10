@@ -1,0 +1,176 @@
+{
+  "status": "passed",
+  "purpose": "limited four-setting ML comparison",
+  "configuration_id": "hgb_L31",
+  "family": "HistGradientBoostingClassifier",
+  "learner": "T-learner",
+  "seed": 42,
+  "attempt": "001",
+  "protocol_sha256": "e45a9b9a3951a712e2ef0d936ce91fe0905734aa0b0b630dcee579a9980032cc",
+  "ml_config_sha256": "d7f39593c475e5a17bee156396611d2e1e96fe9a32fa6d9aa41bc38f6147a208",
+  "source_commit": "885ab6a380023289076f2012346f93e6b52658e1",
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "final_test_customers": 0,
+  "selected_customers": 12002,
+  "input_features": 91,
+  "feature_order_sha256": "110b61689d75add0b4b0a3643d23125812388411b103f6bd6385d83143569693",
+  "validation_customer_order_sha256": "dbf1c148cc07ccf41b48631ef2e2b9222a3237701090e2c03d955adca34d9072",
+  "validation_customer_order_encoding": "UTF-8; str IDs joined with LF; no trailing LF",
+  "validation_customer_order_numpy_bytes_sha256": "8fdbd69e0761d190a61b0e75604718f32e69b606039b9306d835c34328d3064d",
+  "validation": {
+    "selected": 12002,
+    "selected_treated": 5939,
+    "selected_control": 6063,
+    "uplift_at_30": 0.05465763807296753,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.021418392658233643,
+    "estimated_additional_buyers": 656.0009721517563
+  },
+  "best_validation": {
+    "selected": 12002,
+    "selected_treated": 5939,
+    "selected_control": 6063,
+    "uplift_at_30": 0.05465763807296753,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.021418392658233643,
+    "estimated_additional_buyers": 656.0009721517563
+  },
+  "factual_validation_bce": 0.5441541783187845,
+  "training_bce": "not recomputed; no extra full-training evaluation",
+  "fit_seconds": 15.920429000048898,
+  "head_measurements": {
+    "0": {
+      "seconds": 8.166142700007185,
+      "status": "completed",
+      "memory": {
+        "sample_interval_seconds": 0.2,
+        "samples": 38,
+        "sampled_max_kernel_rss_bytes": 373207040,
+        "minimum_available_system_memory_bytes": 4335017984,
+        "note": "Sampled kernel RSS includes input and sklearn/BLAS; not true instantaneous peak or GPU memory."
+      },
+      "training_customers": 60034
+    },
+    "1": {
+      "seconds": 7.754286300041713,
+      "status": "completed",
+      "memory": {
+        "sample_interval_seconds": 0.2,
+        "samples": 37,
+        "sampled_max_kernel_rss_bytes": 373923840,
+        "minimum_available_system_memory_bytes": 4281036800,
+        "note": "Sampled kernel RSS includes input and sklearn/BLAS; not true instantaneous peak or GPU memory."
+      },
+      "training_customers": 59989
+    }
+  },
+  "memory": {
+    "sampled_max_kernel_rss_bytes": 373923840,
+    "minimum_available_system_memory_bytes": 4281036800,
+    "sample_interval_seconds": 0.2,
+    "note": "Maximum sampled kernel RSS across both head fits, includes data/framework; not GPU/true peak."
+  },
+  "validation_inference_seconds": 1.958667500060983,
+  "actual_classifier_fit_attempts": 2,
+  "convergence_retry_count": 0,
+  "model_artifacts": {
+    "p0": {
+      "path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L31\\attempt_001\\model_p0.joblib",
+      "sha256": "6cdc0873701a04a7c549d9ee04e17f8bc5342c04360afcfaca87953e544d18dc",
+      "parameters": {
+        "categorical_features": null,
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 200,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "n_iter": 200
+    },
+    "p1": {
+      "path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L31\\attempt_001\\model_p1.joblib",
+      "sha256": "fff2c7b93fccf34259de0610715b8b21484dcce69f63a0bcf7421c644c46b172",
+      "parameters": {
+        "categorical_features": null,
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.05,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 200,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "n_iter": 200
+    }
+  },
+  "api_note": "HGB log_loss, exactly200 iterations, early_stopping=False, no categorical features",
+  "python": "3.12.6",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.6.0",
+    "psutil": "7.1.3",
+    "threadpoolctl": "3.7.0",
+    "nbformat": "5.11.1"
+  },
+  "fit_threads": 2,
+  "warm_started": false,
+  "artifacts": {
+    "validation_predictions": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L31\\attempt_001\\validation_predictions.npz",
+    "fit_measurements": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L31\\attempt_001\\fit_measurements.json"
+  },
+  "validity": {
+    "eligible": true,
+    "excluded": false,
+    "reason": "All required technical checks passed; score is not a validity gate."
+  },
+  "fresh_reload_verification": {
+    "status": "passed",
+    "configuration_id": "hgb_L31",
+    "max_abs_prediction_error": 0.0,
+    "predictions_same_customer_order": true,
+    "manual_global_metric_check": "passed",
+    "no_fit_called": true,
+    "prediction_seconds": 1.653304799925536,
+    "factual_validation_bce": 0.5441541783187845,
+    "selected": 12002,
+    "selected_treated": 5939,
+    "selected_control": 6063,
+    "uplift_at_30": 0.05465763807296753,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.021418392658233643,
+    "estimated_additional_buyers": 656.0009721517563,
+    "subprocess_wall_seconds": 5.586687200004235
+  },
+  "reload_max_abs_error": 0.0
+}

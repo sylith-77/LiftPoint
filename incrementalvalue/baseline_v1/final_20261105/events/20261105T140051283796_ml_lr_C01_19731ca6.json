@@ -1,0 +1,18 @@
+{
+  "run_id": "ml_lr_C01",
+  "attempt": "002",
+  "status": "running",
+  "at_utc": "2026-11-05T14:00:51.281797+00:00",
+  "at_kst": "2026-11-05T23:00:51.281797+09:00",
+  "fit_label": "p0 initial",
+  "budget": {
+    "checked_utc": "2026-11-05T14:00:51.281797+00:00",
+    "elapsed_seconds": 2147.281797,
+    "remaining_seconds": 19452.718203,
+    "deadline_utc": "2026-11-05T19:25:04+00:00",
+    "deadline_kst": "2026-11-06T04:25:04+09:00",
+    "allowed": true,
+    "monotonic_same_boot": true
+  },
+  "protocol_sha256": "e45a9b9a3951a712e2ef0d936ce91fe0905734aa0b0b630dcee579a9980032cc"
+}

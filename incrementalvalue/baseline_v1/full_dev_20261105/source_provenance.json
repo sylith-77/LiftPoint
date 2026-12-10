@@ -1,0 +1,91 @@
+{
+  "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6",
+  "note": "GitHub connector can normalize JSON formatting; mismatched JSON snapshots are provenance content copies, not byte-identical artifacts. Code blobs checked byte-exact.",
+  "files": {
+    "source/AGENTS.md": {
+      "remote_blob_sha": "3a3dd2778c9cca228a73cef5102c14f53c173d7b",
+      "local_sha256": "3a6d251eb8f988a3c6b27498709aee1b56270851a948bce4a9b0c028af6a6df9",
+      "exact_blob_match": true
+    },
+    "source/IncrementalValue_report.md": {
+      "remote_blob_sha": "41b05516215f203011d936d4ced6dfc5dde596e8",
+      "local_sha256": "7b45c3aea58c0c0e7ed91314e8bb9e1dc3276bf5bdc42b28d52ad81802b6d738",
+      "exact_blob_match": true
+    },
+    "source/baseline_v1/README.md": {
+      "remote_blob_sha": "a715ab1438164af391359ee10dba664dc33a5d29",
+      "local_sha256": "10565c4c076da55891826713567cbd5b38f8c5c01f64b99ed4991fcbe43871c3",
+      "exact_blob_match": true
+    },
+    "source/baseline_v1/build_inputs.py": {
+      "remote_blob_sha": "01cff1240c6ef86f353626dc7581f2ebb7f3fa6c",
+      "local_sha256": "076a2518781d55bf017b1e1f4886b5c91fd93aab00425d37f652aa67755de12b",
+      "exact_blob_match": true
+    },
+    "source/baseline_v1/check_preprocessing.py": {
+      "remote_blob_sha": "4132815b021dd1d09e83355352999ef807703238",
+      "local_sha256": "2aae9ee362abc556f888257bc22c0604c27d6cd2a2aca994b82a04b906a85993",
+      "exact_blob_match": true
+    },
+    "source/baseline_v1/metrics.py": {
+      "remote_blob_sha": "42a6cef1ee2a138c5322fab777804e170ebb9fa5",
+      "local_sha256": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+      "exact_blob_match": true
+    },
+    "source/baseline_v1/train_smoke.py": {
+      "remote_blob_sha": "98eb66b8bd45c8c713bdcc33c870d884565a5af1",
+      "local_sha256": "e0c61f174718263a04d6499ee822179dcb03a2dbc4a81b9929f59e774a99f655",
+      "exact_blob_match": true
+    },
+    "source/smoke_20261105/RESULTS.md": {
+      "remote_blob_sha": "9f17b5b7ebaac872952f8607b997821064e64110",
+      "local_sha256": "d757dc5735ba604b60aa9e24a92b814d5fb9af75899deb935582b58a37e7354e",
+      "exact_blob_match": true
+    },
+    "source/smoke_20261105/execution_summary.json": {
+      "remote_blob_sha": "d40ffceb09c11494fa2cec83fb2de0416a0041df",
+      "local_sha256": "a7cabbfec7a111b03d0776ba1526668dc1420473b2cda13e1c94491bb1b525e5",
+      "exact_blob_match": false
+    },
+    "source/smoke_20261105/failure_record.json": {
+      "remote_blob_sha": "388866599e47ce2d7c95f665cc01d98a8265a624",
+      "local_sha256": "77e8d9cd0e937d7f814e31aa73768c945ceb119a83edeb41be5be6809f645898",
+      "exact_blob_match": true
+    },
+    "source/smoke_20261105/verification.json": {
+      "remote_blob_sha": "79d605aa870d4bff7d93d0f5edb89d5a4fac752a",
+      "local_sha256": "170ce8d8610ac880a48e82f61e1e84310ad594f02b61851f1dd72ea41dc8c779",
+      "exact_blob_match": false
+    },
+    "source/smoke_20261105/mlp_history.json": {
+      "remote_blob_sha": "4b5b8e61787626adf89048c1766661d1482eddc2",
+      "local_sha256": "5382b892c8b8182b635a20069e2405e897b0a6d6a6b5c4c8c14640cb6aee63fb",
+      "exact_blob_match": false
+    },
+    "source/smoke_20261105/gru_history.json": {
+      "remote_blob_sha": "bf8b68753116fa6797784211d4253b29cdd82a47",
+      "local_sha256": "a10f5f38eca5887d07e2600df7052548a839b55e7a91de47cee186b19147df6c",
+      "exact_blob_match": false
+    },
+    "source/smoke_20261105/source_provenance.json": {
+      "remote_blob_sha": "54f1ef36c54da70360ba5cdda05fca3cf6b0fcdf",
+      "local_sha256": "840f962f443bfd5b5ffe9baf0f5f0265ad73c3b6fbbb4fb2dfe93e2e3ed6d1e7",
+      "exact_blob_match": true
+    },
+    "source/smoke_20261105/run_stage.py": {
+      "remote_blob_sha": "5a77e713ec37cb918cf48ced720b7d53de14a02d",
+      "local_sha256": "e0c5916da0a78bcf87d174bb039a3e3c135167198809dc792877cebbce71d64d",
+      "exact_blob_match": true
+    },
+    "source/smoke_20261105/verify_results.py": {
+      "remote_blob_sha": "bf111fd7f6000994083e1a75332a210b9afc5ebf",
+      "local_sha256": "d7b10d77ff5a8f741e8cf000bff2b776cf9d06145ffe3c8a04cf0adedbcc86f3",
+      "exact_blob_match": true
+    },
+    "source/smoke_20261105/summarize.py": {
+      "remote_blob_sha": "4d5bebd5e4ead937408c3772468cd5db91604457",
+      "local_sha256": "c961409ac175c61df12a32d50f47bcd784258ebfd3cbfc78c7c29236f2ae02c3",
+      "exact_blob_match": true
+    }
+  }
+}

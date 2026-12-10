@@ -1,0 +1,11 @@
+{
+  "read_commit": "ffce1f3f650f4384f785c8b89570408c34a9e802",
+  "report_blob": "549148a4e77f4379bb0bff6f1bcb5adfe01fa98b",
+  "read_sections": "1-34",
+  "local_baseline_root": "C:/Users/human-09/Documents/ChatGPT/DL/.local/restart_v1_seed42_20261105",
+  "full_input_root": "C:/Users/human-09/Documents/ChatGPT/DL/.local/restart_v1_full_20261105",
+  "baseline_reuse_check": "baseline_reuse_check.json",
+  "scope": "first factorial tuning only; reused two baselines; exactly six new full-development fits; no cost-only fit, additional seeds, ML, second tuning, or final test",
+  "task_start_utc": "2026-11-05T11:31:16+00:00",
+  "source_commit_meaning": "decision/report revision read before execution; notebook and support byte hashes identify newly authored local code; publication commit recorded separately"
+}

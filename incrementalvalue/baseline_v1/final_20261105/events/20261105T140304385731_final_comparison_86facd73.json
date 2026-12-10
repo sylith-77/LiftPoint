@@ -1,0 +1,10 @@
+{
+  "run_id": "final_comparison",
+  "attempt": "001",
+  "status": "frozen",
+  "at_utc": "2026-11-05T14:03:04.383746+00:00",
+  "at_kst": "2026-11-05T23:03:04.383746+09:00",
+  "freeze_sha256": "7a1c42fb57861db97829ae088e375268d852bfc5e69a51bee5df66bd814b897f",
+  "dl": "mlp_baseline",
+  "ml": "lr_C01"
+}

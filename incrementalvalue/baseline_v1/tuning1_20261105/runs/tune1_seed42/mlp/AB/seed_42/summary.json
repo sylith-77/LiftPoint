@@ -1,0 +1,100 @@
+{
+  "purpose": "first factorial tuning, single seed42; six new fits only",
+  "model": "mlp",
+  "variant": "AB",
+  "encoder_units": 32,
+  "shared_dropout": 0.2,
+  "mode": "tuning1",
+  "protocol_sha256": "b6813682e15b5f9f74ce68f0c382a557ff4c059d64d0609f1d84967229b5093e",
+  "experiment_id": "tune1_seed42",
+  "source_commit": "ffce1f3f650f4384f785c8b89570408c34a9e802",
+  "seed": 42,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "patience": 5,
+  "min_delta": 0.0,
+  "learning_rate": 0.001,
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "final_test_customers": 0,
+  "initial_weights_sha256": "74935a7a7a70ed0c6e4de9ea52f31cc3f5fda808a4a8f307c799c4a53dd078f4",
+  "initial_optimizer_iterations": 0,
+  "warm_started": false,
+  "epochs_run": 16,
+  "best_epoch": 11,
+  "stop_epoch": 16,
+  "stop_reason": "patience",
+  "fit_seconds": 90.93640959996264,
+  "memory": {
+    "sample_interval_seconds": 0.2,
+    "samples": 419,
+    "sampled_max_kernel_rss_bytes": 539602944,
+    "minimum_available_system_memory_bytes": 4231475200,
+    "note": "Sampled RSS includes mmap resident pages, data/framework/kernel. Not guaranteed instantaneous peak. GPU memory not measured."
+  },
+  "parameters": 5090,
+  "versions": {
+    "tensorflow": "2.20.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "psutil": "7.1.3",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "python": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+  "devices": [
+    "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+  ],
+  "cpu_threads": {
+    "intra": 2,
+    "inter": 1
+  },
+  "padding_error_before": null,
+  "padding_error_after": null,
+  "padding_error_reloaded": null,
+  "factual_branch_checks": [
+    {
+      "condition": 0,
+      "observed_gradient_nonzero": true,
+      "opposite_direct_gradient_zero": true
+    },
+    {
+      "condition": 1,
+      "observed_gradient_nonzero": true,
+      "opposite_direct_gradient_zero": true
+    }
+  ],
+  "reload_max_abs_error": 0.0,
+  "best_validation": {
+    "epoch": 11,
+    "loss": 0.537769615650177,
+    "val_loss": 0.5440775752067566,
+    "manual_val_bce": 0.5440779719023331,
+    "selected": 12002,
+    "selected_treated": 5895,
+    "selected_control": 6107,
+    "uplift_at_30": 0.061788588762283325,
+    "whole_population_uplift": 0.03323924541473389,
+    "selection_gain": 0.02854934334754944,
+    "estimated_additional_buyers": 741.5866423249245,
+    "epoch_wall_seconds": 5.3868843000382185,
+    "kernel_rss_bytes": 537985024,
+    "system_available_bytes": 4443299840
+  },
+  "batch_loading": "mmap + PyDataset: workers=2, queue=2, fixed-order validation, shuffled training indices per seed+epoch",
+  "measurement_notes": [
+    "Each notebook uses a fresh kernel; model cost and observation separately initialized.",
+    "Epoch wall includes training, built-in validation, full custom prediction, checkpoint and early-stop callbacks; history JSON writing adds small uncounted overhead.",
+    "fit seconds includes fit initialization and callbacks. RSS sampling includes mmap pages and framework. Not true peak or GPU memory. No tracemalloc."
+  ],
+  "artifacts": {
+    "best.keras": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_tune1_20261105\\runs\\tune1_seed42\\mlp\\AB\\seed_42\\best.keras",
+    "history.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_tune1_20261105\\runs\\tune1_seed42\\mlp\\AB\\seed_42\\history.json",
+    "learning_curves.png": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_tune1_20261105\\runs\\tune1_seed42\\mlp\\AB\\seed_42\\learning_curves.png",
+    "validation_predictions.npz": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_tune1_20261105\\runs\\tune1_seed42\\mlp\\AB\\seed_42\\validation_predictions.npz",
+    "fit_measurements.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_tune1_20261105\\runs\\tune1_seed42\\mlp\\AB\\seed_42\\fit_measurements.json"
+  }
+}

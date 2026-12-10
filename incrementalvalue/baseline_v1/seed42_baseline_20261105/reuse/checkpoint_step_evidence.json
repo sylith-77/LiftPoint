@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "new_optimizer_updates": 0,
+  "checks": [
+    {
+      "model": "mlp",
+      "stored_optimizer_iterations": 5628,
+      "batches_per_epoch": 1876,
+      "checkpoint_epoch": 3,
+      "model_sha256": "3d9fe08170410fa6588962738a351c0cc472e71d61880d53a67e391ea8f8d22e",
+      "status": "passed"
+    },
+    {
+      "model": "gru",
+      "stored_optimizer_iterations": 9380,
+      "batches_per_epoch": 1876,
+      "checkpoint_epoch": 5,
+      "model_sha256": "df7ede6f26b4512f604308a275df0dfc593d6bffa9fbb49386b5e357cbc2afbf",
+      "status": "passed"
+    }
+  ]
+}

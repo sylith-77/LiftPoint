@@ -1,0 +1,67 @@
+{
+  "config": {
+    "status": "authorized_seed42_baseline_only",
+    "experiment_id": "baseline7_seed42_p5",
+    "source_commit": "ffce1f3f650f4384f785c8b89570408c34a9e802",
+    "inputs": "../restart_v1_full_20261105/inputs",
+    "previous_run": "../restart_v1_full_20261105",
+    "seeds": [
+      42
+    ],
+    "models": [
+      "mlp",
+      "simplernn",
+      "lstm",
+      "gru",
+      "bilstm",
+      "cnn1d",
+      "tcn"
+    ],
+    "patience": 5,
+    "max_epochs": 50,
+    "cost_epochs": 2,
+    "batch_size": 64,
+    "min_delta": 0.0,
+    "learning_rate": 0.001,
+    "intra_threads": 2,
+    "inter_threads": 1,
+    "recurrent_units": 32,
+    "mlp_units": 64,
+    "static_units": 16,
+    "shared_units": 32,
+    "branch_units": 16,
+    "conv_filters": 32,
+    "conv_kernel": 3,
+    "cnn_layers": 2,
+    "tcn_dilations": [
+      1,
+      2,
+      4
+    ],
+    "tcn_convs_per_block": 2,
+    "normalization": "none",
+    "checkpoint_metric": "overall_uplift_at_30",
+    "selected_validation_customers": 12002
+  },
+  "support_sha256": {
+    "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+    "model_objects.py": "4bfbda32559bb0b2287fe67810e3735d965305e73dfeb32e65230051d44a5001",
+    "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+    "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+  },
+  "notebook_code_sha256": {
+    "10_train_mlp.ipynb": "69213f994c185a7b147b99fced09124b43ffa95b6719e5cf8ea5de46b2430322",
+    "11_train_simplernn.ipynb": "12f875fbb0fd51923b6386fd011fdea22daedfd04f5b0ade686cfabe00ffb9be",
+    "12_train_lstm.ipynb": "9f618dd451e89f1bb05723bd2a6f7dbdd34aebdaa3afa934fce0f3f139dfa1dc",
+    "13_train_gru.ipynb": "362ddf387a3e00501a0b1de6dc9aca0d963eb745cd1398007bfd362129d1b2b6",
+    "14_train_bilstm.ipynb": "68151a64d62d45d27aa41d75b14c768c3cd4339798a21f7bc56a2249b3436b4b",
+    "15_train_cnn1d.ipynb": "5b290819af48c35f18446bd4012ad1e6062a699e1f51c4a3804cc8fdd72928b4",
+    "16_train_tcn.ipynb": "be92436e994a90f8288a7febd8892f873ba712ae44438bfbf27c32e56a443227"
+  },
+  "input_sha256": {
+    "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+    "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+    "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+  },
+  "sha256": "7a956749235b9ae65a0c2fa3d6db955a5599c744035af427590fda3db7e845f4"
+}

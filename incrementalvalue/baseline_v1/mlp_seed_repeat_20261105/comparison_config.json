@@ -1,0 +1,39 @@
+{
+  "status": "authorized_mlp_additional_seed_repeat_only",
+  "experiment_id": "mlp_seed_repeat",
+  "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+  "inputs": "../restart_v1_full_20261105/inputs",
+  "previous_run": "../restart_v1_full_20261105",
+  "first_tuning_run": "../restart_v1_tune1_20261105",
+  "baseline_run": "../restart_v1_seed42_20261105",
+  "seeds": [
+    2026,
+    3407
+  ],
+  "exploratory_seed": 42,
+  "models": [
+    "mlp"
+  ],
+  "variants": {
+    "baseline": {
+      "shared_dropout": 0.0
+    },
+    "B": {
+      "shared_dropout": 0.2
+    }
+  },
+  "mlp_units": 64,
+  "shared_units": 32,
+  "branch_units": 16,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "patience": 5,
+  "min_delta": 0.0,
+  "learning_rate": 0.001,
+  "intra_threads": 2,
+  "inter_threads": 1,
+  "selected_validation_customers": 12002,
+  "task_start_utc": "2026-11-05T12:39:59+00:00",
+  "is_second_tuning": false,
+  "valid_runs_required": 4
+}

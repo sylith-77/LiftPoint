@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "model": "gru",
+  "max_abs_prediction_error": 0.0,
+  "manual_metric_check": "passed",
+  "padding_error": 0.0,
+  "selected_treated_buyers": 3428,
+  "selected_control_buyers": 3148,
+  "selected": 12002,
+  "selected_treated": 5893,
+  "selected_control": 6109,
+  "uplift_at_30": 0.06640183925628662,
+  "whole_population_uplift": 0.03323924541473389,
+  "selection_gain": 0.033162593841552734,
+  "estimated_additional_buyers": 796.954874753952
+}

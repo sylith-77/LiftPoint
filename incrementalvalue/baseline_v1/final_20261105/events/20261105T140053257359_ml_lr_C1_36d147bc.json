@@ -1,0 +1,9 @@
+{
+  "run_id": "ml_lr_C1",
+  "attempt": "002",
+  "status": "running",
+  "at_utc": "2026-11-05T14:00:53.255360+00:00",
+  "at_kst": "2026-11-05T23:00:53.255360+09:00",
+  "condition": 1,
+  "phase": "ML initial fit"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "condition": 0,
+    "fit_label": "initial",
+    "max_iter": 200,
+    "status": "completed",
+    "seconds": 8.08353740000166,
+    "warnings": []
+  },
+  {
+    "condition": 1,
+    "fit_label": "initial",
+    "max_iter": 200,
+    "status": "completed",
+    "seconds": 7.675521099939942,
+    "warnings": []
+  }
+]

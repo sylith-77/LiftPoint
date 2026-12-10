@@ -1,0 +1,172 @@
+{
+  "status": "passed",
+  "scope": "seven models, seed42 only; completed result audit without fitting or prediction",
+  "source_commit": "ffce1f3f650f4384f785c8b89570408c34a9e802",
+  "protocol_sha256": "7a956749235b9ae65a0c2fa3d6db955a5599c744035af427590fda3db7e845f4",
+  "seed": 42,
+  "patience": 5,
+  "max_epochs": 50,
+  "batch_size": 64,
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "final_test_customers": 0,
+  "additional_seeds_run": [],
+  "tuning_run": false,
+  "ml_comparison_run": false,
+  "result_json_sha256": "1e16fcee75dabee42e5882c0e6dab53119a7590f941b1ea3708f4f325db4d616",
+  "input_sha256": {
+    "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+    "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65",
+    "sequence.npy": "78ee6f4616decb275876642071a053c1d0edf76a8ec009d19f22e3fbcc292015"
+  },
+  "checks": {
+    "fixed_settings_and_complete_scorecard": "passed",
+    "protocol_and_input_identity": "passed",
+    "five_new_models_and_actual_14_cells": "passed",
+    "two_reused_models_and_recoverable_checkpoint": "passed",
+    "notebook_format_syntax_and_execution_state": "passed",
+    "no_actual_customer_ids_customer_tables_or_large_array_text_outputs": "passed"
+  },
+  "five_new_model_executions": [
+    {
+      "model": "simplernn",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\notebooks\\11_train_simplernn.ipynb",
+      "actual_executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\executed\\11_train_simplernn.attempt_001.ipynb",
+      "source_sha256": "480c6a4bf443660a760d0c4838d989914e3177baf1638f0166d9be9af166daca",
+      "executed_code_cells": 14,
+      "stop_epoch": 11,
+      "best_epoch": 6,
+      "max_epochs_reached": false,
+      "reload_max_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "model": "lstm",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\notebooks\\12_train_lstm.ipynb",
+      "actual_executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\executed\\12_train_lstm.attempt_001.ipynb",
+      "source_sha256": "fed748c31762f843d62aa5d55676061253c1d010218dcf972a919b11a9e940e5",
+      "executed_code_cells": 14,
+      "stop_epoch": 10,
+      "best_epoch": 5,
+      "max_epochs_reached": false,
+      "reload_max_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "model": "bilstm",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\notebooks\\14_train_bilstm.ipynb",
+      "actual_executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\executed\\14_train_bilstm.attempt_001.ipynb",
+      "source_sha256": "8fbc9ab5655a999ca8a9bf3bf9411888268837d7b00d9de6efef56e60ccd46c6",
+      "executed_code_cells": 14,
+      "stop_epoch": 11,
+      "best_epoch": 6,
+      "max_epochs_reached": false,
+      "reload_max_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "model": "cnn1d",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\notebooks\\15_train_cnn1d.ipynb",
+      "actual_executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\executed\\15_train_cnn1d.attempt_001.ipynb",
+      "source_sha256": "10747465b312d4762562a44a841efd30fcebe468b60fb84e315ba6df32c091df",
+      "executed_code_cells": 14,
+      "stop_epoch": 10,
+      "best_epoch": 5,
+      "max_epochs_reached": false,
+      "reload_max_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "model": "tcn",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\notebooks\\16_train_tcn.ipynb",
+      "actual_executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_seed42_20261105\\executed\\16_train_tcn.attempt_001.ipynb",
+      "source_sha256": "0371618022b861baa340f125193a44b228c8affa20197369e843f1765131170d",
+      "executed_code_cells": 14,
+      "stop_epoch": 11,
+      "best_epoch": 6,
+      "max_epochs_reached": false,
+      "reload_max_error": 0.0,
+      "status": "passed"
+    }
+  ],
+  "two_reuse_audits": [
+    {
+      "model": "mlp",
+      "method": "audited p5 first-stop replay of original p10; no new fit",
+      "p5_stop_epoch": 8,
+      "stored_best_epoch": 3,
+      "stored_optimizer_steps": 5628,
+      "status": "passed"
+    },
+    {
+      "model": "gru",
+      "method": "audited p5 first-stop replay of original p10; no new fit",
+      "p5_stop_epoch": 10,
+      "stored_best_epoch": 5,
+      "stored_optimizer_steps": 9380,
+      "status": "passed"
+    }
+  ],
+  "executed_notebooks_checked": [
+    {
+      "name": "00_model_readiness.attempt_001.ipynb",
+      "code_cells": 12,
+      "status": "passed"
+    },
+    {
+      "name": "11_train_simplernn.attempt_001.ipynb",
+      "code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "12_train_lstm.attempt_001.ipynb",
+      "code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "14_train_bilstm.attempt_001.ipynb",
+      "code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "15_train_cnn1d.attempt_001.ipynb",
+      "code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "16_train_tcn.attempt_001.ipynb",
+      "code_cells": 14,
+      "status": "passed"
+    },
+    {
+      "name": "80_reuse_mlp_gru_audit.attempt_001.ipynb",
+      "code_cells": 8,
+      "status": "passed"
+    },
+    {
+      "name": "81_checkpoint_epoch_evidence.attempt_001.ipynb",
+      "code_cells": 1,
+      "status": "passed"
+    },
+    {
+      "name": "90_results.attempt_001.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "name": "90_results.attempt_002.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    }
+  ],
+  "text_outputs_checked": 328,
+  "total_text_output_bytes": 380177,
+  "models_at_max_epochs": [],
+  "privacy_notes": [
+    "Actual customer IDs used only as an in-memory equality set; no IDs are emitted.",
+    "PNG learning curves are allowed; textual ndarray/customer table dumps are rejected.",
+    "Currently running 95 execution is validated by its runner completion log after this cell."
+  ],
+  "new_fits_in_this_audit": 0,
+  "new_predictions_in_this_audit": 0
+}

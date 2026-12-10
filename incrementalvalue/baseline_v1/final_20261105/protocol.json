@@ -1,0 +1,152 @@
+{
+  "experiment_id": "finalist_ml_test_20261105",
+  "scope": "DL 결선·제한 ML 비교·고정 대표 최종 테스트",
+  "status": "preparing",
+  "task_start_kst": "2026-11-05T22:25:04+09:00",
+  "task_start_utc": "2026-11-05T13:25:04+00:00",
+  "new_training_deadline_kst": "2026-11-06T04:25:04+09:00",
+  "new_training_deadline_utc": "2026-11-05T19:25:04+00:00",
+  "training_budget_seconds": 21600,
+  "budget_rule": "Before every DL/ML fit and all retries, compare UTC wall clock to common persisted deadline; no start on/after deadline. Running normal fits finish normally. Evaluation/report/handoff continue.",
+  "source_commit": "885ab6a380023289076f2012346f93e6b52658e1",
+  "inputs": "../restart_v1_full_20261105/inputs",
+  "split": "../incrementalvalue_inputs/project_inputs/customer_split.csv",
+  "train_customers": 120023,
+  "validation_customers": 40008,
+  "test_customers": 40008,
+  "selected_count": 12002,
+  "dl_new_runs": [
+    {
+      "configuration": "gru_A",
+      "model": "gru",
+      "encoder_units": 16,
+      "shared_dropout": 0,
+      "seed": 2026
+    },
+    {
+      "configuration": "gru_A",
+      "model": "gru",
+      "encoder_units": 16,
+      "shared_dropout": 0,
+      "seed": 3407
+    },
+    {
+      "configuration": "simple_rnn",
+      "model": "simple_rnn",
+      "seed": 2026
+    },
+    {
+      "configuration": "simple_rnn",
+      "model": "simple_rnn",
+      "seed": 3407
+    }
+  ],
+  "dl_reuse": "GRU A and SimpleRNN seed42; MLP baseline and B all42/2026/3407; audit original metadata/checkpoint/history/predictions, no new fit",
+  "dl": {
+    "adam_learning_rate": 0.001,
+    "batch_size": 64,
+    "max_epochs": 50,
+    "patience": 5,
+    "min_delta": 0,
+    "loss": "observed-treatment BCE only",
+    "save": "strict full-validation Uplift@30% improvement; earliest tie",
+    "fresh_initialization": true
+  },
+  "dl_selection": [
+    "largest unrounded 3-seed mean selection_gain",
+    "smaller sample std ddof1",
+    "fewer parameters",
+    "configuration ID lexicographic"
+  ],
+  "dl_final_seed": 42,
+  "dl_ensemble": false,
+  "dl_refit_train_plus_validation": false,
+  "ml": {
+    "input": "existing static91 identical order",
+    "learner": "T-learner; factual groups separately",
+    "random_state": 42,
+    "settings": [
+      {
+        "id": "lr_C1",
+        "family": "LogisticRegression",
+        "C": 1
+      },
+      {
+        "id": "lr_C01",
+        "family": "LogisticRegression",
+        "C": 0.1
+      },
+      {
+        "id": "hgb_L15",
+        "family": "HistGradientBoostingClassifier",
+        "max_leaf_nodes": 15
+      },
+      {
+        "id": "hgb_L31",
+        "family": "HistGradientBoostingClassifier",
+        "max_leaf_nodes": 31
+      }
+    ],
+    "lr": {
+      "solver": "lbfgs",
+      "regularization": "L2 equivalent installed API",
+      "max_iter": 1000,
+      "tol": 0.0001,
+      "class_weight": null,
+      "convergence_warning_retry_max_iter": 3000,
+      "convergence_retry_limit": 1
+    },
+    "hgb": {
+      "loss": "log_loss",
+      "learning_rate": 0.05,
+      "max_iter": 200,
+      "min_samples_leaf": 50,
+      "l2_regularization": 1,
+      "max_features": 1,
+      "categorical_features": null,
+      "early_stopping": false,
+      "random_state": 42,
+      "class_weight": null
+    },
+    "selection": "largest validation selection_gain; exact tie original family/setting order"
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20261105,
+    "confidence": 0.95,
+    "interval": "percentile",
+    "unit": "customer paired resampling with replacement",
+    "same_resample_for_both_policies": true,
+    "reselect_top30_in_each_sample": true,
+    "tie_rule": "original customer SHA ordering; duplicate occurrences allowed; no synthetic IDs",
+    "primary_contrast": "DL selection_gain minus ML selection_gain"
+  },
+  "evaluation": {
+    "score": "p1-p0",
+    "fraction": 0.3,
+    "k_rule": "floor(0.3*N)",
+    "tie_rule": "SHA256(IncrementalValue-tie-v1:+client_id), then client_id",
+    "selected_effect": "mean(target|selected,treatment1)-mean(target|selected,treatment0)",
+    "whole_effect": "mean(target|whole,treatment1)-mean(target|whole,treatment0)",
+    "selection_gain": "selected_effect-whole_effect",
+    "bce": "factual branch only"
+  },
+  "validity": "Every technically valid normal completion remains eligible irrespective of score; only documented technical-check failure permits exclusion",
+  "max_parallel_training": 2,
+  "cpu_threads": {
+    "intra": 2,
+    "inter": 1
+  },
+  "technical_retries_after_first": 2,
+  "test_gate": "Both valid DL and ML representative required; freeze_manifest persisted with bootstrap seed/CI/primary contrast, exact model+preprocessing+feature+split hashes; only then transform held-out labeled test using unchanged train-fitted preprocessing; integrity failure blocks final comparison",
+  "excluded": [
+    "PPT",
+    "extra models",
+    "extra tuning",
+    "extra seeds",
+    "train+validation refit",
+    "preprocessing refit on validation/test",
+    "performance-based reroll"
+  ],
+  "remote_publication": "after local completion, text/SVG grouped one tree/commit/ref where possible; no customer rows/input arrays/model binaries/customer predictions"
+}

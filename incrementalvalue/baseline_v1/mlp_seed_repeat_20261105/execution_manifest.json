@@ -1,0 +1,1056 @@
+{
+  "status": "passed",
+  "scope": "MLP additional seed repeat check, not second tuning",
+  "actual_training_attempts": 4,
+  "valid_new_training_completions": 4,
+  "failed_training_attempts": 0,
+  "metadata_audit_failed_attempts": 2,
+  "exploratory_seed42_reused_results": 2,
+  "records": [
+    {
+      "status": "failed",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\00_seed42_reuse_check.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\00_seed42_reuse_check.attempt_001.ipynb",
+      "source_sha256": "6bfd901f2d1c74541f4c1b97c0ddf94f13e62caef443ed132929f179d52b0293",
+      "source_sha256_at_end": "6bfd901f2d1c74541f4c1b97c0ddf94f13e62caef443ed132929f179d52b0293",
+      "support_sha256_at_start": {
+        "execute_notebook.py": "a48d20a6842762aa777218fce120da98a347872f3e5336e1640d7d6f909bf9b1",
+        "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+        "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+        "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+        "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+      },
+      "command": [
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py",
+        "00_seed42_reuse_check.ipynb",
+        "--attempt",
+        "001"
+      ],
+      "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py 00_seed42_reuse_check.ipynb --attempt 001",
+      "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "wall_seconds": 5.245115600060672,
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbclient": "0.11.0",
+        "nbformat": "5.11.1",
+        "ipykernel": "7.4.0"
+      },
+      "sampled_max_runner_and_kernel_tree_rss_bytes": 169422848,
+      "minimum_available_system_memory_bytes": 4323270656,
+      "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+      "cells": [
+        {
+          "index": 1,
+          "id": "09a79e94",
+          "execution_count": 1,
+          "seconds": 0.5410530000226572,
+          "error": false
+        },
+        {
+          "index": 3,
+          "id": "98d57524",
+          "execution_count": 2,
+          "seconds": 1.489258800051175,
+          "error": false
+        },
+        {
+          "index": 5,
+          "id": "d9511bd9",
+          "execution_count": 3,
+          "seconds": 0.29709280002862215,
+          "error": true
+        }
+      ],
+      "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+      "failure_summary": "Existing audit JSON schema reference KeyError; fixed before any fit/inference; audit attempt002 passed.",
+      "local_full_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\00_seed42_reuse_check_attempt_001_execution.json",
+      "log_sha256": "8767e5c4d58a7dab38194a58e33630a27946fb76f6e7dcb87be32f851c217f4a",
+      "is_training_notebook": false
+    },
+    {
+      "status": "passed",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\00_seed42_reuse_check.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\00_seed42_reuse_check.attempt_002.ipynb",
+      "source_sha256": "1d7e03f8ecb059b7483b321d8214f5e7b6bf84ed806db54f357296e805560ffc",
+      "source_sha256_at_end": "1d7e03f8ecb059b7483b321d8214f5e7b6bf84ed806db54f357296e805560ffc",
+      "support_sha256_at_start": {
+        "execute_notebook.py": "a48d20a6842762aa777218fce120da98a347872f3e5336e1640d7d6f909bf9b1",
+        "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+        "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+        "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+        "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+      },
+      "command": [
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py",
+        "00_seed42_reuse_check.ipynb",
+        "--attempt",
+        "002"
+      ],
+      "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py 00_seed42_reuse_check.ipynb --attempt 002",
+      "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "wall_seconds": 4.385044800001197,
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbclient": "0.11.0",
+        "nbformat": "5.11.1",
+        "ipykernel": "7.4.0"
+      },
+      "sampled_max_runner_and_kernel_tree_rss_bytes": 179232768,
+      "minimum_available_system_memory_bytes": 4203204608,
+      "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+      "cells": [
+        {
+          "index": 1,
+          "id": "09a79e94",
+          "execution_count": 1,
+          "seconds": 0.26618309994228184,
+          "error": false
+        },
+        {
+          "index": 3,
+          "id": "98d57524",
+          "execution_count": 2,
+          "seconds": 1.1283127999631688,
+          "error": false
+        },
+        {
+          "index": 5,
+          "id": "d9511bd9",
+          "execution_count": 3,
+          "seconds": 0.039860600023530424,
+          "error": false
+        },
+        {
+          "index": 7,
+          "id": "5f647778",
+          "execution_count": 4,
+          "seconds": 0.03874119999818504,
+          "error": false
+        },
+        {
+          "index": 9,
+          "id": "9e66aa15",
+          "execution_count": 5,
+          "seconds": 0.544306299998425,
+          "error": false
+        },
+        {
+          "index": 11,
+          "id": "c323529b",
+          "execution_count": 6,
+          "seconds": 0.017117900075390935,
+          "error": false
+        }
+      ],
+      "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+      "failure_summary": null,
+      "local_full_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\00_seed42_reuse_check_attempt_002_execution.json",
+      "log_sha256": "80222e34ae96e150b3351b3ae9b050727c1d6e0ebf0b2413b69a8f6ddbd59f03",
+      "is_training_notebook": false
+    },
+    {
+      "status": "passed",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\10_train_mlp_baseline_2026.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\10_train_mlp_baseline_2026.attempt_001.ipynb",
+      "source_sha256": "fb51548c147f0f0b82a5b26ae6cbfedf7aaa5f424d77f1c0df5e02a66c9a2378",
+      "source_sha256_at_end": "fb51548c147f0f0b82a5b26ae6cbfedf7aaa5f424d77f1c0df5e02a66c9a2378",
+      "support_sha256_at_start": {
+        "execute_notebook.py": "a48d20a6842762aa777218fce120da98a347872f3e5336e1640d7d6f909bf9b1",
+        "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+        "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+        "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+        "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+      },
+      "command": [
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py",
+        "10_train_mlp_baseline_2026.ipynb",
+        "--attempt",
+        "001"
+      ],
+      "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py 10_train_mlp_baseline_2026.ipynb --attempt 001",
+      "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "wall_seconds": 309.30686089990195,
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbclient": "0.11.0",
+        "nbformat": "5.11.1",
+        "ipykernel": "7.4.0"
+      },
+      "sampled_max_runner_and_kernel_tree_rss_bytes": 1058193408,
+      "minimum_available_system_memory_bytes": 439242752,
+      "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+      "cells": [
+        {
+          "index": 2,
+          "id": "dec37b86",
+          "execution_count": 1,
+          "seconds": 0.5814209000673145,
+          "error": false
+        },
+        {
+          "index": 4,
+          "id": "564a9d96",
+          "execution_count": 2,
+          "seconds": 0.5911997999064624,
+          "error": false
+        },
+        {
+          "index": 6,
+          "id": "5970412e",
+          "execution_count": 3,
+          "seconds": 13.038917300058529,
+          "error": false
+        },
+        {
+          "index": 8,
+          "id": "6709711f",
+          "execution_count": 4,
+          "seconds": 0.011149400030262768,
+          "error": false
+        },
+        {
+          "index": 10,
+          "id": "f2720ab8",
+          "execution_count": 5,
+          "seconds": 1.9265079000033438,
+          "error": false
+        },
+        {
+          "index": 12,
+          "id": "3622dc6a",
+          "execution_count": 6,
+          "seconds": 0.03373510006349534,
+          "error": false
+        },
+        {
+          "index": 14,
+          "id": "648261f7",
+          "execution_count": 7,
+          "seconds": 0.3531158999539912,
+          "error": false
+        },
+        {
+          "index": 16,
+          "id": "92df794c",
+          "execution_count": 8,
+          "seconds": 0.1290632999734953,
+          "error": false
+        },
+        {
+          "index": 18,
+          "id": "1d505006",
+          "execution_count": 9,
+          "seconds": 0.026833699899725616,
+          "error": false
+        },
+        {
+          "index": 20,
+          "id": "a08ccbc3",
+          "execution_count": 10,
+          "seconds": 123.59419289999641,
+          "error": false
+        },
+        {
+          "index": 22,
+          "id": "7d059691",
+          "execution_count": 11,
+          "seconds": 0.8921290000434965,
+          "error": false
+        },
+        {
+          "index": 24,
+          "id": "f0a25382",
+          "execution_count": 12,
+          "seconds": 1.5204939000541344,
+          "error": false
+        },
+        {
+          "index": 26,
+          "id": "b79f2ffc",
+          "execution_count": 13,
+          "seconds": 0.033627500059083104,
+          "error": false
+        },
+        {
+          "index": 28,
+          "id": "dba041d9",
+          "execution_count": 14,
+          "seconds": 162.71590550011024,
+          "error": false
+        }
+      ],
+      "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+      "failure_summary": null,
+      "local_full_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\10_train_mlp_baseline_2026_attempt_001_execution.json",
+      "log_sha256": "c9f8e94e150b417c4a3b8d60b4817d67276454af9493c49322fc9c06fbcea44a",
+      "is_training_notebook": true
+    },
+    {
+      "status": "passed",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\11_train_mlp_B_2026.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\11_train_mlp_B_2026.attempt_001.ipynb",
+      "source_sha256": "9776e7a5a57a8018636e34a650eeff4e32cf0d1581f3c8cb3969492baf09b6e5",
+      "source_sha256_at_end": "9776e7a5a57a8018636e34a650eeff4e32cf0d1581f3c8cb3969492baf09b6e5",
+      "support_sha256_at_start": {
+        "execute_notebook.py": "a48d20a6842762aa777218fce120da98a347872f3e5336e1640d7d6f909bf9b1",
+        "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+        "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+        "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+        "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+      },
+      "command": [
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py",
+        "11_train_mlp_B_2026.ipynb",
+        "--attempt",
+        "001"
+      ],
+      "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py 11_train_mlp_B_2026.ipynb --attempt 001",
+      "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "wall_seconds": 326.242575100041,
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbclient": "0.11.0",
+        "nbformat": "5.11.1",
+        "ipykernel": "7.4.0"
+      },
+      "sampled_max_runner_and_kernel_tree_rss_bytes": 1059840000,
+      "minimum_available_system_memory_bytes": 439177216,
+      "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+      "cells": [
+        {
+          "index": 2,
+          "id": "dec37b86",
+          "execution_count": 1,
+          "seconds": 0.7963754000375047,
+          "error": false
+        },
+        {
+          "index": 4,
+          "id": "564a9d96",
+          "execution_count": 2,
+          "seconds": 0.6838469000067562,
+          "error": false
+        },
+        {
+          "index": 6,
+          "id": "5970412e",
+          "execution_count": 3,
+          "seconds": 9.086582799907774,
+          "error": false
+        },
+        {
+          "index": 8,
+          "id": "6709711f",
+          "execution_count": 4,
+          "seconds": 0.012248300015926361,
+          "error": false
+        },
+        {
+          "index": 10,
+          "id": "f2720ab8",
+          "execution_count": 5,
+          "seconds": 3.0773168000159785,
+          "error": false
+        },
+        {
+          "index": 12,
+          "id": "3622dc6a",
+          "execution_count": 6,
+          "seconds": 0.03145300003234297,
+          "error": false
+        },
+        {
+          "index": 14,
+          "id": "648261f7",
+          "execution_count": 7,
+          "seconds": 0.6050929999910295,
+          "error": false
+        },
+        {
+          "index": 16,
+          "id": "92df794c",
+          "execution_count": 8,
+          "seconds": 0.19011219998355955,
+          "error": false
+        },
+        {
+          "index": 18,
+          "id": "1d505006",
+          "execution_count": 9,
+          "seconds": 0.027958999969996512,
+          "error": false
+        },
+        {
+          "index": 20,
+          "id": "a08ccbc3",
+          "execution_count": 10,
+          "seconds": 139.1606442000484,
+          "error": false
+        },
+        {
+          "index": 22,
+          "id": "7d059691",
+          "execution_count": 11,
+          "seconds": 0.904774299939163,
+          "error": false
+        },
+        {
+          "index": 24,
+          "id": "f0a25382",
+          "execution_count": 12,
+          "seconds": 1.7538682000013068,
+          "error": false
+        },
+        {
+          "index": 26,
+          "id": "b79f2ffc",
+          "execution_count": 13,
+          "seconds": 0.04088500002399087,
+          "error": false
+        },
+        {
+          "index": 28,
+          "id": "dba041d9",
+          "execution_count": 14,
+          "seconds": 166.54821849998552,
+          "error": false
+        }
+      ],
+      "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+      "failure_summary": null,
+      "local_full_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\11_train_mlp_B_2026_attempt_001_execution.json",
+      "log_sha256": "21fdd3cc27833cf512770bae83ec8d432cceab0bf55d2355384dcf97744b8a2d",
+      "is_training_notebook": true
+    },
+    {
+      "status": "passed",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\12_train_mlp_baseline_3407.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\12_train_mlp_baseline_3407.attempt_001.ipynb",
+      "source_sha256": "51608a2655db6c14fa8d267a8ce8a0ee7047595af2e96ffc5916abdb6f197b1a",
+      "source_sha256_at_end": "51608a2655db6c14fa8d267a8ce8a0ee7047595af2e96ffc5916abdb6f197b1a",
+      "support_sha256_at_start": {
+        "execute_notebook.py": "a48d20a6842762aa777218fce120da98a347872f3e5336e1640d7d6f909bf9b1",
+        "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+        "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+        "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+        "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+      },
+      "command": [
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py",
+        "12_train_mlp_baseline_3407.ipynb",
+        "--attempt",
+        "001"
+      ],
+      "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py 12_train_mlp_baseline_3407.ipynb --attempt 001",
+      "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "wall_seconds": 193.22250689996872,
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbclient": "0.11.0",
+        "nbformat": "5.11.1",
+        "ipykernel": "7.4.0"
+      },
+      "sampled_max_runner_and_kernel_tree_rss_bytes": 1056931840,
+      "minimum_available_system_memory_bytes": 2615615488,
+      "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+      "cells": [
+        {
+          "index": 2,
+          "id": "dec37b86",
+          "execution_count": 1,
+          "seconds": 1.142353400005959,
+          "error": false
+        },
+        {
+          "index": 4,
+          "id": "564a9d96",
+          "execution_count": 2,
+          "seconds": 0.714435699977912,
+          "error": false
+        },
+        {
+          "index": 6,
+          "id": "5970412e",
+          "execution_count": 3,
+          "seconds": 12.531772100017406,
+          "error": false
+        },
+        {
+          "index": 8,
+          "id": "6709711f",
+          "execution_count": 4,
+          "seconds": 0.007800400024279952,
+          "error": false
+        },
+        {
+          "index": 10,
+          "id": "f2720ab8",
+          "execution_count": 5,
+          "seconds": 1.758229700033553,
+          "error": false
+        },
+        {
+          "index": 12,
+          "id": "3622dc6a",
+          "execution_count": 6,
+          "seconds": 0.02449680003337562,
+          "error": false
+        },
+        {
+          "index": 14,
+          "id": "648261f7",
+          "execution_count": 7,
+          "seconds": 0.20515479997266084,
+          "error": false
+        },
+        {
+          "index": 16,
+          "id": "92df794c",
+          "execution_count": 8,
+          "seconds": 0.07548879995010793,
+          "error": false
+        },
+        {
+          "index": 18,
+          "id": "1d505006",
+          "execution_count": 9,
+          "seconds": 0.020776999997906387,
+          "error": false
+        },
+        {
+          "index": 20,
+          "id": "a08ccbc3",
+          "execution_count": 10,
+          "seconds": 45.38348019996192,
+          "error": false
+        },
+        {
+          "index": 22,
+          "id": "7d059691",
+          "execution_count": 11,
+          "seconds": 0.7365861999569461,
+          "error": false
+        },
+        {
+          "index": 24,
+          "id": "f0a25382",
+          "execution_count": 12,
+          "seconds": 1.3327719999942929,
+          "error": false
+        },
+        {
+          "index": 26,
+          "id": "b79f2ffc",
+          "execution_count": 13,
+          "seconds": 0.02877869992516935,
+          "error": false
+        },
+        {
+          "index": 28,
+          "id": "dba041d9",
+          "execution_count": 14,
+          "seconds": 123.95466650009621,
+          "error": false
+        }
+      ],
+      "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+      "failure_summary": null,
+      "local_full_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\12_train_mlp_baseline_3407_attempt_001_execution.json",
+      "log_sha256": "73c52de2563079081009c62b00951dc929f79be5707f3a422767acc676c0e8fe",
+      "is_training_notebook": true
+    },
+    {
+      "status": "passed",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\13_train_mlp_B_3407.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\13_train_mlp_B_3407.attempt_001.ipynb",
+      "source_sha256": "c1a9b084defb0db19c411d4adb313eb9eaf8983ea9796ff5adb7877ef9b7f255",
+      "source_sha256_at_end": "c1a9b084defb0db19c411d4adb313eb9eaf8983ea9796ff5adb7877ef9b7f255",
+      "support_sha256_at_start": {
+        "execute_notebook.py": "a48d20a6842762aa777218fce120da98a347872f3e5336e1640d7d6f909bf9b1",
+        "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+        "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+        "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+        "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+      },
+      "command": [
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py",
+        "13_train_mlp_B_3407.ipynb",
+        "--attempt",
+        "001"
+      ],
+      "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py 13_train_mlp_B_3407.ipynb --attempt 001",
+      "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "wall_seconds": 180.63403590000235,
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbclient": "0.11.0",
+        "nbformat": "5.11.1",
+        "ipykernel": "7.4.0"
+      },
+      "sampled_max_runner_and_kernel_tree_rss_bytes": 1056538624,
+      "minimum_available_system_memory_bytes": 2618261504,
+      "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+      "cells": [
+        {
+          "index": 2,
+          "id": "dec37b86",
+          "execution_count": 1,
+          "seconds": 0.7430633000331,
+          "error": false
+        },
+        {
+          "index": 4,
+          "id": "564a9d96",
+          "execution_count": 2,
+          "seconds": 0.5452207999769598,
+          "error": false
+        },
+        {
+          "index": 6,
+          "id": "5970412e",
+          "execution_count": 3,
+          "seconds": 8.687258600024506,
+          "error": false
+        },
+        {
+          "index": 8,
+          "id": "6709711f",
+          "execution_count": 4,
+          "seconds": 0.009012900060042739,
+          "error": false
+        },
+        {
+          "index": 10,
+          "id": "f2720ab8",
+          "execution_count": 5,
+          "seconds": 1.180415700073354,
+          "error": false
+        },
+        {
+          "index": 12,
+          "id": "3622dc6a",
+          "execution_count": 6,
+          "seconds": 0.0239397999830544,
+          "error": false
+        },
+        {
+          "index": 14,
+          "id": "648261f7",
+          "execution_count": 7,
+          "seconds": 0.2296305000782013,
+          "error": false
+        },
+        {
+          "index": 16,
+          "id": "92df794c",
+          "execution_count": 8,
+          "seconds": 0.0747652999125421,
+          "error": false
+        },
+        {
+          "index": 18,
+          "id": "1d505006",
+          "execution_count": 9,
+          "seconds": 0.017836700077168643,
+          "error": false
+        },
+        {
+          "index": 20,
+          "id": "a08ccbc3",
+          "execution_count": 10,
+          "seconds": 43.92230770003516,
+          "error": false
+        },
+        {
+          "index": 22,
+          "id": "7d059691",
+          "execution_count": 11,
+          "seconds": 0.8035273000132293,
+          "error": false
+        },
+        {
+          "index": 24,
+          "id": "f0a25382",
+          "execution_count": 12,
+          "seconds": 1.77889239997603,
+          "error": false
+        },
+        {
+          "index": 26,
+          "id": "b79f2ffc",
+          "execution_count": 13,
+          "seconds": 0.046382299973629415,
+          "error": false
+        },
+        {
+          "index": 28,
+          "id": "dba041d9",
+          "execution_count": 14,
+          "seconds": 119.55037730000913,
+          "error": false
+        }
+      ],
+      "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+      "failure_summary": null,
+      "local_full_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\13_train_mlp_B_3407_attempt_001_execution.json",
+      "log_sha256": "a09556946b3f59d12054012ee42c0c811ab30aaabb223367e6f35e26b01626e2",
+      "is_training_notebook": true
+    },
+    {
+      "status": "passed",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\90_results.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\90_results.attempt_001.ipynb",
+      "source_sha256": "0f9e45f4d91bb20ba1f43868ab6f65862728653f669bee9a336da9a643bdfe4e",
+      "source_sha256_at_end": "0f9e45f4d91bb20ba1f43868ab6f65862728653f669bee9a336da9a643bdfe4e",
+      "support_sha256_at_start": {
+        "execute_notebook.py": "a48d20a6842762aa777218fce120da98a347872f3e5336e1640d7d6f909bf9b1",
+        "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+        "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+        "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+        "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+      },
+      "command": [
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py",
+        "90_results.ipynb",
+        "--attempt",
+        "001"
+      ],
+      "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py 90_results.ipynb --attempt 001",
+      "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "wall_seconds": 7.563287899945863,
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbclient": "0.11.0",
+        "nbformat": "5.11.1",
+        "ipykernel": "7.4.0"
+      },
+      "sampled_max_runner_and_kernel_tree_rss_bytes": 206839808,
+      "minimum_available_system_memory_bytes": 5145718784,
+      "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+      "cells": [
+        {
+          "index": 1,
+          "id": "148a2da2",
+          "execution_count": 1,
+          "seconds": 1.050553899956867,
+          "error": false
+        },
+        {
+          "index": 3,
+          "id": "35f4a863",
+          "execution_count": 2,
+          "seconds": 0.01430200005415827,
+          "error": false
+        },
+        {
+          "index": 5,
+          "id": "dd05ba8f",
+          "execution_count": 3,
+          "seconds": 0.20947849994990975,
+          "error": false
+        },
+        {
+          "index": 7,
+          "id": "0fa18ad7",
+          "execution_count": 4,
+          "seconds": 0.022913499968126416,
+          "error": false
+        },
+        {
+          "index": 9,
+          "id": "29cdc767",
+          "execution_count": 5,
+          "seconds": 0.07179409998934716,
+          "error": false
+        },
+        {
+          "index": 11,
+          "id": "0ed3305c",
+          "execution_count": 6,
+          "seconds": 4.076005800045095,
+          "error": false
+        },
+        {
+          "index": 13,
+          "id": "3a3c050c",
+          "execution_count": 7,
+          "seconds": 0.03773360000923276,
+          "error": false
+        }
+      ],
+      "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+      "failure_summary": null,
+      "local_full_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\90_results_attempt_001_execution.json",
+      "log_sha256": "04c0776f01de867f747850917b17154faad2885776c2f054463ddc7565bb6b39",
+      "is_training_notebook": false
+    },
+    {
+      "status": "failed",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\95_completion_checks.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\95_completion_checks.attempt_001.ipynb",
+      "source_sha256": "7b131658a8c812c81be9e0a7bef742d307d95265480dd274f0ee4dd383bd81eb",
+      "source_sha256_at_end": "7b131658a8c812c81be9e0a7bef742d307d95265480dd274f0ee4dd383bd81eb",
+      "support_sha256_at_start": {
+        "execute_notebook.py": "a48d20a6842762aa777218fce120da98a347872f3e5336e1640d7d6f909bf9b1",
+        "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+        "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+        "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+        "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+      },
+      "command": [
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py",
+        "95_completion_checks.ipynb",
+        "--attempt",
+        "001"
+      ],
+      "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py 95_completion_checks.ipynb --attempt 001",
+      "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "wall_seconds": 5.506026900024153,
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbclient": "0.11.0",
+        "nbformat": "5.11.1",
+        "ipykernel": "7.4.0"
+      },
+      "sampled_max_runner_and_kernel_tree_rss_bytes": 197554176,
+      "minimum_available_system_memory_bytes": 5158572032,
+      "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+      "cells": [
+        {
+          "index": 2,
+          "id": "8cdfa5b3",
+          "execution_count": 1,
+          "seconds": 1.2145401000743732,
+          "error": false
+        },
+        {
+          "index": 4,
+          "id": "de782b0c",
+          "execution_count": 2,
+          "seconds": 0.014160299906507134,
+          "error": false
+        },
+        {
+          "index": 5,
+          "id": "2138afa0",
+          "execution_count": 3,
+          "seconds": 0.15542079997248948,
+          "error": false
+        },
+        {
+          "index": 7,
+          "id": "82da767a",
+          "execution_count": 4,
+          "seconds": 0.9271693000337109,
+          "error": false
+        },
+        {
+          "index": 9,
+          "id": "11de79c8",
+          "execution_count": 5,
+          "seconds": 0.7570283999666572,
+          "error": false
+        },
+        {
+          "index": 11,
+          "id": "4cc68937",
+          "execution_count": 6,
+          "seconds": 0.044666599947959185,
+          "error": false
+        },
+        {
+          "index": 13,
+          "id": "51f00b01",
+          "execution_count": 7,
+          "seconds": 0.4606474000029266,
+          "error": true
+        }
+      ],
+      "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+      "failure_summary": "Privacy checker matched its own string literal; changed to AST detection of actual unlimited-print call; no customer leak or training change; attempt002 passed.",
+      "local_full_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\95_completion_checks_attempt_001_execution.json",
+      "log_sha256": "1d7bb5d8a1eec79c18fdad9edc7b5418e9885cc7607c55aa8392e1e134748d1b",
+      "is_training_notebook": false
+    },
+    {
+      "status": "passed",
+      "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\notebooks\\95_completion_checks.ipynb",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\executed\\95_completion_checks.attempt_002.ipynb",
+      "source_sha256": "d1ed78db91ebf16ac8c464f33ae6c72b854a0bb201b50aa5af441c33fa8d9aee",
+      "source_sha256_at_end": "d1ed78db91ebf16ac8c464f33ae6c72b854a0bb201b50aa5af441c33fa8d9aee",
+      "support_sha256_at_start": {
+        "execute_notebook.py": "a48d20a6842762aa777218fce120da98a347872f3e5336e1640d7d6f909bf9b1",
+        "metrics.py": "9df0031eab2601689e6a14590203ce22bf9e66239dcf697d0be584f2be75d470",
+        "model_objects.py": "a0d63f081c26d2d768cc1b87570f3190e039bf738fba98cdcfafc84c91e31745",
+        "protocol.py": "194a034743d3a58cdc72d7e543e96c19145bfa54bb0f77863d9a0364e3d16816",
+        "runtime.py": "a1a544f9501bbe7b76aa5f705f54d2be7e7f68d14953861c02557bb354a49335"
+      },
+      "command": [
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+        "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py",
+        "95_completion_checks.ipynb",
+        "--attempt",
+        "002"
+      ],
+      "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\support\\execute_notebook.py 95_completion_checks.ipynb --attempt 002",
+      "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+      "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+      "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "wall_seconds": 5.236783799948171,
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "2.2.3",
+        "tensorflow": "2.20.0",
+        "keras": "3.15.1",
+        "scikit-learn": "1.8.0",
+        "psutil": "7.1.3",
+        "nbclient": "0.11.0",
+        "nbformat": "5.11.1",
+        "ipykernel": "7.4.0"
+      },
+      "sampled_max_runner_and_kernel_tree_rss_bytes": 198516736,
+      "minimum_available_system_memory_bytes": 5160767488,
+      "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+      "cells": [
+        {
+          "index": 2,
+          "id": "8cdfa5b3",
+          "execution_count": 1,
+          "seconds": 1.2500013000098988,
+          "error": false
+        },
+        {
+          "index": 4,
+          "id": "de782b0c",
+          "execution_count": 2,
+          "seconds": 0.014207899919711053,
+          "error": false
+        },
+        {
+          "index": 5,
+          "id": "2138afa0",
+          "execution_count": 3,
+          "seconds": 0.09869530005380511,
+          "error": false
+        },
+        {
+          "index": 7,
+          "id": "82da767a",
+          "execution_count": 4,
+          "seconds": 0.9248307000380009,
+          "error": false
+        },
+        {
+          "index": 9,
+          "id": "11de79c8",
+          "execution_count": 5,
+          "seconds": 0.707160499994643,
+          "error": false
+        },
+        {
+          "index": 11,
+          "id": "4cc68937",
+          "execution_count": 6,
+          "seconds": 0.02533870004117489,
+          "error": false
+        },
+        {
+          "index": 13,
+          "id": "51f00b01",
+          "execution_count": 7,
+          "seconds": 0.2732507000910118,
+          "error": false
+        },
+        {
+          "index": 15,
+          "id": "bdd5a095",
+          "execution_count": 8,
+          "seconds": 0.06221760006155819,
+          "error": false
+        }
+      ],
+      "source_commit": "4d665c3384ffb41fdd917de233742433bb3702af",
+      "failure_summary": null,
+      "local_full_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_mlp_seedcheck_20261105\\logs\\95_completion_checks_attempt_002_execution.json",
+      "log_sha256": "b48e7ca23f42682de65c4d8568e3d2aa33b47f86193dc33bb750c55516cafd6c",
+      "is_training_notebook": false
+    }
+  ],
+  "executed_commands_and_environment": "records.command_windows and records.packages",
+  "source_commit_read": "4d665c3384ffb41fdd917de233742433bb3702af",
+  "latest_remote_parent_read": "af0f6662595187803146853766af7737a2d57167",
+  "forbidden_customer_artifact_uploads": 0
+}

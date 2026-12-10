@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "failure": null,
+  "source_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\notebooks\\04_cost_gru.ipynb",
+  "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\executed\\04_cost_gru.attempt_001.ipynb",
+  "source_sha256": "dd483c9d5227568eb930c2a9cfac4b0b4ecc9feb856f86cdbfa5fe3049bd5fca",
+  "command": [
+    "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+    "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\support\\execute_notebook.py",
+    "04_cost_gru.ipynb",
+    "--attempt",
+    "001"
+  ],
+  "command_windows": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\support\\execute_notebook.py 04_cost_gru.ipynb --attempt 001",
+  "cwd": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "executable": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue-venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "wall_seconds": 379.34458219993394,
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "tensorflow": "2.20.0",
+    "keras": "3.15.1",
+    "scikit-learn": "1.8.0",
+    "psutil": "7.1.3",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.1",
+    "ipykernel": "7.4.0"
+  },
+  "sampled_max_runner_and_kernel_tree_rss_bytes": 4361453568,
+  "minimum_available_system_memory_bytes": 1315966976,
+  "memory_note": "0.2 second sampling. Includes execution runner and kernel/process descendants, mmap pages and framework. Shared pages may be counted multiple times. Not true peak or GPU memory.",
+  "cells": [
+    {
+      "index": 2,
+      "id": "28b33fdd",
+      "execution_count": 1,
+      "seconds": 0.965752899996005,
+      "error": false
+    },
+    {
+      "index": 4,
+      "id": "3ae9ccd7",
+      "execution_count": 2,
+      "seconds": 0.026365600060671568,
+      "error": false
+    },
+    {
+      "index": 6,
+      "id": "3bf3e47b",
+      "execution_count": 3,
+      "seconds": 13.654068799922243,
+      "error": false
+    },
+    {
+      "index": 8,
+      "id": "89e81018",
+      "execution_count": 4,
+      "seconds": 0.016187399975024164,
+      "error": false
+    },
+    {
+      "index": 10,
+      "id": "46dcd4b2",
+      "execution_count": 5,
+      "seconds": 2.0692093999823555,
+      "error": false
+    },
+    {
+      "index": 12,
+      "id": "9da82a13",
+      "execution_count": 6,
+      "seconds": 0.02724219998344779,
+      "error": false
+    },
+    {
+      "index": 14,
+      "id": "700fd1ab",
+      "execution_count": 7,
+      "seconds": 2.9589601000770926,
+      "error": false
+    },
+    {
+      "index": 16,
+      "id": "df73f80e",
+      "execution_count": 8,
+      "seconds": 2.2531550000421703,
+      "error": false
+    },
+    {
+      "index": 18,
+      "id": "a014cda3",
+      "execution_count": 9,
+      "seconds": 0.026196000049822032,
+      "error": false
+    },
+    {
+      "index": 20,
+      "id": "777a59e5",
+      "execution_count": 10,
+      "seconds": 222.57994870003313,
+      "error": false
+    },
+    {
+      "index": 22,
+      "id": "c46b6390",
+      "execution_count": 11,
+      "seconds": 0.8721549999900162,
+      "error": false
+    },
+    {
+      "index": 24,
+      "id": "847b4491",
+      "execution_count": 12,
+      "seconds": 15.837592200026847,
+      "error": false
+    },
+    {
+      "index": 26,
+      "id": "99b63552",
+      "execution_count": 13,
+      "seconds": 0.06669010000769049,
+      "error": false
+    },
+    {
+      "index": 28,
+      "id": "e664fd51",
+      "execution_count": 14,
+      "seconds": 114.12888179998845,
+      "error": false
+    }
+  ],
+  "source_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6"
+}

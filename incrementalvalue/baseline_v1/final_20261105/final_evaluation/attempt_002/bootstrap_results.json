@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "freeze_sha256": "7a1c42fb57861db97829ae088e375268d852bfc5e69a51bee5df66bd814b897f",
+  "bootstrap_seed": 20261105,
+  "replicates_requested": 2000,
+  "valid_replicates": 2000,
+  "zero_denominator_replicates": 0,
+  "confidence": 0.95,
+  "interval": "percentile",
+  "resampling": "customer paired with replacement; same indices for both policies; reselect floor(0.3*n)",
+  "tie": "original customer score/SHA/ID ordering; repeated occurrences allowed; no synthetic customer IDs",
+  "primary_contrast": "DL selection_gain minus ML selection_gain",
+  "intervals": [
+    {
+      "metric": "DL_selected_effect",
+      "point_pp": 5.280327796936035,
+      "lower_95_pp": 3.555458752218321,
+      "upper_95_pp": 7.168521751128278
+    },
+    {
+      "metric": "DL_selection_gain",
+      "point_pp": 1.9564032554626465,
+      "lower_95_pp": 0.494750430815156,
+      "upper_95_pp": 3.4588316971436703
+    },
+    {
+      "metric": "ML_selected_effect",
+      "point_pp": 4.830276966094971,
+      "lower_95_pp": 3.1210638850020644,
+      "upper_95_pp": 6.693448452431748
+    },
+    {
+      "metric": "ML_selection_gain",
+      "point_pp": 1.506352424621582,
+      "lower_95_pp": 0.04930260127150645,
+      "upper_95_pp": 3.0504500468929634
+    },
+    {
+      "metric": "DL_gain_minus_ML_gain",
+      "point_pp": 0.45005083084106445,
+      "lower_95_pp": -1.0374148930663623,
+      "upper_95_pp": 1.8991451234942085
+    }
+  ],
+  "higher_test_point_policy": "DL",
+  "interpretation": "95% percentile 구간이0을 포함하므로 확실한 우위를 주장하지 않는다.",
+  "seconds": 15.328062100103125,
+  "memory": {
+    "sample_interval_seconds": 0.2,
+    "samples": 71,
+    "sampled_max_kernel_rss_bytes": 175538176,
+    "minimum_available_system_memory_bytes": 4882477056,
+    "note": "sampled kernel RSS; includes mmap resident pages, not instantaneous peak or GPU memory"
+  },
+  "scope": "fixed policy evaluation customer uncertainty; not training/selection/assignment uncertainty",
+  "no_new_training_or_model_selection": true,
+  "numeric_aggregation": "float64 customer means; point table keeps original evaluation implementation values"
+}

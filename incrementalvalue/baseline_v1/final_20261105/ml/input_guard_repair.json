@@ -1,0 +1,64 @@
+{
+  "status": "repaired_before_any_ML_fit",
+  "at_utc": "2026-11-05T14:00:22.802348+00:00",
+  "cause": "Input guard compared NumPy U10 raw bytes hash to the prior audit UTF-8/LF canonical hash. Customer values/order and input file were unchanged.",
+  "scope": "metadata input guard only; no model/input/dtype/order/seed/learning setting changes",
+  "failed_before_fit": [
+    {
+      "configuration_id": "lr_C1",
+      "attempt": "001",
+      "status": "failed_input_guard",
+      "fit_calls": 0
+    },
+    {
+      "configuration_id": "lr_C01",
+      "attempt": "001",
+      "status": "failed_input_guard",
+      "fit_calls": 0
+    }
+  ],
+  "canonical_encoding": "UTF-8 of LF-joined str customer IDs, no trailing LF",
+  "canonical_sha256": "dbf1c148cc07ccf41b48631ef2e2b9222a3237701090e2c03d955adca34d9072",
+  "numpy_U10_raw_bytes_sha256": "8fdbd69e0761d190a61b0e75604718f32e69b606039b9306d835c34328d3064d",
+  "unchanged": "input arrays, customer order, features, labels, preprocessing, constructors, learning conditions, random_state42",
+  "records": [
+    {
+      "notebook": "20_ml_lr_C1.ipynb",
+      "original_source_archive": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\source\\ml_input_guard_before_repair\\20_ml_lr_C1.ipynb",
+      "old_source_sha256": "4198a0a563d4a87ac082c72b6417f7a3cea00c68bb05fc9d25bab822a4752e31",
+      "new_source_sha256": "88f5fc56acc7fc62473a2920ca23879b2a8077442bf5daa9ae6cd74e6817f344",
+      "new_attempt": "002",
+      "status": "repaired_ready_unexecuted",
+      "fit_calls_before_repair": 0
+    },
+    {
+      "notebook": "21_ml_lr_C01.ipynb",
+      "original_source_archive": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\source\\ml_input_guard_before_repair\\21_ml_lr_C01.ipynb",
+      "old_source_sha256": "dd15f0c34159db816eb06efb3e59c6e1a70b70d22468718191e4b9e65a988c57",
+      "new_source_sha256": "c8185b2041795292b1ab0a31920f197600196fc9357f5d7ac89322fb77718d39",
+      "new_attempt": "002",
+      "status": "repaired_ready_unexecuted",
+      "fit_calls_before_repair": 0
+    },
+    {
+      "notebook": "22_ml_hgb_L15.ipynb",
+      "original_source_archive": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\source\\ml_input_guard_before_repair\\22_ml_hgb_L15.ipynb",
+      "old_source_sha256": "8b0f1f9fc8e06043134fb1a1bf9ecd651750b4edbe080ebf41b72ee37fc03aae",
+      "new_source_sha256": "3b2fa7e184fb5bec3f0d69412b0fb99c57841626474800d990a4101089cad980",
+      "new_attempt": "001",
+      "status": "repaired_ready_unexecuted",
+      "fit_calls_before_repair": "not executed"
+    },
+    {
+      "notebook": "23_ml_hgb_L31.ipynb",
+      "original_source_archive": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\source\\ml_input_guard_before_repair\\23_ml_hgb_L31.ipynb",
+      "old_source_sha256": "0ebcacb379a6de1efd92dca79d36fdbe00c4a99a4f709a28204bf1278dc5faf3",
+      "new_source_sha256": "a7f7393882fc2c30ca314d26dfc04aacdad1241a42c3a22fe41416379924aaf7",
+      "new_attempt": "001",
+      "status": "repaired_ready_unexecuted",
+      "fit_calls_before_repair": "not executed"
+    }
+  ],
+  "validation_prediction_checks": "Fresh-reload child compares actual customer/target/treatment arrays; it has no independent hardcoded customer-order hash.",
+  "downstream_checks": "31 hardcoded dbf1c... already denotes the prior canonical encoding;95 does not assert the incorrect raw-byte calculation. Neither shared support nor 1* DL sources/config changed."
+}

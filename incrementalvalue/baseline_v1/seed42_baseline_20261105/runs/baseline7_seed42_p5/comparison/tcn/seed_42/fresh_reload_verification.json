@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "model": "tcn",
+  "max_abs_prediction_error": 0.0,
+  "manual_metric_check": "passed",
+  "padding_error": 0.0,
+  "selected_treated_buyers": 3194,
+  "selected_control_buyers": 2881,
+  "selected": 12002,
+  "selected_treated": 5951,
+  "selected_control": 6051,
+  "uplift_at_30": 0.06059688329696655,
+  "whole_population_uplift": 0.03323924541473389,
+  "selection_gain": 0.027357637882232666,
+  "estimated_additional_buyers": 727.2837933301926
+}

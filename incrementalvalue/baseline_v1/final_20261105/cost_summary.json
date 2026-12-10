@@ -1,0 +1,21 @@
+{
+  "elapsed_seconds_to_report": 2849.677664,
+  "new_DL_fit_seconds_sum_all_attempts": 2735.833622199949,
+  "new_ML_classifier_fit_seconds_sum_all_attempts": 34.56223999999929,
+  "training_notebook_wall_seconds_sum_including_reload": 3012.1734170997515,
+  "all_finished_notebook_wall_seconds_sum": 3282.024848699919,
+  "new_DL_notebook_attempts": 4,
+  "new_DL_valid_completions": 4,
+  "audited_DL_reused_results": 8,
+  "ML_uplift_notebook_attempts": 6,
+  "ML_valid_configurations": 4,
+  "ML_actual_classifier_fit_attempts": 8,
+  "ML_authorized_convergence_retries": 0,
+  "final_evaluation_notebook_attempts": 2,
+  "final_evaluation_successful_notebooks": 1,
+  "fit_admission_events": 12,
+  "failed_training_notebooks": 2,
+  "failed_metadata_only_notebooks": 3,
+  "time_note": "Parallel intervals overlap. Fit sum, notebook sum and full elapsed have different scopes. New DL/ML only; reused historic costs excluded.",
+  "memory_note": "Per-fit kernel RSS and runner+kernel tree sampling are recorded separately; sampled0.2s, shared pages may double count, not true peak/GPU."
+}

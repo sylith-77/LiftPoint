@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "model": "bilstm",
+  "max_abs_prediction_error": 0.0,
+  "manual_metric_check": "passed",
+  "padding_error": 0.0,
+  "selected_treated_buyers": 3130,
+  "selected_control_buyers": 2855,
+  "selected": 12002,
+  "selected_treated": 5917,
+  "selected_control": 6085,
+  "uplift_at_30": 0.05979779362678528,
+  "whole_population_uplift": 0.03323924541473389,
+  "selection_gain": 0.02655854821205139,
+  "estimated_additional_buyers": 717.6931191086769
+}

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "model": "lstm",
+  "max_abs_prediction_error": 0.0,
+  "manual_metric_check": "passed",
+  "padding_error": 0.0,
+  "selected_treated_buyers": 3330,
+  "selected_control_buyers": 2994,
+  "selected": 12002,
+  "selected_treated": 5979,
+  "selected_control": 6023,
+  "uplift_at_30": 0.05985483527183533,
+  "whole_population_uplift": 0.03323924541473389,
+  "selection_gain": 0.02661558985710144,
+  "estimated_additional_buyers": 718.3777329325676
+}

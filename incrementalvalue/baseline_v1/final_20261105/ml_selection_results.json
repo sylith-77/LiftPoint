@@ -1,0 +1,404 @@
+{
+  "status": "passed",
+  "task": "limited ML comparison and representative selection",
+  "source_commit": "885ab6a380023289076f2012346f93e6b52658e1",
+  "selected_at_utc": "2026-11-05T14:02:58.365921+00:00",
+  "planned_configurations": 4,
+  "valid_configurations": 4,
+  "scorecard": [
+    {
+      "configuration_id": "lr_C1",
+      "family": "LogisticRegression",
+      "C": 1.0,
+      "max_leaf_nodes": null,
+      "tie_order": 0,
+      "eligible": true,
+      "status": "valid",
+      "selected_effect_pp": 5.547088384628296,
+      "whole_population_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 2.2231638431549072,
+      "factual_validation_bce": 0.5522923354711932,
+      "valid_fit_seconds": 3.77882710006088,
+      "valid_notebook_wall_seconds": 13.097302000038326,
+      "valid_fresh_reload_wall_seconds": 3.2632152000442147,
+      "valid_sampled_kernel_rss_GiB": 0.3296356201171875,
+      "actual_notebook_attempts": 2,
+      "all_attempt_classifier_fits": 2,
+      "all_attempt_convergence_retries": 0,
+      "all_attempt_fit_seconds": 3.77882710006088,
+      "selected_attempt": "attempt_002",
+      "exclusion_reason": null
+    },
+    {
+      "configuration_id": "lr_C01",
+      "family": "LogisticRegression",
+      "C": 0.1,
+      "max_leaf_nodes": null,
+      "tie_order": 1,
+      "eligible": true,
+      "status": "valid",
+      "selected_effect_pp": 5.650365352630615,
+      "whole_population_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 2.3264408111572266,
+      "factual_validation_bce": 0.5522705889295801,
+      "valid_fit_seconds": 2.38600239995867,
+      "valid_notebook_wall_seconds": 12.056981900008395,
+      "valid_fresh_reload_wall_seconds": 3.4787017999915406,
+      "valid_sampled_kernel_rss_GiB": 0.3306922912597656,
+      "actual_notebook_attempts": 2,
+      "all_attempt_classifier_fits": 2,
+      "all_attempt_convergence_retries": 0,
+      "all_attempt_fit_seconds": 2.38600239995867,
+      "selected_attempt": "attempt_002",
+      "exclusion_reason": null
+    },
+    {
+      "configuration_id": "hgb_L15",
+      "family": "HistGradientBoostingClassifier",
+      "C": null,
+      "max_leaf_nodes": 15,
+      "tie_order": 2,
+      "eligible": true,
+      "status": "valid",
+      "selected_effect_pp": 4.693412780761719,
+      "whole_population_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 1.36948823928833,
+      "factual_validation_bce": 0.5436412659718663,
+      "valid_fit_seconds": 12.811002399888821,
+      "valid_notebook_wall_seconds": 26.45005359989591,
+      "valid_fresh_reload_wall_seconds": 5.86868900002446,
+      "valid_sampled_kernel_rss_GiB": 0.3424491882324219,
+      "actual_notebook_attempts": 1,
+      "all_attempt_classifier_fits": 2,
+      "all_attempt_convergence_retries": 0,
+      "all_attempt_fit_seconds": 12.811002399888821,
+      "selected_attempt": "attempt_001",
+      "exclusion_reason": null
+    },
+    {
+      "configuration_id": "hgb_L31",
+      "family": "HistGradientBoostingClassifier",
+      "C": null,
+      "max_leaf_nodes": 31,
+      "tie_order": 3,
+      "eligible": true,
+      "status": "valid",
+      "selected_effect_pp": 5.465763807296753,
+      "whole_population_effect_pp": 3.3239245414733887,
+      "selection_gain_pp": 2.1418392658233643,
+      "factual_validation_bce": 0.5441541783187845,
+      "valid_fit_seconds": 15.920429000048898,
+      "valid_notebook_wall_seconds": 29.898594700032845,
+      "valid_fresh_reload_wall_seconds": 5.586687200004235,
+      "valid_sampled_kernel_rss_GiB": 0.34824371337890625,
+      "actual_notebook_attempts": 1,
+      "all_attempt_classifier_fits": 2,
+      "all_attempt_convergence_retries": 0,
+      "all_attempt_fit_seconds": 15.920429000048898,
+      "selected_attempt": "attempt_001",
+      "exclusion_reason": null
+    }
+  ],
+  "representative": {
+    "status": "passed",
+    "configuration_id": "lr_C01",
+    "family": "LogisticRegression",
+    "learner": "T-learner",
+    "random_state": 42,
+    "selection_rule": "largest unrounded validation selection_gain; exact tie original family/setting order",
+    "tie_order": 1,
+    "selected_at_utc": "2026-11-05T14:02:58.365921+00:00",
+    "source_commit": "885ab6a380023289076f2012346f93e6b52658e1",
+    "protocol_sha256": "e45a9b9a3951a712e2ef0d936ce91fe0905734aa0b0b630dcee579a9980032cc",
+    "ml_config_sha256": "d7f39593c475e5a17bee156396611d2e1e96fe9a32fa6d9aa41bc38f6147a208",
+    "model_paths": {
+      "p0": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_002\\model_p0.joblib",
+      "p1": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_002\\model_p1.joblib"
+    },
+    "model_sha256": {
+      "p0": "b28a9223b689018fdfec46687f52d28481c5ef7b5c2ff741aa7d40e1bffaf4fb",
+      "p1": "08bf949f78109b5a1672497e5429c5039e2daa2fed26b3a9f7f868711cd1061a"
+    },
+    "settings": {
+      "specified_setting": {
+        "id": "lr_C01",
+        "family": "LogisticRegression",
+        "C": 0.1,
+        "max_leaf_nodes": null,
+        "tie_order": 1
+      },
+      "trained_parameters": {
+        "p0": {
+          "C": 0.1,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": 0.0,
+          "max_iter": 1000,
+          "n_jobs": null,
+          "penalty": "deprecated",
+          "random_state": 42,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "p1": {
+          "C": 0.1,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": 0.0,
+          "max_iter": 1000,
+          "n_jobs": null,
+          "penalty": "deprecated",
+          "random_state": 42,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        }
+      },
+      "api_note": "sklearn1.8: default penalty sentinel + l1_ratio=0 maps to pure L2 (_logistic.py1116-1119)",
+      "factual_groups_only": true,
+      "no_counterfactual_labels": true,
+      "feature_order_sha256": "110b61689d75add0b4b0a3643d23125812388411b103f6bd6385d83143569693"
+    },
+    "validation_metrics": {
+      "selected": 12002,
+      "selected_treated": 5948,
+      "selected_control": 6054,
+      "uplift_at_30": 0.05650365352630615,
+      "whole_population_uplift": 0.03323924541473389,
+      "selection_gain": 0.023264408111572266,
+      "estimated_additional_buyers": 678.1568496227264,
+      "factual_bce": 0.5522705889295801
+    },
+    "time": {
+      "fit_seconds": 2.38600239995867,
+      "notebook_wall_seconds": 12.056981900008395,
+      "fresh_reload_subprocess_seconds": 3.4787017999915406,
+      "note": "Concurrent resource load may be present; classifier and notebook times are different scopes."
+    },
+    "memory": {
+      "sampled_max_kernel_rss_bytes": 355078144,
+      "minimum_available_system_memory_bytes": 4470181888,
+      "sample_interval_seconds": 0.2,
+      "note": "Maximum sampled kernel RSS across both head fits, includes data/framework; not GPU/true peak."
+    },
+    "attempts": [
+      {
+        "configuration_id": "lr_C01",
+        "attempt": "001",
+        "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_001",
+        "execution_status": "failed",
+        "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\21_ml_lr_C01_attempt_001_execution.json",
+        "seconds": 0.0,
+        "actual_classifier_fit_attempts": 0,
+        "convergence_retries": 0,
+        "valid_uplift_completion": false,
+        "status": "incomplete_or_technical_failure",
+        "reason": "Notebook execution failed; original error is preserved in the local execution log."
+      },
+      {
+        "configuration_id": "lr_C01",
+        "attempt": "002",
+        "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_002",
+        "execution_status": "passed",
+        "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\21_ml_lr_C01_attempt_002_execution.json",
+        "seconds": 2.38600239995867,
+        "actual_classifier_fit_attempts": 2,
+        "convergence_retries": 0,
+        "valid_uplift_completion": true,
+        "status": "valid",
+        "reason": "Required technical gates passed; score was not used for eligibility."
+      }
+    ],
+    "evidence": {
+      "status": "passed",
+      "configuration_id": "lr_C01",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_002",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\21_ml_lr_C01_attempt_002_execution.json",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\executed\\21_ml_lr_C01.attempt_002.ipynb",
+      "executed_code_cells": 10,
+      "initial_and_retry_admission_checks": 2,
+      "all_admissions_before_common_six_hour_deadline": true,
+      "model_sha256": {
+        "p0": "b28a9223b689018fdfec46687f52d28481c5ef7b5c2ff741aa7d40e1bffaf4fb",
+        "p1": "08bf949f78109b5a1672497e5429c5039e2daa2fed26b3a9f7f868711cd1061a"
+      },
+      "low_score_filter_applied": false
+    },
+    "summary_path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_002\\summary.json",
+    "validation_predictions_path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_002\\validation_predictions.npz",
+    "all_eligible_configurations": [
+      "lr_C1",
+      "lr_C01",
+      "hgb_L15",
+      "hgb_L31"
+    ],
+    "unavailable_configurations": [],
+    "fixed_single_execution_not_three_seed_repeat": true,
+    "final_test_evaluated": false
+  },
+  "attempt_records": [
+    {
+      "configuration_id": "lr_C1",
+      "attempt": "001",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C1\\attempt_001",
+      "execution_status": "failed",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\20_ml_lr_C1_attempt_001_execution.json",
+      "seconds": 0.0,
+      "actual_classifier_fit_attempts": 0,
+      "convergence_retries": 0,
+      "valid_uplift_completion": false,
+      "status": "incomplete_or_technical_failure",
+      "reason": "Notebook execution failed; original error is preserved in the local execution log."
+    },
+    {
+      "configuration_id": "lr_C1",
+      "attempt": "002",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C1\\attempt_002",
+      "execution_status": "passed",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\20_ml_lr_C1_attempt_002_execution.json",
+      "seconds": 3.77882710006088,
+      "actual_classifier_fit_attempts": 2,
+      "convergence_retries": 0,
+      "valid_uplift_completion": true,
+      "status": "valid",
+      "reason": "Required technical gates passed; score was not used for eligibility."
+    },
+    {
+      "configuration_id": "lr_C01",
+      "attempt": "001",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_001",
+      "execution_status": "failed",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\21_ml_lr_C01_attempt_001_execution.json",
+      "seconds": 0.0,
+      "actual_classifier_fit_attempts": 0,
+      "convergence_retries": 0,
+      "valid_uplift_completion": false,
+      "status": "incomplete_or_technical_failure",
+      "reason": "Notebook execution failed; original error is preserved in the local execution log."
+    },
+    {
+      "configuration_id": "lr_C01",
+      "attempt": "002",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_002",
+      "execution_status": "passed",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\21_ml_lr_C01_attempt_002_execution.json",
+      "seconds": 2.38600239995867,
+      "actual_classifier_fit_attempts": 2,
+      "convergence_retries": 0,
+      "valid_uplift_completion": true,
+      "status": "valid",
+      "reason": "Required technical gates passed; score was not used for eligibility."
+    },
+    {
+      "configuration_id": "hgb_L15",
+      "attempt": "001",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L15\\attempt_001",
+      "execution_status": "passed",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\22_ml_hgb_L15_attempt_001_execution.json",
+      "seconds": 12.811002399888821,
+      "actual_classifier_fit_attempts": 2,
+      "convergence_retries": 0,
+      "valid_uplift_completion": true,
+      "status": "valid",
+      "reason": "Required technical gates passed; score was not used for eligibility."
+    },
+    {
+      "configuration_id": "hgb_L31",
+      "attempt": "001",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L31\\attempt_001",
+      "execution_status": "passed",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\23_ml_hgb_L31_attempt_001_execution.json",
+      "seconds": 15.920429000048898,
+      "actual_classifier_fit_attempts": 2,
+      "convergence_retries": 0,
+      "valid_uplift_completion": true,
+      "status": "valid",
+      "reason": "Required technical gates passed; score was not used for eligibility."
+    }
+  ],
+  "excluded_configurations": [],
+  "candidate_evidence": [
+    {
+      "status": "passed",
+      "configuration_id": "lr_C1",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C1\\attempt_002",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\20_ml_lr_C1_attempt_002_execution.json",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\executed\\20_ml_lr_C1.attempt_002.ipynb",
+      "executed_code_cells": 10,
+      "initial_and_retry_admission_checks": 2,
+      "all_admissions_before_common_six_hour_deadline": true,
+      "model_sha256": {
+        "p0": "07d5f1931f28a718272de6051f2def01a49a617c69f8624afa761569041da3a3",
+        "p1": "328e50798e6d8c974623a67c0f25a2bca6fe83b3e3ef45abe7e25d6436a65eae"
+      },
+      "low_score_filter_applied": false
+    },
+    {
+      "status": "passed",
+      "configuration_id": "lr_C01",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\lr_C01\\attempt_002",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\21_ml_lr_C01_attempt_002_execution.json",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\executed\\21_ml_lr_C01.attempt_002.ipynb",
+      "executed_code_cells": 10,
+      "initial_and_retry_admission_checks": 2,
+      "all_admissions_before_common_six_hour_deadline": true,
+      "model_sha256": {
+        "p0": "b28a9223b689018fdfec46687f52d28481c5ef7b5c2ff741aa7d40e1bffaf4fb",
+        "p1": "08bf949f78109b5a1672497e5429c5039e2daa2fed26b3a9f7f868711cd1061a"
+      },
+      "low_score_filter_applied": false
+    },
+    {
+      "status": "passed",
+      "configuration_id": "hgb_L15",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L15\\attempt_001",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\22_ml_hgb_L15_attempt_001_execution.json",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\executed\\22_ml_hgb_L15.attempt_001.ipynb",
+      "executed_code_cells": 10,
+      "initial_and_retry_admission_checks": 2,
+      "all_admissions_before_common_six_hour_deadline": true,
+      "model_sha256": {
+        "p0": "93a208c42d195fc47e2d1db17d5cc1286bd846fe09623cd6a38a1684586be089",
+        "p1": "d287bfe87f54ba033b951ef37cbb5ae2eb2be3d87970522602cd45d7347a9082"
+      },
+      "low_score_filter_applied": false
+    },
+    {
+      "status": "passed",
+      "configuration_id": "hgb_L31",
+      "folder": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\runs\\ml\\hgb_L31\\attempt_001",
+      "execution_log": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\logs\\23_ml_hgb_L31_attempt_001_execution.json",
+      "executed_notebook": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\executed\\23_ml_hgb_L31.attempt_001.ipynb",
+      "executed_code_cells": 10,
+      "initial_and_retry_admission_checks": 2,
+      "all_admissions_before_common_six_hour_deadline": true,
+      "model_sha256": {
+        "p0": "6cdc0873701a04a7c549d9ee04e17f8bc5342c04360afcfaca87953e544d18dc",
+        "p1": "fff2c7b93fccf34259de0610715b8b21484dcce69f63a0bcf7421c644c46b172"
+      },
+      "low_score_filter_applied": false
+    }
+  ],
+  "actual_classifier_fit_attempts": 8,
+  "actual_notebook_attempts": 6,
+  "authorized_convergence_retries": 0,
+  "all_attempt_fit_seconds_sum": 34.89626089995727,
+  "valid_fit_seconds_sum": 34.89626089995727,
+  "no_low_score_exclusions": true,
+  "new_fit_or_prediction_in_this_notebook": false,
+  "test_data_read": false,
+  "notes": [
+    "DL selection uses a three-seed mean; ML uses one fixed random_state42 run per setting, not three stability repetitions.",
+    "All technically valid normal completions remain eligible including low or negative scores.",
+    "Observed-condition BCE and uplift selection gain measure different properties.",
+    "Only no-completion or documented technical-check failure can make a candidate unavailable.",
+    "No DL or ML representative means the final comparison must not run."
+  ]
+}

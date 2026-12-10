@@ -1,0 +1,23 @@
+{
+  "failures": [
+    {
+      "stage": "initial synthetic check_preprocessing execution",
+      "error": "PermissionError: [WinError 32] TemporaryDirectory cleanup could not delete inputs/customers.npz because np.load left it open",
+      "scope": "synthetic temporary data only; no actual input generation or training had started",
+      "fix": "arrays.close() after synthetic NPZ assertions",
+      "verification": "corrected check_preprocessing rerun passed, including validation-perturbation checks; logs/checks.log"
+    },
+    {
+      "stage": "support summarize.py syntax compilation before execution",
+      "error": "SyntaxError from escaped quote inside nested f-string",
+      "fix": "format epoch time string separately",
+      "verification": "py_compile and subsequent summary generation passed; no model/data rerun"
+    }
+  ],
+  "warnings_preserved_in_logs": [
+    "NumPy/pandas timedelta generic-unit DeprecationWarning",
+    "TensorFlow/Keras MapDataset use_unbounded_threadpool attribute ignored",
+    "oneDNN bool path fell back to Eigen; CPU execution completed"
+  ],
+  "actual_build_or_training_failures": 0
+}

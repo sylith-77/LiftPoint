@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "model": "cnn1d",
+  "max_abs_prediction_error": 0.0,
+  "manual_metric_check": "passed",
+  "padding_error": 0.0,
+  "selected_treated_buyers": 3674,
+  "selected_control_buyers": 3383,
+  "selected": 12002,
+  "selected_treated": 5960,
+  "selected_control": 6042,
+  "uplift_at_30": 0.05652904510498047,
+  "whole_population_uplift": 0.03323924541473389,
+  "selection_gain": 0.023289799690246582,
+  "estimated_additional_buyers": 678.4615993499756
+}

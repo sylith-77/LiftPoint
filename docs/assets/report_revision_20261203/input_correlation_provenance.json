@@ -1,0 +1,428 @@
+{
+  "analysis_type": "posthoc explanatory input diagnostic after fixed final performance evaluation",
+  "not_preselection_eda": true,
+  "not_variable_removal_evidence": true,
+  "fixed_experiment_commit": "e1d52d29a7ae9145a7637b14a0c3aefc14602b56",
+  "generated_start_utc": "2026-11-06T00:36:40.164788+00:00",
+  "generated_start_kst": "2026-11-06T09:36:40.164788+09:00",
+  "generated_completed_utc": "2026-11-06T00:36:46.335174+00:00",
+  "generated_completed_kst": "2026-11-06T09:36:46.335174+09:00",
+  "notebook_source": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\ppt_final_20261106\\posthoc\\01_train_only_input_correlation.ipynb",
+  "notebook_source_sha256": "3860caed3b192f8121ee04ece4afb984f41a9e019e5feb8acbe79eda14511503",
+  "input_version": "reduced-v1",
+  "input_generation_commit": "4380adcd4c21cfd37ece6eaa9b00046ff7687ab6",
+  "input_paths": {
+    "manifest.json": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\inputs\\manifest.json",
+    "customers.npz": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_full_20261105\\inputs\\customers.npz"
+  },
+  "input_sha256": {
+    "manifest.json": "1f7ad324854779604fbeffa3c47bc0012183d9f25b9a1f33e723124c071aad8d",
+    "customers.npz": "35c3c5c0028f9052fa9d76a71858e3475c7b0303b5a49dfc8c222f100d2c5b65"
+  },
+  "input_lock_path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\restart_v1_final_20261105\\readiness\\input_lock.json",
+  "input_lock_sha256": "7167630622fa518889c3c8b89bde7ee142e1d983711235300295d2b9319c1f38",
+  "split_path": "C:\\Users\\human-09\\Documents\\ChatGPT\\DL\\.local\\incrementalvalue_inputs\\project_inputs\\customer_split.csv",
+  "split_sha256": "e2a813ca3d73902f656aca44c9e6a548d7f783c2758ea0e6f0d12e972963d26e",
+  "training_population": 120023,
+  "validation_rows_in_correlation": 0,
+  "test_rows_in_correlation": 0,
+  "loaded_npz_arrays": [
+    "client_id",
+    "is_train",
+    "static"
+  ],
+  "training_customer_order_sha256": "11bb7e29de92e72151c794102afd1865add0662c0cac334e050e9c4a2b011c19",
+  "features": [
+    {
+      "code": "01",
+      "original_name": "receipt_count",
+      "korean_label": "전체 영수증 수",
+      "static_column_index": 5,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "02",
+      "original_name": "amount_total",
+      "korean_label": "전체 총액",
+      "static_column_index": 6,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "03",
+      "original_name": "amount_mean",
+      "korean_label": "영수증 평균액",
+      "static_column_index": 7,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "04",
+      "original_name": "recency_days",
+      "korean_label": "최근 구매 경과일",
+      "static_column_index": 10,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "05",
+      "original_name": "gap_mean",
+      "korean_label": "평균 구매 간격",
+      "static_column_index": 13,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "06",
+      "original_name": "regular_used",
+      "korean_label": "일반 포인트 사용량",
+      "static_column_index": 20,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "07",
+      "original_name": "recent30_receipts",
+      "korean_label": "최근30일 영수증 수",
+      "static_column_index": 83,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "08",
+      "original_name": "previous30_receipts",
+      "korean_label": "이전30일 영수증 수",
+      "static_column_index": 86,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "09",
+      "original_name": "delta30_receipts",
+      "korean_label": "30일 영수증 수 차이",
+      "static_column_index": 89,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "10",
+      "original_name": "recent30_amount",
+      "korean_label": "최근30일 총액",
+      "static_column_index": 84,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "11",
+      "original_name": "previous30_amount",
+      "korean_label": "이전30일 총액",
+      "static_column_index": 87,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    },
+    {
+      "code": "12",
+      "original_name": "delta30_amount",
+      "korean_label": "30일 총액 차이",
+      "static_column_index": 90,
+      "transformation": "existing training-fit StandardScaler + original imputation policy"
+    }
+  ],
+  "pearson_on": "existing imputed and individually standardized float32 static model input; cast to float64 only for correlation calculation",
+  "calculation": "pandas.DataFrame.corr(method=pearson,min_periods=120023), all 120023 training customers",
+  "constants_selected": [],
+  "constants_in_all_91_training_inputs": [
+    "category_share_UNSEEN",
+    "recent30_none"
+  ],
+  "nan_policy": "constant correlations remain undefined; never filled with zero",
+  "matrix_original_names": [
+    "receipt_count",
+    "amount_total",
+    "amount_mean",
+    "recency_days",
+    "gap_mean",
+    "regular_used",
+    "recent30_receipts",
+    "previous30_receipts",
+    "delta30_receipts",
+    "recent30_amount",
+    "previous30_amount",
+    "delta30_amount"
+  ],
+  "matrix": [
+    [
+      1.0,
+      0.5790745144879585,
+      -0.20833093611620146,
+      -0.4094883298636418,
+      -0.4499116621972102,
+      0.348763084603005,
+      0.8391645355897204,
+      0.8946213390785569,
+      -0.04707942875567798,
+      0.4530003674153462,
+      0.5242504452115787,
+      -0.04206914691508296
+    ],
+    [
+      0.5790745144879585,
+      1.0,
+      0.43881359095226624,
+      -0.29323405056815044,
+      -0.31155879338285686,
+      0.7129145860540527,
+      0.4959435184840651,
+      0.523407754501447,
+      -0.020898924596472603,
+      0.8368924312737569,
+      0.8751413395107802,
+      0.033619005813866155
+    ],
+    [
+      -0.20833093611620146,
+      0.43881359095226624,
+      1.0,
+      0.07502620260794014,
+      0.12898548587428324,
+      0.3335548296854096,
+      -0.17629963762485512,
+      -0.18477892763161297,
+      0.00575518450952022,
+      0.41672618067322875,
+      0.35384112444475385,
+      0.11442707662774818
+    ],
+    [
+      -0.4094883298636418,
+      -0.29323405056815044,
+      0.07502620260794014,
+      1.0,
+      0.30363478936730987,
+      -0.16813522379813228,
+      -0.48050676824127925,
+      -0.3349732986519944,
+      -0.20422256277424847,
+      -0.33979860821480057,
+      -0.23944802832290715,
+      -0.1518151825222527
+    ],
+    [
+      -0.4499116621972102,
+      -0.31155879338285686,
+      0.12898548587428324,
+      0.30363478936730987,
+      1.0,
+      -0.18991795945399764,
+      -0.412907113571246,
+      -0.4167702906991169,
+      -0.007379357868010162,
+      -0.2698186277711777,
+      -0.29778447384220863,
+      0.007801786694598336
+    ],
+    [
+      0.348763084603005,
+      0.7129145860540527,
+      0.3335548296854096,
+      -0.16813522379813228,
+      -0.18991795945399764,
+      1.0,
+      0.2770220224975635,
+      0.30546477428202856,
+      -0.02875825301717116,
+      0.5593236449131009,
+      0.6030335589732226,
+      0.0008321097350166099
+    ],
+    [
+      0.8391645355897204,
+      0.4959435184840651,
+      -0.17629963762485512,
+      -0.48050676824127925,
+      -0.412907113571246,
+      0.2770220224975635,
+      1.0,
+      0.7128340727584263,
+      0.40453066072005933,
+      0.5982879282487418,
+      0.4217951974086952,
+      0.26706947397865105
+    ],
+    [
+      0.8946213390785569,
+      0.523407754501447,
+      -0.18477892763161297,
+      -0.3349732986519944,
+      -0.4167702906991169,
+      0.30546477428202856,
+      0.7128340727584263,
+      1.0,
+      -0.353022672332855,
+      0.37983779741626156,
+      0.6227116865876274,
+      -0.2536230338864923
+    ],
+    [
+      -0.04707942875567798,
+      -0.020898924596472603,
+      0.00575518450952022,
+      -0.20422256277424847,
+      -0.007379357868010162,
+      -0.02875825301717116,
+      0.40453066072005933,
+      -0.353022672332855,
+      1.0,
+      0.30284637887943316,
+      -0.24930711392633065,
+      0.6870043150038241
+    ],
+    [
+      0.4530003674153462,
+      0.8368924312737569,
+      0.41672618067322875,
+      -0.33979860821480057,
+      -0.2698186277711777,
+      0.5593236449131009,
+      0.5982879282487418,
+      0.37983779741626156,
+      0.30284637887943316,
+      1.0,
+      0.6770726637253247,
+      0.47969186463748725
+    ],
+    [
+      0.5242504452115787,
+      0.8751413395107802,
+      0.35384112444475385,
+      -0.23944802832290715,
+      -0.29778447384220863,
+      0.6030335589732226,
+      0.4217951974086952,
+      0.6227116865876274,
+      -0.24930711392633065,
+      0.6770726637253247,
+      1.0,
+      -0.3209338380811179
+    ],
+    [
+      -0.04206914691508296,
+      0.033619005813866155,
+      0.11442707662774818,
+      -0.1518151825222527,
+      0.007801786694598336,
+      0.0008321097350166099,
+      0.26706947397865105,
+      -0.2536230338864923,
+      0.6870043150038241,
+      0.47969186463748725,
+      -0.3209338380811179,
+      1.0
+    ]
+  ],
+  "strong_positive": [
+    {
+      "x": "receipt_count",
+      "y": "previous30_receipts",
+      "x_code": "01",
+      "y_code": "08",
+      "x_korean": "전체 영수증 수",
+      "y_korean": "이전30일 영수증 수",
+      "pearson_r": 0.8946213390785569,
+      "abs_r": 0.8946213390785569
+    },
+    {
+      "x": "amount_total",
+      "y": "previous30_amount",
+      "x_code": "02",
+      "y_code": "11",
+      "x_korean": "전체 총액",
+      "y_korean": "이전30일 총액",
+      "pearson_r": 0.8751413395107802,
+      "abs_r": 0.8751413395107802
+    },
+    {
+      "x": "receipt_count",
+      "y": "recent30_receipts",
+      "x_code": "01",
+      "y_code": "07",
+      "x_korean": "전체 영수증 수",
+      "y_korean": "최근30일 영수증 수",
+      "pearson_r": 0.8391645355897204,
+      "abs_r": 0.8391645355897204
+    }
+  ],
+  "strong_negative": [
+    {
+      "x": "recency_days",
+      "y": "recent30_receipts",
+      "x_code": "04",
+      "y_code": "07",
+      "x_korean": "최근 구매 경과일",
+      "y_korean": "최근30일 영수증 수",
+      "pearson_r": -0.48050676824127925,
+      "abs_r": 0.48050676824127925
+    },
+    {
+      "x": "receipt_count",
+      "y": "gap_mean",
+      "x_code": "01",
+      "y_code": "05",
+      "x_korean": "전체 영수증 수",
+      "y_korean": "평균 구매 간격",
+      "pearson_r": -0.4499116621972102,
+      "abs_r": 0.4499116621972102
+    },
+    {
+      "x": "gap_mean",
+      "y": "previous30_receipts",
+      "x_code": "05",
+      "y_code": "08",
+      "x_korean": "평균 구매 간격",
+      "y_korean": "이전30일 영수증 수",
+      "pearson_r": -0.4167702906991169,
+      "abs_r": 0.4167702906991169
+    }
+  ],
+  "design_relationships_before_transformation": [
+    {
+      "relation": "최근30일·이전30일·차이",
+      "explanation": "변환 전 차이 = 최근 − 이전으로 정의한 선형 중복"
+    },
+    {
+      "relation": "성별 F·M·U 원핫",
+      "explanation": "합이 1인 합 제약"
+    },
+    {
+      "relation": "전체 상품 분류 비중",
+      "explanation": "미확인·미관측 범주를 포함한 구성 비중의 합 제약"
+    },
+    {
+      "relation": "총액·횟수·평균액",
+      "explanation": "변환 전 총액 = 영수증 수 × 영수증 평균액인 비선형 관계"
+    }
+  ],
+  "color_limits": [
+    -1,
+    1
+  ],
+  "color_center": 0,
+  "masked_diagonal_and_upper_triangle": true,
+  "fonts": {
+    "labels": "KoPubDotum Medium",
+    "title": "KoPubDotum Bold",
+    "light_used": false
+  },
+  "model_changes": false,
+  "preprocessing_changes": false,
+  "variable_removal": false,
+  "training_runs": 0,
+  "model_prediction_runs": 0,
+  "test_reevaluations": 0,
+  "model_reselection": false,
+  "VIF_calculated": false,
+  "limitations": [
+    "Selected12 correlations are not the entire91-variable multicollinearity diagnosis.",
+    "Imputation and original preprocessing are part of the input being diagnosed.",
+    "Zero pairwise correlation does not imply independence.",
+    "Low pairwise correlations do not prove absence of multicollinearity.",
+    "Standardized delta column is not tested as recent_z minus previous_z.",
+    "No individual coefficient or coefficient difference is interpreted as causal SMS contribution."
+  ],
+  "versions": {
+    "python": "3.12.6",
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.7"
+  }
+}

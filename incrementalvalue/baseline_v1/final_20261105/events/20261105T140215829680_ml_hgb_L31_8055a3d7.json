@@ -1,0 +1,9 @@
+{
+  "run_id": "ml_hgb_L31",
+  "attempt": "001",
+  "status": "pending",
+  "at_utc": "2026-11-05T14:02:15.826682+00:00",
+  "at_kst": "2026-11-05T23:02:15.826682+09:00",
+  "configuration": "hgb_L31",
+  "phase": "ML model inputs and settings checked"
+}

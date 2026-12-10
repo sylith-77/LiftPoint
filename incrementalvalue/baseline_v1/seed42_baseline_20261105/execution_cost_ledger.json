@@ -1,0 +1,78 @@
+{
+  "total_notebook_wall_seconds_including_failed_and_excluded": 5279.6468177001225,
+  "note": "Sum of actual notebook execution wall time including kernels, checks, reload, failed/excluded attempts. Excludes authoring, package install and publication time.",
+  "runs": [
+    {
+      "log": "00_model_readiness_attempt_001_execution.json",
+      "notebook": "00_model_readiness.ipynb",
+      "status": "passed",
+      "wall_seconds": 112.29575040005147
+    },
+    {
+      "log": "11_train_simplernn_attempt_001_execution.json",
+      "notebook": "11_train_simplernn.ipynb",
+      "status": "passed",
+      "wall_seconds": 629.1758596999571
+    },
+    {
+      "log": "12_train_lstm_attempt_001_execution.json",
+      "notebook": "12_train_lstm.ipynb",
+      "status": "passed",
+      "wall_seconds": 1112.8951577000553
+    },
+    {
+      "log": "14_train_bilstm_attempt_001_execution.json",
+      "notebook": "14_train_bilstm.ipynb",
+      "status": "passed",
+      "wall_seconds": 1942.062000200036
+    },
+    {
+      "log": "15_train_cnn1d_attempt_001_execution.json",
+      "notebook": "15_train_cnn1d.ipynb",
+      "status": "passed",
+      "wall_seconds": 366.46372660005
+    },
+    {
+      "log": "16_train_tcn_attempt_001_execution.json",
+      "notebook": "16_train_tcn.ipynb",
+      "status": "passed",
+      "wall_seconds": 726.4752581999637
+    },
+    {
+      "log": "80_reuse_mlp_gru_audit_attempt_001_execution.json",
+      "notebook": "80_reuse_mlp_gru_audit.ipynb",
+      "status": "passed",
+      "wall_seconds": 360.0189110999927
+    },
+    {
+      "log": "81_checkpoint_epoch_evidence_attempt_001_execution.json",
+      "notebook": "81_checkpoint_epoch_evidence.ipynb",
+      "status": "passed",
+      "wall_seconds": 6.201671099988744
+    },
+    {
+      "log": "90_results_attempt_001_execution.json",
+      "notebook": "90_results.ipynb",
+      "status": "passed",
+      "wall_seconds": 8.861633499967866
+    },
+    {
+      "log": "90_results_attempt_002_execution.json",
+      "notebook": "90_results.ipynb",
+      "status": "passed",
+      "wall_seconds": 8.33694980002474
+    },
+    {
+      "log": "95_completion_checks_attempt_001_execution.json",
+      "notebook": "95_completion_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 3.7616888000629842
+    },
+    {
+      "log": "95_completion_checks_attempt_002_execution.json",
+      "notebook": "95_completion_checks.ipynb",
+      "status": "passed",
+      "wall_seconds": 3.098210599971935
+    }
+  ]
+}

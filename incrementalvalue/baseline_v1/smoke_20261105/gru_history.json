@@ -1,0 +1,41 @@
+[
+  {
+    "epoch": 1,
+    "epoch_including_custom_validation_seconds": 10.112601400003769,
+    "loss": 0.6539638638496399,
+    "val_loss": 0.6049826741218567,
+    "selected": 150,
+    "selected_treated": 71,
+    "selected_control": 79,
+    "uplift_at_30": 0.09645208716392517,
+    "whole_population_uplift": 0.1040915846824646,
+    "selection_gain": -0.007639497518539429,
+    "estimated_additional_buyers": 14.467813074588776
+  },
+  {
+    "epoch": 2,
+    "epoch_including_custom_validation_seconds": 1.0617231000214815,
+    "loss": 0.5925649404525757,
+    "val_loss": 0.567686915397644,
+    "selected": 150,
+    "selected_treated": 73,
+    "selected_control": 77,
+    "uplift_at_30": 0.14534780383110046,
+    "whole_population_uplift": 0.1040915846824646,
+    "selection_gain": 0.041256219148635864,
+    "estimated_additional_buyers": 21.80217057466507
+  },
+  {
+    "epoch": 3,
+    "epoch_including_custom_validation_seconds": 1.007511300034821,
+    "loss": 0.5655762553215027,
+    "val_loss": 0.5530121326446533,
+    "selected": 150,
+    "selected_treated": 68,
+    "selected_control": 82,
+    "uplift_at_30": 0.08787661790847778,
+    "whole_population_uplift": 0.1040915846824646,
+    "selection_gain": -0.016214966773986816,
+    "estimated_additional_buyers": 13.181492686271667
+  }
+]

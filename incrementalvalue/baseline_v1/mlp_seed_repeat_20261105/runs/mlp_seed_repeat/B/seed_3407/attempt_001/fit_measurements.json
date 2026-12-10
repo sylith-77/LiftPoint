@@ -1,0 +1,10 @@
+{
+  "seconds": 43.876533999922685,
+  "memory": {
+    "sample_interval_seconds": 0.2,
+    "samples": 201,
+    "sampled_max_kernel_rss_bytes": 544481280,
+    "minimum_available_system_memory_bytes": 3163127808,
+    "note": "Sampled RSS includes mmap resident pages, data/framework/kernel. Not guaranteed instantaneous peak. GPU memory not measured."
+  }
+}

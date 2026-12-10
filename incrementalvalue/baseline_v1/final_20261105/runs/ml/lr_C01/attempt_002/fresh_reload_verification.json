@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "configuration_id": "lr_C01",
+  "max_abs_prediction_error": 0.0,
+  "predictions_same_customer_order": true,
+  "manual_global_metric_check": "passed",
+  "no_fit_called": true,
+  "prediction_seconds": 0.08510050002951175,
+  "factual_validation_bce": 0.5522705889295801,
+  "selected": 12002,
+  "selected_treated": 5948,
+  "selected_control": 6054,
+  "uplift_at_30": 0.05650365352630615,
+  "whole_population_uplift": 0.03323924541473389,
+  "selection_gain": 0.023264408111572266,
+  "estimated_additional_buyers": 678.1568496227264,
+  "subprocess_wall_seconds": 3.4787017999915406
+}
