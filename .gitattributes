@@ -4,3 +4,14 @@
 *.md text eol=lf
 *.json text eol=lf
 *.zip binary
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.gz binary
+*.joblib binary
+*.keras binary
+*.npz binary
+*.npy binary
