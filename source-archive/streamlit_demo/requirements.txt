@@ -1,0 +1,4 @@
+# Replay app. Existing packages are pinned; do not upgrade the experiment environment.
+streamlit==1.67.0
+numpy==2.5.4
+pandas==2.2.3

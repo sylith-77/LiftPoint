@@ -1,0 +1,6 @@
+{
+  "project_root": "..",
+  "experiment_root": ".local/restart_v1_final_20261105",
+  "record_dir": "streamlit_demo/.local/reproduction",
+  "summary_dir": "streamlit_demo/.local/customer_summaries"
+}
